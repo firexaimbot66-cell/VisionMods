@@ -1,0 +1,17 @@
+id = "pQFm0mAJ"
+enabled = true
+hidden = false
+name = "TNT Countdown"
+filename = "countdown-2.1.5+mc26.2.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/pQFm0mAJ/versions/elT4Sx68/countdown-2.1.5%2Bmc26.2.jar"
+hash-format = "sha512"
+hash = "d4faa5d64cdb511529c15d65208fb56b2b55b27f0e1f3c739d86aa3fe52b098f2e400ef1d670e9c1b314c5e18e52c9c6ef7602ef08cd6da96c013e35464b8d8e"
+
+[update]
+[update.modrinth]
+mod-id = "pQFm0mAJ"
+version = "elT4Sx68"

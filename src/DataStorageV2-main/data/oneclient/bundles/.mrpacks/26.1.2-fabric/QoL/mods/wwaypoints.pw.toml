@@ -1,0 +1,17 @@
+id = "eQke7g17"
+enabled = true
+hidden = false
+name = "wWaypoints"
+filename = "wWaypoints 0.9.2 Fabric 26.1-26.1.2.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/eQke7g17/versions/tSCDihxN/wWaypoints%200.9.2%20Fabric%2026.1-26.1.2.jar"
+hash-format = "sha512"
+hash = "ceb2215eeb52f549f20f11aa259a9b3bb69ecb8a214a33abe4d16afb669b0866def39e5fc60557ad16e86dbd035c8b255456cb6f6b89b38cc5ee96aec6470dcd"
+
+[update]
+[update.modrinth]
+mod-id = "eQke7g17"
+version = "tSCDihxN"

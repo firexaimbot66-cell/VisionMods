@@ -1,0 +1,17 @@
+id = "z440MEwJ"
+enabled = true
+hidden = false
+name = "No Chat Restrictions"
+filename = "NoChatRestrictions-Fabric-MC26.1-v1.2.0.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/z440MEwJ/versions/zqxfiYIS/NoChatRestrictions-Fabric-MC26.1-v1.2.0.jar"
+hash-format = "sha512"
+hash = "4347d85149ca5104164ad4f9e6c603ba48e1413b3e35ba7f021881f1255b76e26822d50d1fb81530adcd66928305870f1f2362f7be0fb9d514eef21f1d6fb475"
+
+[update]
+[update.modrinth]
+mod-id = "z440MEwJ"
+version = "zqxfiYIS"

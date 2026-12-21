@@ -1,0 +1,17 @@
+id = "y0E9vcbS"
+enabled = true
+hidden = false
+name = "Confirm Reset Keys"
+filename = "confirmresetkeys-1.0.2+26.4-fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/y0E9vcbS/versions/x11Xfdn1/confirmresetkeys-1.0.2%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "7e31c413a7992e6499772c9f9164170f7a149feef3738a7ebf0909cf84dbf843393242593c079fd6ddf6a98d8e3f39e8ebf8d5448b38264b6600ae46ab80a002"
+
+[update]
+[update.modrinth]
+mod-id = "y0E9vcbS"
+version = "x11Xfdn1"

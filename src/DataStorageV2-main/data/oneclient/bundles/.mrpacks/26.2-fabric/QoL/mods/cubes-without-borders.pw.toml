@@ -1,0 +1,17 @@
+id = "ETlrkaYF"
+enabled = true
+hidden = false
+name = "Cubes Without Borders"
+filename = "cwb-5.0.1+26.2.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/pnJbjYmg/cwb-5.0.1%2B26.2.jar"
+hash-format = "sha512"
+hash = "db70342648350872584b7258919e866fab2f9aeb2d3e9f28c214fe437f7c3ea5940971dd5f5e320f8bb1bf68e4cfbe79cf01ae246b479edbec15bad8ea0abd70"
+
+[update]
+[update.modrinth]
+mod-id = "ETlrkaYF"
+version = "pnJbjYmg"

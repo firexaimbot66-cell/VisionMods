@@ -1,0 +1,17 @@
+id = "dpkYdLu5"
+enabled = false
+hidden = false
+name = "Tier Tagger"
+filename = "tiertagger-fabric-2.6.1+mc26.2.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/dpkYdLu5/versions/7aC77lC6/tiertagger-fabric-2.6.1%2Bmc26.2.jar"
+hash-format = "sha512"
+hash = "2cb66e47aaeb05f9b7fae175b56c1d8ee780db63c385fc0bee8b8e87d46799c362aa700b3570f84be8974a007518a0f50e80a4441cc0243608af341d89efe866"
+
+[update]
+[update.modrinth]
+mod-id = "dpkYdLu5"
+version = "7aC77lC6"

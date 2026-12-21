@@ -1,0 +1,17 @@
+id = "8Pq6Exn2"
+enabled = true
+hidden = false
+name = "Packed Packs"
+filename = "packed_packs-fabric-2.5.0+26.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/8Pq6Exn2/versions/AFbtgZ8l/packed_packs-fabric-2.5.0%2B26.1.jar"
+hash-format = "sha512"
+hash = "af2f9ef6b540eedc402138b12e77058f1ecd8ec1d4dfb6104e771298c38004ea26d6c040fb65f7415ae2fa7335c4307437fa85e5d97ef4cc42d162710102e8a4"
+
+[update]
+[update.modrinth]
+mod-id = "8Pq6Exn2"
+version = "AFbtgZ8l"
