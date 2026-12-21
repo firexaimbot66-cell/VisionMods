@@ -1,0 +1,313 @@
+package org.polyfrost.polyplus.client
+
+import com.mojang.authlib.GameProfile
+import net.minecraft.client.Minecraft
+import net.minecraft.resources.Identifier
+import org.polyfrost.polyplus.client.cosmetics.CosmeticCatalog
+import org.polyfrost.polyplus.client.nameplate.NameplateBadges
+import java.util.Optional
+import java.util.UUID
+
+//? if >= 26.1 {
+import net.minecraft.client.gui.GuiGraphicsExtractor
+//?}
+
+//? if >= 1.21.10 {
+import net.minecraft.network.chat.FontDescription
+//?}
+
+//? if >= 26.4 {
+import net.minecraft.client.gui.GuiPipeline
+//?} elif >= 1.21.8 {
+/*import net.minecraft.client.renderer.pipeline.RenderPipelines
+*///?}
+
+//? if < 26.1 && > 1.8.9 {
+/*import net.minecraft.client.gui.GuiGraphics
+*///?}
+
+//? if < 1.21.8 && > 1.8.9 {
+/*import com.mojang.blaze3d.systems.RenderSystem
+*///?}
+
+//? if > 1.8.9 {
+import net.minecraft.client.multiplayer.PlayerInfo
+import net.minecraft.network.chat.Component
+import net.minecraft.network.chat.FormattedText
+import net.minecraft.network.chat.Style
+//?} else {
+/*import net.minecraft.client.gui.GuiElement
+import net.minecraft.client.network.PlayerInfo
+import net.minecraft.client.render.platform.GlStateManager
+import org.polyfrost.polyplus.client.emoji.EmojiFont
+*///?}
+
+object PolyPlusBadge {
+    private val DEBUG_FORCE = java.lang.Boolean.getBoolean("polyplus.badge.debug")
+
+    @JvmStatic
+    fun shouldBadge(uuid: UUID): Boolean =
+        PolyPlusConfig.showPolyPlusIndicator && (DEBUG_FORCE || CosmeticCatalog.isPolyPlusUser(uuid))
+
+    //? if > 1.8.9 {
+    private val FONT: Identifier = Identifier.fromNamespaceAndPath("polyplus", "badge")
+
+    private const val GLYPH = "\uE000\uE001"
+
+    private val BADGE_STYLE: Style =
+        //? if >= 1.21.10 {
+        Style.EMPTY.withFont(FontDescription.Resource(FONT))
+        //?} else {
+        /*Style.EMPTY.withFont(FONT)
+        *///?}
+
+    @JvmField
+    val badgeGlyph: Component = Component.literal(GLYPH).setStyle(BADGE_STYLE.withColor(0xFFFFFF))
+
+    @JvmField
+    val badgeIcon: Component = Component.literal(GLYPH.substring(0, 1)).setStyle(BADGE_STYLE)
+
+    private val GAP_FONT: Identifier = Identifier.fromNamespaceAndPath("polyplus", "badge_gap")
+
+    private val GAP_STYLE: Style =
+        //? if >= 1.21.10 {
+        Style.EMPTY.withFont(FontDescription.Resource(GAP_FONT))
+        //?} else {
+        /*Style.EMPTY.withFont(GAP_FONT)
+        *///?}
+
+    @JvmField
+    val badgeGap: Component = Component.literal(GLYPH).setStyle(GAP_STYLE)
+
+    @JvmStatic
+    fun decorate(name: Component, uuid: UUID): Component {
+        if (!shouldBadge(uuid)) return name
+
+        return when (NameplateBadges.placement(uuid)) {
+            NameplateBadges.NONE -> Component.empty().append(badgeGlyph).append(name)
+            NameplateBadges.PLACED -> name
+            else -> Component.empty().append(badgeGap).append(name)
+        }
+    }
+    //?}
+
+    //? if >= 1.21.1 || = 1.8.9 {
+    // some servers (e.g. Hypixel SkyBlock) use placeholder profiles with fake
+    // UUIDs in the visible part of the tab list, so we match against the name
+    // as a fallback
+    private val NAME_TOKEN = Regex("[A-Za-z0-9_]{3,16}")
+
+    // lobby switches keep the connection, so this is capped rather than relying on the disconnect clear
+    // entries still rendered are refreshed every frame, so only profiles that left the tab list are evicted
+    private val proxiedTabUuids = object : LinkedHashMap<UUID, ProxiedTabEntry>(16, 0.75f, true) {
+        override fun removeEldestEntry(eldest: Map.Entry<UUID, ProxiedTabEntry>) = size > MAX_PROXIED_TAB_ENTRIES
+    }
+
+    // comfortably above the 80 entries the tab list can show at once
+    private const val MAX_PROXIED_TAB_ENTRIES = 256
+
+    private class ProxiedTabEntry(val displayName: String, val resolved: UUID?)
+
+    @JvmStatic
+    fun shouldBadgeTab(info: PlayerInfo): Boolean {
+        if (!PolyPlusConfig.showPolyPlusIndicator) return false
+        if (DEBUG_FORCE) return true
+        if (CosmeticCatalog.isPolyPlusUser(tabUuid(info.profile))) return true
+        val proxied = resolveProxiedTabUuid(info) ?: return false
+        return CosmeticCatalog.isPolyPlusUser(proxied)
+    }
+
+    fun clearTabCache() {
+        proxiedTabUuids.clear()
+    }
+
+    @JvmField
+    var tabLayoutDirty = true
+
+    //? if > 1.8.9 {
+    private val SERVER_GLYPHS = Optional.of(true)
+
+    @JvmStatic
+    fun usesServerGlyphs(text: FormattedText): Boolean =
+        text.visit<Boolean>({ style, content ->
+            if (!isDefaultFont(style) || content.any(::isPrivateUse)) SERVER_GLYPHS else Optional.empty()
+            //~ if >= 26.4 '}, Style' -> '}, false, Style'
+        }, false, Style.EMPTY).orElse(false)
+
+    private fun isDefaultFont(style: Style): Boolean =
+        //? if >= 1.21.10 {
+        style.font == FontDescription.DEFAULT
+        //?} else {
+        /*style.font == Style.DEFAULT_FONT
+        *///?}
+    //?} else {
+    /*@JvmStatic
+    fun usesServerGlyphs(text: String): Boolean = text.any(::isPrivateUse)
+    *///?}
+
+    // the surrogate range covers the supplementary private use planes
+    private fun isPrivateUse(c: Char): Boolean = c in '\uE000'..'\uF8FF' || c in '\uDB80'..'\uDBFF'
+
+    private fun resolveProxiedTabUuid(info: PlayerInfo): UUID? {
+        //? if > 1.8.9 {
+        val displayName = info.tabListDisplayName?.string ?: return null
+        //?} else {
+        /*val displayName = info.displayName?.string ?: return null
+        *///?}
+        val id = tabUuid(info.profile)
+        val cached = proxiedTabUuids[id]
+        if (cached != null && cached.displayName == displayName) return cached.resolved
+
+        val resolved = lookUpPlayerListEntry(displayName)
+        proxiedTabUuids[id] = ProxiedTabEntry(displayName, resolved)
+        return resolved
+    }
+
+    private fun lookUpPlayerListEntry(displayName: String): UUID? {
+        //? if > 1.8.9 {
+        val connection = Minecraft.getInstance().connection ?: return null
+        for (token in NAME_TOKEN.findAll(displayName)) {
+            val entry = connection.getPlayerInfo(token.value) ?: continue
+        //?} else {
+        /*val connection = Minecraft.getInstance().networkHandler ?: return null
+        for (token in NAME_TOKEN.findAll(displayName)) {
+            val entry = connection.getOnlinePlayer(token.value) ?: continue
+        *///?}
+            val id = tabUuid(entry.profile)
+            if (id.version() == 4) return id
+        }
+        return null
+    }
+
+    private val BADGE_TEXTURE: Identifier = Identifier.fromNamespaceAndPath("polyplus", "textures/badge.png")
+
+    private const val TEX_W = 48
+    private const val TEX_H = 45
+
+    private const val TEXT_H = 8
+
+    private const val BADGE_H = 8
+    private const val BADGE_W = (BADGE_H * TEX_W + TEX_H / 2) / TEX_H
+
+    private const val BADGE_Y_OFFSET = (TEXT_H - BADGE_H) / 2
+
+    private const val PAD_LEFT = 1
+    private const val PAD_RIGHT = PAD_LEFT + 1
+
+    const val BADGE_ADVANCE = PAD_LEFT + BADGE_W + PAD_RIGHT
+
+    @JvmStatic
+    fun tabUuid(profile: GameProfile): UUID =
+        //? if >= 1.21.10 {
+        profile.id()
+        //?} else {
+        /*profile.getId()
+        *///?}
+
+    const val TAB_HEAD_ADVANCE = 9
+    private const val TAB_HEAD_SIZE = 8
+    private val HEAD_BADGE_TEXTURE: Identifier = Identifier.fromNamespaceAndPath("polyplus", "textures/badge_head.png")
+    private const val HEAD_TEX_SIZE = 80
+    private const val HEAD_BADGE_SIZE = 5
+
+    @JvmStatic
+    //? if >= 26.1 {
+    fun blitTab(graphics: GuiGraphicsExtractor, x: Int, y: Int) {
+    //?} elif > 1.8.9 {
+    /*fun blitTab(graphics: GuiGraphics, x: Int, y: Int) {
+    *///?} else {
+    /*fun blitTab(x: Int, y: Int) {
+    *///?}
+        //? if > 1.8.9 {
+        blitBadge(graphics, BADGE_TEXTURE, x + PAD_LEFT, y + BADGE_Y_OFFSET, BADGE_W, BADGE_H, TEX_W, TEX_H)
+        //?} else {
+        /*blitBadge(BADGE_TEXTURE, x + PAD_LEFT, y + BADGE_Y_OFFSET, BADGE_W, BADGE_H, TEX_W, TEX_H)
+        *///?}
+    }
+
+    @JvmStatic
+    //? if >= 26.1 {
+    fun blitTabHead(graphics: GuiGraphicsExtractor, headX: Int, headY: Int) {
+    //?} elif > 1.8.9 {
+    /*fun blitTabHead(graphics: GuiGraphics, headX: Int, headY: Int) {
+    *///?} else {
+    /*fun blitTabHead(headX: Int, headY: Int) {
+    *///?}
+        val bx = headX + TAB_HEAD_SIZE - HEAD_BADGE_SIZE + 1
+        val by = headY + TAB_HEAD_SIZE - HEAD_BADGE_SIZE + 1
+        //? if > 1.8.9 {
+        blitBadge(graphics, HEAD_BADGE_TEXTURE, bx, by, HEAD_BADGE_SIZE, HEAD_BADGE_SIZE, HEAD_TEX_SIZE, HEAD_TEX_SIZE)
+        //?} else {
+        /*blitBadge(HEAD_BADGE_TEXTURE, bx, by, HEAD_BADGE_SIZE, HEAD_BADGE_SIZE, HEAD_TEX_SIZE, HEAD_TEX_SIZE)
+        *///?}
+    }
+
+    //? if >= 26.1 {
+    private fun blitBadge(graphics: GuiGraphicsExtractor, texture: Identifier, x: Int, y: Int, width: Int, height: Int, texW: Int, texH: Int) {
+    //?} elif > 1.8.9 {
+    /*private fun blitBadge(graphics: GuiGraphics, texture: Identifier, x: Int, y: Int, width: Int, height: Int, texW: Int, texH: Int) {
+    *///?} else {
+    /*private fun blitBadge(texture: Identifier, x: Int, y: Int, width: Int, height: Int, texW: Int, texH: Int) {
+    *///?}
+        //? if >= 1.21.8 {
+        graphics.blit(
+            //~ if >= 26.4 'RenderPipelines.GUI_TEXTURED' -> 'GuiPipeline.TEXTURED'
+            GuiPipeline.TEXTURED,
+            texture,
+            x, y,
+            0f, 0f,
+            width, height,
+            texW, texH,
+            texW, texH,
+        )
+        //?} elif > 1.8.9 {
+        /*RenderSystem.enableBlend()
+        graphics.blit(
+            texture,
+            x, y,
+            width, height,
+            0f, 0f,
+            texW, texH,
+            texW, texH,
+        )
+        RenderSystem.disableBlend()
+        *///?} else {
+        /*drawBadge(texture, x, y, width, height, texW, texH)
+        *///?}
+    }
+
+    //? if = 1.8.9 {
+    /*@JvmStatic
+    fun drawBadge(texture: Identifier, x: Int, y: Int, width: Int, height: Int, texW: Int, texH: Int) {
+        Minecraft.getInstance().textureManager.bind(texture)
+        GlStateManager.enableBlend()
+        GlStateManager.blendFuncSeparate(770, 771, 1, 0)
+        GlStateManager.color4f(1f, 1f, 1f, 1f)
+        GuiElement.drawTexture(x, y, 0f, 0f, texW, texH, width, height, texW.toFloat(), texH.toFloat())
+    }
+
+    const val LEGACY_CHAR = '\uE000'
+    const val LEGACY_GAP = '\uE001'
+    const val LEGACY_CHAR_ADVANCE = PAD_LEFT + BADGE_W
+    const val LEGACY_GAP_ADVANCE = PAD_RIGHT
+
+    @JvmStatic
+    var inlineHidden: Boolean = false
+
+    @JvmStatic
+    fun drawInline(x: Float, y: Float, alpha: Float) {
+        if (inlineHidden) return
+        val bx = x + PAD_LEFT
+        val by = y + BADGE_Y_OFFSET
+        EmojiFont.drawLegacyQuad(BADGE_TEXTURE, bx, by, bx + BADGE_W, by + BADGE_H, 0f, 0f, 1f, 1f, alpha)
+    }
+
+    @JvmStatic
+    fun decorate(name: String, uuid: UUID): String = when {
+        !shouldBadge(uuid) -> name
+        NameplateBadges.placement(uuid) == NameplateBadges.PLACED -> name
+        else -> "$LEGACY_CHAR$LEGACY_GAP$name"
+    }
+    *///?}
+    //?}
+}
