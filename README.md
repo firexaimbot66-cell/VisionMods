@@ -25,6 +25,12 @@ needed in the satellites.
 | [DamageTint](https://github.com/Polyfrost/DamageTint) | **Vision Damage Tint** | `src/DamageTint-main` | Customizable damage vignette/tint |
 | [SmartSearch](https://github.com/Polyfrost/SmartSearch) | **Vision Smart Search** | `src/SmartSearch-main` | Semantic search over settings/mods (single plain Fabric build, no stonecutter node; only the fabric jar is collected) |
 | [PolyCompose](https://github.com/Polyfrost/PolyCompose) | **Vision Compose** | `src/PolyCompose-main` | Compose UI library other mods render with (no OneConfig dependency) |
+| [PolyBlur](https://github.com/Polyfrost/PolyBlur) | **Vision Blur** | `src/PolyBlur-main` | Motion blur |
+| [VanillaHUD](https://github.com/Polyfrost/VanillaHUD) | **Vision Vanilla HUD** | `src/VanillaHUD-main` | Customizable vanilla HUD elements (bossbar, scoreboard, tab list, …) |
+| [BehindYouV3](https://github.com/Polyfrost/BehindYouV3) | **Vision Behind You** | `src/BehindYouV3-main` (upstream branch `3.x`) | Look behind you (SnapLook) |
+| [CrashPatch](https://github.com/Polyfrost/CrashPatch) | **Vision Crash Patch** | `src/CrashPatch-main` | Crash recovery screen instead of the game closing |
+| [PolyHitbox](https://github.com/Polyfrost/PolyHitbox) | **Vision Hitbox** | `src/PolyHitbox-main` | Customizable entity hitbox rendering |
+| [PolyWeather](https://github.com/Polyfrost/PolyWeather) | **Vision Weather** | `src/PolyWeather-main` | Weather/time changer |
 | [DataStorageV2](https://github.com/Polyfrost/DataStorageV2) | Vision Client bundle data | `src/DataStorageV2-main` | Packwiz bundle definitions (`.mrpacks`) and launcher data served to Vision Client |
 | [PolyPlus](https://github.com/Polyfrost/PolyPlus) | **Vision Plus** | `src/PolyPlus-main` | In-game menu / lobby / cosmetics / social (the big one: ~1,400 source files). Its Epic EOS native libraries, lobby music, and legacy lobby scenes are fetched from upstream PolyPlus at build time instead of bundled — see Binary assets below |
 
@@ -40,7 +46,9 @@ are kept intact in each source tree, author credits still name Polyfrost, and
   the required attribution ("Powered by OneConfig by Polyfrost") and does not
   use OneConfig/Polyfrost branding as the product name.
 - **Chatting, EvergreenHUD, PolyCrosshair, PolyNametag, PolyTime,
-  ColorSaturation, SmartSearch, PolyPlus, and DataStorageV2** are
+  ColorSaturation, SmartSearch, PolyPlus, PolyBlur, VanillaHUD,
+  BehindYouV3, CrashPatch, PolyHitbox, PolyWeather, and
+  DataStorageV2** are
   licensed under the GNU General Public License v3 (GPL-3.0).
 - **DamageTint** is licensed under the GNU Lesser General Public
   License v3 (LGPL-3.0).
@@ -73,12 +81,16 @@ workflow at `.github/workflows/vision-mods-build.yml`:
    stonecutter 26.2 node and builds against Minecraft 26.4.1, with the
    one jar published as compatible with 1.21.1–26.4.1), and Vision
    Compose (`src/PolyCompose-main`: `./gradlew :26.2-fabric:build -x test`).
-6. **Fetches the Vision Plus upstream binaries** (EOS natives, lobby music,
+6. Builds the phase-2 mods — Vision Blur, Vision Vanilla HUD,
+   Vision Behind You, Vision Crash Patch, Vision Hitbox, and
+   Vision Weather (each `./gradlew :26.2:build -x test` in its tree;
+   their gradle wrappers and icons are in the binary bundle).
+7. **Fetches the Vision Plus upstream binaries** (EOS natives, lobby music,
    legacy lobby scenes) from the upstream PolyPlus repo, then builds
    Vision Plus (`src/PolyPlus-main`: `./gradlew :26.2-fabric:build -x test` —
    note this tree's and PolyCompose's stonecutter versions are named
    `26.2-fabric`, unlike the satellites' plain `26.2`).
-7. Collects the jars from `*/build/libs/` (excluding `-sources`, `-dev`,
+8. Collects the jars from `*/build/libs/` (excluding `-sources`, `-dev`,
    `-shadow`, and SmartSearch's `-ornithe` variant jar) into the
    `vision-mods-26.2-jars` workflow artifact.
 
@@ -107,8 +119,8 @@ cat vision-mods-assets.zip.b64.part* | base64 -d > /tmp/vision-mods-assets.zip
 unzip -o /tmp/vision-mods-assets.zip
 ```
 
-**Fetched at build time, not bundled:** the bundle is already at exactly
-10 parts with zero headroom, so the batch-B mods' 12 build-needed
+**Fetched at build time, not bundled:** the bundle is kept at exactly
+10 parts (part size grows as binaries are added), so the batch-B mods' 12 build-needed
 binaries — 5 `gradle-wrapper.jar` files, the Vision Time / Vision Color
 Saturation / Vision Damage Tint icon PNGs, and PolyCompose's 4 Inter
 TTF fonts (~1.6 MB total) — are downloaded by the workflow from
@@ -144,4 +156,7 @@ runtime instead of packaging in the jar. Vision Plus has no README GIFs;
 everything else in its tree is either text in `src/PolyPlus-main`, in
 the bundle, or in the fetched list above. Likewise everything in the
 batch-B trees is either text in `src/<Tree>`, fetched as listed above,
-or an excluded README GIF.
+or an excluded README GIF. The phase-2 trees (PolyBlur, VanillaHUD,
+BehindYouV3, CrashPatch, PolyHitbox, PolyWeather) are the same except
+their 11 build-needed binaries (6 gradle wrappers, 5 icon PNGs;
+PolyHitbox's icon is an SVG and stays as text) are in the bundle.

@@ -7,10 +7,10 @@ base64 bundle and are restored in CI before building:
   cat vision-mods-assets.zip.b64.part* | base64 -d > /tmp/vision-mods-assets.zip
   unzip -o /tmp/vision-mods-assets.zip
 
-vision-mods-assets.zip size:   14804182 bytes
-vision-mods-assets.zip sha256: cbcfcdbd0efe58a011c3995fe999e0ccd90ed7848c9e06c9937e8af94e6f6928
+vision-mods-assets.zip size:   15279537 bytes
+vision-mods-assets.zip sha256: 5bee3ed545029004f1ecb892aac9f03e57c910b3cc0b9411bb328c5043cf9b6a
 Base64 parts: 10 (vision-mods-assets.zip.b64.part0, vision-mods-assets.zip.b64.part1, vision-mods-assets.zip.b64.part2, vision-mods-assets.zip.b64.part3, vision-mods-assets.zip.b64.part4, vision-mods-assets.zip.b64.part5, vision-mods-assets.zip.b64.part6, vision-mods-assets.zip.b64.part7, vision-mods-assets.zip.b64.part8, vision-mods-assets.zip.b64.part9)
-Bundled binary files: 122 (15014913 bytes uncompressed)
+Bundled binary files: 133 (15525566 bytes uncompressed)
 
 Bundled paths (repo-relative, restored by unzipping at repo root):
      48749  src/Chatting-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
@@ -136,6 +136,18 @@ Bundled paths (repo-relative, restored by unzipping at repo root):
      23979  src/PolyPlus-main/src/test/resources/soundboard/tone24.flac  sha256:3f21af7350fd7d7bbcb58b46500810362c43432d38e8fc8c5bab771a4f0ca249
      11108  src/PolyPlus-main/src/test/resources/soundboard/tone8.flac  sha256:b20bb96052d9a91960410434b27474c827bb091bf1824f40af4a7cd555042634
 
+     47505  src/BehindYouV3-main/gradle/wrapper/gradle-wrapper.jar  sha256:7a9ce74cff467ca1bf60a4fcd9f05185acceda4d0f382434d393e17864262c5d
+     46337  src/BehindYouV3-main/src/main/resources/icon.png  sha256:838171c15f143a1a1affc86f1b696805133f88b087688414c058d979985b702d
+     48749  src/CrashPatch-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
+     42648  src/CrashPatch-main/src/main/resources/icon.png  sha256:79c157c70204014c7e341f4ace8f07b22abba2f3dff0e07af2a0d234ff38aca9
+     43453  src/PolyBlur-main/gradle/wrapper/gradle-wrapper.jar  sha256:cb0da6751c2b753a16ac168bb354870ebb1e162e9083f116729cec9c781156b8
+     44660  src/PolyBlur-main/src/main/resources/icon.png  sha256:5b727e66cbfb9798ae96d05fc3542a062bf227eb69a93204102ac685431e5b04
+     48462  src/PolyHitbox-main/gradle/wrapper/gradle-wrapper.jar  sha256:497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7
+     45633  src/PolyWeather-main/gradle/wrapper/gradle-wrapper.jar  sha256:423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9
+     35709  src/PolyWeather-main/src/main/resources/icon.png  sha256:b4550fefdad1e1c06bcbb1c531c57741924b95a31e2a3ddd2e62525cb10907f2
+     48749  src/VanillaHUD-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
+     58748  src/VanillaHUD-main/src/main/resources/assets/vanillahud/icon.png  sha256:f394f0692eb6c9a2090e43ac24cfa8efa6d994d22d03784997a502f9d5d3ea4e
+
 Fetched at build time from upstream PolyPlus (NOT in bundle; the
 workflow downloads these 17 files before building Vision Plus,
 from https://raw.githubusercontent.com/Polyfrost/PolyPlus/main/<path>
@@ -181,7 +193,9 @@ upstream moves or renames a file, the fetch step fails loudly
 
 
 Fetched at build time from upstream batch-B mods (NOT in bundle;
-the bundle is already at exactly 10 parts with zero headroom, so
+the bundle is kept at exactly 10 parts (part size grows as
+binaries are added; phase-2 binaries were bundled by growing the
+parts to ~2.04 MB each), so
 these 12 build-needed binaries -- 5 gradle-wrapper.jars, 3 mod
 icon PNGs, and PolyCompose's 4 Inter TTFs, 1623358 bytes total --
 are downloaded by the workflow's 'Fetch batch-B upstream
@@ -280,6 +294,33 @@ which would need ~120 base64 parts):
     742739  src/PolyTime-main/.github/images/slider.gif
              reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
 
+    196452  src/VanillaHUD-main/.github/images/hotbar.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   1160884  src/VanillaHUD-main/.github/images/hud-editor.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   2725236  src/VanillaHUD-main/.github/images/scoreboard.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+    202694  src/VanillaHUD-main/.github/images/tab-list.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+    534707  src/BehindYouV3-main/.github/images/keybind.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+    789806  src/BehindYouV3-main/.github/images/settings.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   3393540  src/BehindYouV3-main/.github/images/views.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   1356552  src/CrashPatch-main/.github/images/crash-log.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   1923273  src/CrashPatch-main/.github/images/crash.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   2983359  src/CrashPatch-main/.github/images/recovery.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+    401889  src/PolyHitbox-main/.github/images/color.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+    765643  src/PolyHitbox-main/.github/images/entity-tabs.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   3416382  src/PolyHitbox-main/.github/images/hitboxes.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+
 Notes:
   - 23 symlinks in DataStorageV2-main (fabric_loader_dependencies.json) were materialized as regular files
     with identical content, since symlinks cannot travel as text pushes.
@@ -305,3 +346,9 @@ Notes:
   - To build a batch-B mod locally, run the same fetch commands as
     the workflow's 'Fetch batch-B upstream binaries' step first, or
     copy the listed files from an upstream checkout.
+  - Phase-2 trees (PolyBlur, VanillaHUD, BehindYouV3, CrashPatch,
+    PolyHitbox, PolyWeather) are text-only in staging/src/; their 11
+    build-needed binaries (6 gradle-wrapper.jars, 5 icon PNGs --
+    PolyHitbox's icon is an SVG in the tree) ARE in the bundle above,
+    and their 13 .github README GIFs are excluded permanently. The
+    bundle stayed at 10 parts by growing each part to ~2.04 MB.
