@@ -1,0 +1,307 @@
+Vision Mods binary assets manifest
+==================================
+
+Binary files cannot be pushed as text, so they travel in this
+base64 bundle and are restored in CI before building:
+
+  cat vision-mods-assets.zip.b64.part* | base64 -d > /tmp/vision-mods-assets.zip
+  unzip -o /tmp/vision-mods-assets.zip
+
+vision-mods-assets.zip size:   14804182 bytes
+vision-mods-assets.zip sha256: cbcfcdbd0efe58a011c3995fe999e0ccd90ed7848c9e06c9937e8af94e6f6928
+Base64 parts: 10 (vision-mods-assets.zip.b64.part0, vision-mods-assets.zip.b64.part1, vision-mods-assets.zip.b64.part2, vision-mods-assets.zip.b64.part3, vision-mods-assets.zip.b64.part4, vision-mods-assets.zip.b64.part5, vision-mods-assets.zip.b64.part6, vision-mods-assets.zip.b64.part7, vision-mods-assets.zip.b64.part8, vision-mods-assets.zip.b64.part9)
+Bundled binary files: 122 (15014913 bytes uncompressed)
+
+Bundled paths (repo-relative, restored by unzipping at repo root):
+     48749  src/Chatting-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
+        90  src/Chatting-main/src/main/resources/assets/chatting/copy.png  sha256:1f3e710936bc19ceca6ef4cc8b8b78f11dbb1ce91be4a69d5ec692a159dd1297
+        83  src/Chatting-main/src/main/resources/assets/chatting/delete.png  sha256:91b909bda0ef14914088d3f19109494d0c848e4020b4287fa5339f5c942ba5b2
+      7220  src/Chatting-main/src/main/resources/assets/chatting/icon.png  sha256:d15ca35bec8d4a9757601087044978d49424181e22d8ed885d3c51a998459b86
+        85  src/Chatting-main/src/main/resources/assets/chatting/reply.png  sha256:89527048b1dc8dff5ab9edb0e546ab6f483fb55c1b230c7e475eccfbfc136871
+        87  src/Chatting-main/src/main/resources/assets/chatting/screenshot.png  sha256:73be313cf24a83640769eac08cae7c559c427ea94c15d0d14f27e581cbc3487b
+        89  src/Chatting-main/src/main/resources/assets/chatting/search.png  sha256:9be284727bd329fc43620fc4f7aabfc94661881ae1c73fe02458a53377575e42
+    417868  src/DataStorageV2-main/data/oneclient/servers/colorgens.png  sha256:c340c2e1b640f9beafe0026be784bf0667c228992a6eb82b915153fb2b01d50b
+    179034  src/DataStorageV2-main/data/oneclient/versions/art/Aquatic_Update_1.13.webp  sha256:cf1466b665ee58182b7e9a2016d529154db959bbfb104ff217c52e04f72ba14e
+    240568  src/DataStorageV2-main/data/oneclient/versions/art/Buzzy_Bees_Update_1.15.webp  sha256:13bfabc99d03c21b459974a3c8d885b327b20d0e6135744827c35338c13338be
+    243890  src/DataStorageV2-main/data/oneclient/versions/art/Caves_&_Cliffs_Update_1.18.webp  sha256:61b7e16023316a9d99e729166aa579e61fda6aa47b35ac655fd34c9e7a81a525
+    261494  src/DataStorageV2-main/data/oneclient/versions/art/Chaos_Cubed.webp  sha256:8164a74cb01669abc02f06112fcf5934961b3cb5f9d60507503e9c7611d6738b
+    637438  src/DataStorageV2-main/data/oneclient/versions/art/Chase_the_Skies_1.21.6.webp  sha256:e9822140e4f4f3b6bb3250b4a3ed9585eebf98f370788cd55ab2af6d0cce6e02
+     30686  src/DataStorageV2-main/data/oneclient/versions/art/Combat_Update_1.9.webp  sha256:e0c363ce01ac291b639ebe99acf5e6b2a8b7eccccd5f2ea16d146cfbaa68a35b
+    175672  src/DataStorageV2-main/data/oneclient/versions/art/Copper_Age.webp  sha256:d46ecf63b2500aa5c3cca2bb634aeef982dacc38abc00782f832277e5172b4a2
+    231788  src/DataStorageV2-main/data/oneclient/versions/art/Deep_Freeze.webp  sha256:6d393afe64de2d78419457566ad115a71eace820eb5dfec829e0a4d4bda5a5c5
+   1025220  src/DataStorageV2-main/data/oneclient/versions/art/Exploration_Update_1.11.webp  sha256:886984d35112c8ca682f5c6295c5dae47b884aad630998f12750aa44664f66cb
+    105376  src/DataStorageV2-main/data/oneclient/versions/art/Horse_Update_1.6.1.webp  sha256:f87dd38a60b5b1c6c76feabc0611bf2c143d0e10f26bc1dc975a39a2dc31890d
+    208940  src/DataStorageV2-main/data/oneclient/versions/art/Mounts_Mayhem.webp  sha256:649f54e211aac43a0441363eab3c0fa30595d2d781f836d66f948f0b8b097d0e
+    231764  src/DataStorageV2-main/data/oneclient/versions/art/Nether_Update_1.16.webp  sha256:387216fef6c5d6bbb24810bf7155efeb6337850a9080fd767d0ea01ab1f03a71
+    423646  src/DataStorageV2-main/data/oneclient/versions/art/Ocean_Update_1.8.webp  sha256:80bf469fbc9204d1613775d9f6f0367a95f158ee702c94f0aa8b52807cce698f
+    182690  src/DataStorageV2-main/data/oneclient/versions/art/Spring_to_Life_1.21.5.webp  sha256:0e1e51bcf772e569e0bb607c615db43341cafe8e84764c6311ad88eab452abcf
+    110142  src/DataStorageV2-main/data/oneclient/versions/art/The_Garden_Awakens_Update_1.21.4.webp  sha256:7834e7aa10e957a4ac45cbe440fb077568cdac7ecc0f4198555da1ae90eb18de
+    248514  src/DataStorageV2-main/data/oneclient/versions/art/Tiny_Takeover.webp  sha256:2513553609248752f9e2780d106f016e00ddf8a0f938f6d1cb4b869613a454ba
+    286614  src/DataStorageV2-main/data/oneclient/versions/art/Tricky_Trials.webp  sha256:373913b55508837ae5b389974f0bcca6af8569336be6b9209923a67e77902d8c
+    232496  src/DataStorageV2-main/data/oneclient/versions/art/Village_Pillage_Update_1.14.webp  sha256:8432c9815d4d5ea74e3bd2880edb0a10957ec3126f14aded636a5c6532485814
+    317016  src/DataStorageV2-main/data/oneclient/versions/art/Wild_Update_1.19.webp  sha256:2942af1a17f206ed45deacff63219425604f8b466310a515eaa3571a11fde92b
+    127246  src/DataStorageV2-main/data/oneclient/versions/art/Wilderness_Bound.webp  sha256:c7854e2cdca826435c8619102d9a1ac633b564fe08e28338e0247bf365ec1f60
+    292860  src/DataStorageV2-main/data/oneclient/versions/art/World_of_Color_Update_1.12.webp  sha256:7ae5fe65983a71c340a8c4f666089228e8faf4e3f4ad6dff3349b27c0bef00d5
+      3514  src/DataStorageV2-main/data/oneclient/versions/art/dirt_background.webp  sha256:a3fa247469617ddbc59f5de41e8420c8d7dd79cf4fc46c84e3f8ab015046e87a
+     48749  src/EvergreenHUD-oneconfig/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
+     49154  src/OneConfig-1/gradle/wrapper/gradle-wrapper.jar  sha256:621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8
+      5203  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/click.ogg  sha256:4acb3d7d65bf62fc33209449f53bbc92cc37ed3e51248e88cb6cdb31357844ad
+     34762  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/close.ogg  sha256:f4ee0dcdba168451f47f13f21f16756f5924500713aba3bb0bafc16bf500da1a
+     34420  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/open.ogg  sha256:6c3598cb352e5cfcfd5b029de303980a2e1ea6a11b3b60888dfb689b99250e1d
+      5240  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/slider.ogg  sha256:a067f59c7dba9159a9a566e619c649d54211d8f5cf50b3b084b56654c7e6fbe3
+       662  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/textures/gui/sprites/pause_menu.png  sha256:598aea02e76cb5cee8c3f65b02bba3f2ad73c0a00c2aa429258cec88d2c18243
+    451592  src/OneConfig-1/minecraft/src/main/resources/oneconfig-icon.png  sha256:593a29ac108df01a8542a00631744ca27b8a855b4e574195729d3e898a0781d4
+       978  src/OneConfig-1/modules/internal/src/main/resources/assets/oneconfig/brand/polyfrost.png  sha256:e834ad22386c2a07d68d61a2692e6c04ec0f5cc473fc9ddbb16c6e94c9d856c6
+       374  src/OneConfig-1/modules/internal/src/main/resources/assets/oneconfig/images/head.png  sha256:3cc7b66ed3bb11ce5cc1f8f58f791db5d0db5c16ea235797e714647b72dc3ed1
+     48462  src/PolyCrosshair-main/gradle/wrapper/gradle-wrapper.jar  sha256:497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7
+     43453  src/PolyNametag-main/gradle/wrapper/gradle-wrapper.jar  sha256:cb0da6751c2b753a16ac168bb354870ebb1e162e9083f116729cec9c781156b8
+     49041  src/PolyNametag-main/src/main/resources/icon.png  sha256:8f94f20c8bde1a3e545b37c0f9f6370a796da5017ffdd09d7d235175fc978431
+     48749  src/PolyPlus-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
+     10214  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/board/board.png  sha256:5a0770cdaf1dda4de96dff3785aca4737b7b6d5ce70e5597297a1ef207353e9a
+       812  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/cube/blue.png  sha256:c3b0ee9ea55d7a2e2385f070fbf678fb2d53e8a3d9693ce52d07cb0171b8048f
+       820  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/cube/gold.png  sha256:05d7c7195f06e0d026cc9a462f8062b7cb53d0e4f6ff321401d783fb2e2902b3
+       811  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/cube/red.png  sha256:e442cf23f4f58b6f9fa71d2e9af707371d3e975fe54131d2a8b79ad2373f66ed
+      1019  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/cube/white.png  sha256:39b2d40512d89008853b1baaef18d4cf60e95b8f14cef5ab6bf4c37077a8bc43
+       808  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/tall/blue.png  sha256:779098b8ce347511c773f2a053893799b22091ef9ada1416a41e8d3ace23deb0
+       816  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/tall/gold.png  sha256:01318387dd4c3cc5041a575272c5d85dcaddccf4c6a8adde8ecd95cabdac68c6
+       812  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/tall/red.png  sha256:97d5edd35ab5bfd0ae82285c0c7b7a5dfd7e4acef35ef1c6e0c679fc34b8f3f2
+      1008  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/tall/white.png  sha256:d3a18fae06aa0059bf144b5da2b6869bba68b9f9670288727e1222d3ca6c357a
+       881  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/wide/blue.png  sha256:2a0ed494ba2cf3f8dba54420148357b6906bc58b253f115b66d6442d5328d614
+       883  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/wide/gold.png  sha256:6755a55b4bbe099ec6067b64cea13e937a89b744842abf1d707d813579e2f529
+       902  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/wide/red.png  sha256:250a0537389232e61a0566e4f1efa07ea352dc1622c0eb4e528d7e32c5c43f1a
+      1683  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/gifts/wide/white.png  sha256:3e21faa9e7529841202f09be86d81f8fb3d46777df8ef318058be6419eab6f99
+      5257  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/advent/tree/tree.png  sha256:5e6bf4b10f6e30f5ba8be64e4d492f54d833a930006db8de36fd4d0586746c33
+    207087  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes/cherry_grove.nbt.gz  sha256:42706a7b186ad25b126609dab0b446717e4ce045b1517d2bb535933a1b2fcfb7
+    231959  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes/desert_village.nbt.gz  sha256:c6c2f0416ff7dcf8b89053ceb13dd245cde6a74d1fa5732dba920ba01c6e05c1
+   1061417  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes/lush_cave.nbt.gz  sha256:508d69acb5a1ccf9350a10809d736972328c7d5b230e5f7b515d6b4866d07790
+    211336  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes/snowy_village.nbt.gz  sha256:521b93782647cbbf4a8f5896fad2836c2733996cd16806dfc35c526c3a929129
+       239  src/PolyPlus-main/src/main/resources/assets/polyplus/mainmenu/avatar.png  sha256:9aaa46a8a859ea01fc62be7b6a36bd54a674f782b577b90b29d8cc8095843eda
+     33228  src/PolyPlus-main/src/main/resources/assets/polyplus/mainmenu/font/Outfit-Bold.ttf  sha256:bca90c39c28010786cbae973620f34a8b45271c3ca11856dbb47fa7082221b6f
+    131133  src/PolyPlus-main/src/main/resources/assets/polyplus/mainmenu/hypixel.png  sha256:5b98b1424b89007459f6ad3094768aca2f47afa9ca6004fcc688fce6b423ead9
+    116522  src/PolyPlus-main/src/main/resources/assets/polyplus/mainmenu/server.png  sha256:08ba097ba83f880d7a9c2b3e2c287622c4d33ed78bd30141857756734c2b2b08
+    139105  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/bettergrass/grass-fancy.png  sha256:271ad88bd606c1886f2994589599905f3121c50424d3b460d1f8eedb4e9c97dc
+    138250  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/bettergrass/grass-fast.png  sha256:2dfd718bfcc0b3924b4babb577cdcb20470b2fd775a932ccabb3be82fecbb086
+    138650  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/bettergrass/grass-fastest.png  sha256:92f5fba0c6270319a44cbe7ae8ac103568d974b6514abeab9f5eb7cd515bfde8
+    147604  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/bettergrass/grass-off.png  sha256:cdaa124574ea1cd5df90d83d8e79582f07a9d7469a2581d34894b2e3c636bd5e
+     94462  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/dynamiclights/off.png  sha256:d96a83d4aeca171959641cf65b4fad5dc7a7426f16e7b3bce07fd0d5abf458e1
+    167388  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/dynamiclights/on.png  sha256:506bb6fc5086037a5acf6aebe72202f910ad1ead8e632dec4fdcdebae24723e3
+    252224  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/gamma/gamma-bright.png  sha256:2838ba770033e4af3747ed383b98e8476bda5ecdbabdcf91e93b788609cb9235
+    185269  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/gamma/gamma-dark.png  sha256:45f68b9bc1374f93aea6f86a94f33f6deaa3ee2d0beffab8de2d97e00e2ca0aa
+    258009  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/better-grass.png  sha256:7e4574d0484ebaecfe3920f82d847d7204ac81d81579106f59ec07817dd1f39f
+    134285  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/block-outline.png  sha256:447a041cc6da76bbff6e73fdcc801003a71e665aa339142c8d361c095d57e0a6
+     46831  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/mount-opacity.png  sha256:0ae14e1d327eae875249062d59865e1efe1193552a6108353e9641565dbb801f
+     29105  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/overlay-fire.png  sha256:30188b0336fa186118800026a2ed4ae0b439664d6172d9714a9a748a3a9053b5
+     22033  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/overlay-shield.png  sha256:8fa2ff2b6c5c8a37469f268e1e631f8018eb7b2c8a4d81c45fa66b9c8dab177e
+    398535  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/hudfirst/hud-editor.png  sha256:22b9115ce8fb16a19911670395cb6eca41444bc51e336766b6ca60b68d878721
+    182541  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/hudfirst/mods-menu.png  sha256:2447b04dd794fb18481b08754dbc938d6df3b04fe3dcef9af22e6907941c58fd
+    381140  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/motion-test.png  sha256:92587bedaac19e7ed76debf06f72c91eabcc08a0b6602d7159df6b818cd9fc22
+    267871  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/mountopacity/mount-full.png  sha256:28e31441de79fc9f2c86d3842b7205add09fb76f7482662c18b0fd0461d8422d
+    278327  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/mountopacity/mount-scene.png  sha256:ff92fb36240cb292e4621b18ddc5341a0156ff0ef0a8f2881ff2e99de357afed
+     14835  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/shield/shield-layer.png  sha256:337054a6516bbb9e84aa073aa0f004e7ac1e052db15186cb4e51c336a1b03b37
+    227221  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/shield/shield-scene.png  sha256:057e1dafab68cf2e2e94956bdcd0fe725fdf31c09143360c4efd17efd01a8efe
+     19273  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/skinlayers/off.png  sha256:52b36e3e2b3feb558939a9d6efa5069594ce41a984fe746f22d34eff92d9d7f3
+     24216  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/skinlayers/on.png  sha256:64e334b3dc6e4b74c38ac36c8a55a5c2b5b64e4c19179ec8bb9bd4c60d8f0cf6
+     19858  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/off.png  sha256:7f4e6902534b81a9cc80411a09b831307451825934e6b86c9e0b0f26e362c7c9
+     19604  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-0.png  sha256:1fdd287909bcca8fa200ac3653ca1d1c05017f4185ed4f07277064c58ec65e87
+     19764  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-1.png  sha256:a02b3cc22312bbb48ce52405a91fbb80e6603a7719eefe46c2f1d54593a25bca
+     19401  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-2.png  sha256:191525f14d73313928b2d859a3fd39793fde58df8c0d42fc38fcd8c62f9b2c46
+     19472  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-3.png  sha256:72cadf18b2de6ed3d8ab1f0a10ce9f17b55eb74354ed50936cfb3a6cd2206ff4
+     19493  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-4.png  sha256:2853bb34ac3ab8d929307122ed2b83bf32c3afb74a142e0e7d08ce4ee3f490de
+     19267  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-5.png  sha256:5913f9deac91f370d8a46ad6e39610d909185dee024f5f9c2607fcbfff04a9e3
+     19170  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-6.png  sha256:73c4dce3891f5700e05619b8608c0d925d50982261fdf3abee7d3726cf2c0662
+     19784  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-7.png  sha256:69291b6ddf2637b8182fa8b70f7fceed2212f96817e112d2719bc7e08c3289cb
+      5294  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_128.png  sha256:ccf870021cd50e2dba6d3c8a9607fcade20048ccaf64f730606857447d2afaae
+     11762  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_256.png  sha256:6f19dfcb9cfad3c6cee7b6b2757036933e664d728ccda7f0cac7fb54a624b222
+      2472  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_64.png  sha256:5a9a9f83913fd8eb0840c4a66b70781118f18d3b8b7ebe26a830e6e83695c4e6
+        70  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/pixel.png  sha256:d5a51b6aed15684ec8c123e30fe5703155359d6543b6d7b47cb5766ef44939de
+      8550  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_108.png  sha256:ba5a8a5f8ae05097057af66397a6330267b89e5e4d225ee5b5c951c6bd798930
+     17490  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_216.png  sha256:6e173868d9fa47de2e08555411f6d95e7ba5905ec843bcb24d6bb69b849c33a1
+      4644  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_54.png  sha256:84a527dcb5ffffb4aeb3c685a48bb4465eaba218b1ce74dd7385f6d8d297a01d
+      1556  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge.png  sha256:03ec302cff67ac6e4fe168a09c7a53a6f92e51760ce2a933359c3f8a432f95da
+      9505  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge_font.png  sha256:046da8619e434dfdc5e64e105c5e3693bc6a30431cacb32533c7dff5a68d36be
+      5622  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge_head.png  sha256:344c3a1da8e29e9a5cfce0ea27e485a24bee57f94bc90e6bbbbc83b7d4b9a6a1
+   1882732  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/emoji/emoji_0.png  sha256:3f2309de60bff4ac24c9d37d708455e2cf87d6b2b9c69636d5346198eed1405c
+       102  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/entity/herobrine_eyes.png  sha256:8a9e1491959cad1dd71bc6ea0fb9805f3dbb031025502e98cb4589e6d75ebd4f
+       112  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/host-world.png  sha256:f641a2e2f5bb72afeec0cbacef532b011d6f0dc33f29b41d09f3d49191556314
+       132  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/settings.png  sha256:639d85fee643821913f136018c3cf1e32bd146acd2d4207031ecd7732902f0bf
+       110  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/social.png  sha256:e6327ca068bd0c4f28ccba8239afd1cc4a7843c846518144c1f198bdd9c86799
+       119  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/wardrobe.png  sha256:fa9c5c364a0fdd7f6cfce518a5d7fc62bafb34b2de0c4c4ca4a20d8dc873cc5e
+       271  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge.png  sha256:cc8d2a4c0af8344a5ee7c3ff4e6d71a863c4d35345ffda2c37633248c225bdbc
+       216  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge_outline.png  sha256:96ad29a0fa37201399c02578e47c24f384239da3408c9d64172084490faa1051
+    160405  src/PolyPlus-main/src/main/resources/icon.png  sha256:7c9a81cae2018d740883c3bf23d3ecb5fff2a250b4176577a30bf619e51ee715
+      3565  src/PolyPlus-main/src/test/resources/cosmetics/pop.ogg  sha256:df5a5205f7e05292136679722269ec42539d4a8b6bb35751e6346fba618ac34a
+      2526  src/PolyPlus-main/src/test/resources/soundboard/low-rate.mp3  sha256:f3dc733569b23d2e58dbf90046ae30f97e21dcc96f012b3936685afa2b932c6f
+     21389  src/PolyPlus-main/src/test/resources/soundboard/tone.flac  sha256:4b650cf21b471dde9d2108e15fd0ccd9b1e9fee69f7baf2ea1a43594df87c665
+      6830  src/PolyPlus-main/src/test/resources/soundboard/tone.mp3  sha256:e16f1954756b2ae07d0a551cd46a739b8b54a5d1efc750dde81a41d166f3a027
+     23979  src/PolyPlus-main/src/test/resources/soundboard/tone24.flac  sha256:3f21af7350fd7d7bbcb58b46500810362c43432d38e8fc8c5bab771a4f0ca249
+     11108  src/PolyPlus-main/src/test/resources/soundboard/tone8.flac  sha256:b20bb96052d9a91960410434b27474c827bb091bf1824f40af4a7cd555042634
+
+Fetched at build time from upstream PolyPlus (NOT in bundle; the
+workflow downloads these 17 files before building Vision Plus,
+from https://raw.githubusercontent.com/Polyfrost/PolyPlus/main/<path>
+where <path> is the path below without the src/PolyPlus-main/ prefix.
+Hashes are of the copies this staging was made from, for reference;
+the workflow prints the fetched files' sha256sums in its log. If
+upstream moves or renames a file, the fetch step fails loudly
+(curl -f) instead of silently building a jar without it):
+    275260  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes_legacy/desert_dunes.nbt.gz  sha256:fba5937fe339678c913a55a671d8d1ac3bb547b5c657e31229dadb7561f0d65b
+             reason: legacy lobby scene; excluded from the 26.2 Fabric jar by processResources (only used by the 1.8.9 Ornithe build), fetched from upstream PolyPlus at build time to keep the tree complete
+    560675  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes_legacy/lava_mineshaft_cave.nbt.gz  sha256:300da6bbf7aa0c2a7d552bfc3e2a3b9112d74f1a722098989578dc11135ad464
+             reason: legacy lobby scene; excluded from the 26.2 Fabric jar by processResources (only used by the 1.8.9 Ornithe build), fetched from upstream PolyPlus at build time to keep the tree complete
+    119100  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes_legacy/snowy_hills.nbt.gz  sha256:4aeb6c2c06eadbfb703fa1fab60863d634a1324f394ff820e81c66471386ac2c
+             reason: legacy lobby scene; excluded from the 26.2 Fabric jar by processResources (only used by the 1.8.9 Ornithe build), fetched from upstream PolyPlus at build time to keep the tree complete
+    125429  src/PolyPlus-main/src/main/resources/assets/polyplus/lobby/scenes_legacy/village_green.nbt.gz  sha256:89e8d3c70d19c29f718d9a10bab1773e4451bd30dcad6264f5961973c234b95c
+             reason: legacy lobby scene; excluded from the 26.2 Fabric jar by processResources (only used by the 1.8.9 Ornithe build), fetched from upstream PolyPlus at build time to keep the tree complete
+   1096845  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/aurora.ogg  sha256:9c908ff3829df7ec4aeea5985a0aa2be8b8532083fd676c8f7d0b80b03e1e8a1
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+   1104974  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/day.ogg  sha256:49cd94ff1e37aa456eeaaeef79092eee80fa1bee88217c0e19a8562a1153a692
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+   1063166  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/golden.ogg  sha256:5f98a8ec60a0b1f45d4b1fc7857e0676cd72254911d07ae95eb51ee4f7354a31
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+   1121887  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/interior_building.ogg  sha256:7c2a5873fc1c7db0148a8ed7535bc713d64524dd2b8b7c10de226f3f0e910f98
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+   1213715  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/interior_cave.ogg  sha256:5f631e6d8cc41fdd841c0dc9840e79d3b0980078108d6cfebd4b72ca7166beef
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+   1193325  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/nether.ogg  sha256:0c375242068959425907b94d2adaa8f7121c71a05c62bcb06d438bd4879656a9
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+   1071829  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/night.ogg  sha256:67e2c5df2571d2bbf0be7ca4f5a42ba051e28ccc67d8b6ab8e60e3880f4916b3
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+    141848  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/startup.ogg  sha256:9dec624ffc168ffe0d030c9ea87026362d93b5d848355c56976868112e896011
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+   1147792  src/PolyPlus-main/src/main/resources/assets/polyplus/sounds/lobby/the_end.ogg  sha256:c9d3743370f70eeb6713f0c30de6d47d1ff5ba764bc8c086831b10eb58c0e2d8
+             reason: lobby music packaged in the jar; 9 files / ~9.2 MB does not fit the 10-part bundle limit alongside the other assets, so CI fetches it from upstream PolyPlus at build time
+  19531704  src/PolyPlus-main/src/main/resources/natives/EOSSDK-Win64-Shipping.dll  sha256:9c498fe31c8df1d9085dfa9c71c6d50ec6b569acdb29f1decb97be105b6341dc
+             reason: Epic EOS native library (proprietary SDK redistributable, ~96 MB for all 4); checked into upstream only, no Gradle download task exists, so CI fetches it from upstream PolyPlus at build time
+  26680512  src/PolyPlus-main/src/main/resources/natives/libEOSSDK-Linux-Shipping.so  sha256:943bd5247b1b6cb783209b70ef672bfabb12b80a88151e6cfd7eca57dcbfcc4d
+             reason: Epic EOS native library (proprietary SDK redistributable, ~96 MB for all 4); checked into upstream only, no Gradle download task exists, so CI fetches it from upstream PolyPlus at build time
+  48623760  src/PolyPlus-main/src/main/resources/natives/libEOSSDK-Mac-Shipping.dylib  sha256:51b644a123d9446e1f6e7098d264f57d09826d47e1b5bbcdd1d8172a3e208f9d
+             reason: Epic EOS native library (proprietary SDK redistributable, ~96 MB for all 4); checked into upstream only, no Gradle download task exists, so CI fetches it from upstream PolyPlus at build time
+    847440  src/PolyPlus-main/src/main/resources/natives/xaudio2_9redist.dll  sha256:0e01f400baa09694cacfd2cfbff0d721c17b56785d2d6e29b6fdd117f70ccc1e
+             reason: Epic EOS native library (proprietary SDK redistributable, ~96 MB for all 4); checked into upstream only, no Gradle download task exists, so CI fetches it from upstream PolyPlus at build time
+
+
+Fetched at build time from upstream batch-B mods (NOT in bundle;
+the bundle is already at exactly 10 parts with zero headroom, so
+these 12 build-needed binaries -- 5 gradle-wrapper.jars, 3 mod
+icon PNGs, and PolyCompose's 4 Inter TTFs, 1623358 bytes total --
+are downloaded by the workflow's 'Fetch batch-B upstream
+binaries' step before building those mods, from
+https://raw.githubusercontent.com/Polyfrost/<Repo>/<branch>/<path>
+where <path> is the path below without the src/<Tree>/ prefix
+and <branch> is the upstream default branch (SmartSearch:
+master; PolyTime, ColorSaturation, DamageTint, PolyCompose:
+main -- all five verified 2026-12-21). Hashes are of the copies
+this staging was made from, for reference; the workflow prints
+the fetched files' sha256sums in its log. If upstream moves or
+renames a file, the fetch step fails loudly (curl -f) instead
+of silently building without it):
+     48749  src/ColorSaturation-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
+             reason: Gradle wrapper jar needed to run ./gradlew for Vision Color Saturation; fetched from upstream ColorSaturation (main) at build time because the bundle has no headroom
+     49906  src/ColorSaturation-main/src/main/resources/icon.png  sha256:1683dd5fb304515a25a84288bf1b119a9c5c250ac727f17fc3a7f6e9e76e8bc1
+             reason: mod icon packaged in the Vision Color Saturation jar; fetched from upstream ColorSaturation (main) at build time because the bundle has no headroom
+     48749  src/DamageTint-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
+             reason: Gradle wrapper jar needed to run ./gradlew for Vision Damage Tint; fetched from upstream DamageTint (main) at build time because the bundle has no headroom
+     32249  src/DamageTint-main/src/main/resources/icon.png  sha256:73f3a87f8ceee8e25fff28ec5edd833e08477bb1a1f4e3ea64beb2fd2cdb60cc
+             reason: mod icon packaged in the Vision Damage Tint jar; fetched from upstream DamageTint (main) at build time because the bundle has no headroom
+     49154  src/PolyCompose-main/gradle/wrapper/gradle-wrapper.jar  sha256:621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8
+             reason: Gradle wrapper jar needed to run ./gradlew for Vision Compose; fetched from upstream PolyCompose (main) at build time because the bundle has no headroom
+    316584  src/PolyCompose-main/src/main/resources/assets/polycompose/fonts/inter/Inter-Bold.ttf  sha256:412c068eab6f36e6807d630ff89127165e8e4d3e8653434cdfb56b60cdcc3a32
+             reason: Inter font packaged in the Vision Compose jar; fetched from upstream PolyCompose (main) at build time because the bundle has no headroom
+    315132  src/PolyCompose-main/src/main/resources/assets/polycompose/fonts/inter/Inter-Medium.ttf  sha256:a645f55492d1c8cdace43c72be8cbec08e680b5a86d8b4c2d1c50d6e41e9cc96
+             reason: Inter font packaged in the Vision Compose jar; fetched from upstream PolyCompose (main) at build time because the bundle has no headroom
+    310252  src/PolyCompose-main/src/main/resources/assets/polycompose/fonts/inter/Inter-Regular.ttf  sha256:3127f0b873387ee37e2040135a06e9e9c05030f509eb63689529becf28b50384
+             reason: Inter font packaged in the Vision Compose jar; fetched from upstream PolyCompose (main) at build time because the bundle has no headroom
+    316220  src/PolyCompose-main/src/main/resources/assets/polycompose/fonts/inter/Inter-SemiBold.ttf  sha256:b0b540e69bf6717016e33874670e09acf4bffc2ca3f4c1cf174a4ff696308c65
+             reason: Inter font packaged in the Vision Compose jar; fetched from upstream PolyCompose (main) at build time because the bundle has no headroom
+     43453  src/PolyTime-main/gradle/wrapper/gradle-wrapper.jar  sha256:cb0da6751c2b753a16ac168bb354870ebb1e162e9083f116729cec9c781156b8
+             reason: Gradle wrapper jar needed to run ./gradlew for Vision Time; fetched from upstream PolyTime (main) at build time because the bundle has no headroom
+     43756  src/PolyTime-main/src/main/resources/icon.png  sha256:c3616336ffbed49f505563baa84174972c745ff0a2bf412ccc03966ee19c7ab7
+             reason: mod icon packaged in the Vision Time jar; fetched from upstream PolyTime (main) at build time because the bundle has no headroom
+     49154  src/SmartSearch-main/gradle/wrapper/gradle-wrapper.jar  sha256:621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8
+             reason: Gradle wrapper jar needed to run ./gradlew for Vision Smart Search; fetched from upstream SmartSearch (master) at build time because the bundle has no headroom
+
+Excluded from staging entirely (NOT in bundle, to fit the 10-part
+limit; all binaries across the original 7 trees together are ~179 MB,
+which would need ~120 base64 parts):
+    1341014  src/Chatting-main/.github/images/buttons.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    2726827  src/Chatting-main/.github/images/hud-editor.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    2187997  src/Chatting-main/.github/images/new-messages.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    2081474  src/Chatting-main/.github/images/scrolling.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+     982213  src/Chatting-main/.github/images/settings.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+     628888  src/Chatting-main/.github/images/style.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    2489698  src/Chatting-main/.github/images/tabs.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+   14042501  src/DataStorageV2-main/data/smartsearch/embedding-cache
+             reason: 14 MB smart-search embedding cache data file; needs separate upload/hosting
+    2354325  src/EvergreenHUD-oneconfig/.github/images/armor-status.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    2421522  src/EvergreenHUD-oneconfig/.github/images/hud-editor.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    4238228  src/EvergreenHUD-oneconfig/.github/images/hud.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    1394866  src/EvergreenHUD-oneconfig/.github/images/settings.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    3341758  src/OneConfig-1/sounds/ambient/lullaby.ogg
+             reason: external sound downloaded at runtime (see external_sounds.json baseUrl), not packaged in jar
+    2828698  src/OneConfig-1/sounds/ambient/moog_1.ogg
+             reason: external sound downloaded at runtime (see external_sounds.json baseUrl), not packaged in jar
+    3011389  src/OneConfig-1/sounds/ambient/moog_2.ogg
+             reason: external sound downloaded at runtime (see external_sounds.json baseUrl), not packaged in jar
+    3252543  src/OneConfig-1/sounds/ambient/trees.ogg
+             reason: external sound downloaded at runtime (see external_sounds.json baseUrl), not packaged in jar
+     726131  src/OneConfig-1/sounds/ui/pad_loop.ogg
+             reason: external sound downloaded at runtime (see external_sounds.json baseUrl), not packaged in jar
+    2047996  src/PolyCrosshair-main/.github/images/dynamic-bow.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+     372552  src/PolyCrosshair-main/.github/images/editor.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+     663983  src/PolyCrosshair-main/.github/images/outline.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+     805388  src/PolyNametag-main/.github/images/color.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+    3004476  src/PolyNametag-main/.github/images/nametag.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+     874907  src/PolyNametag-main/.github/images/settings.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run
+   2521434  src/ColorSaturation-main/.github/images/grayscale.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   2329940  src/ColorSaturation-main/.github/images/hue.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   1749587  src/ColorSaturation-main/.github/images/saturate.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+   1898530  src/PolyTime-main/.github/images/keys.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+    742739  src/PolyTime-main/.github/images/slider.gif
+             reason: README screenshot GIF (.github/images), not needed to build or run; excluded permanently
+
+Notes:
+  - 23 symlinks in DataStorageV2-main (fabric_loader_dependencies.json) were materialized as regular files
+    with identical content, since symlinks cannot travel as text pushes.
+  - gradlew scripts are text and stay in the tree; gradle-wrapper.jar
+    files are binary -- in the bundle above for the original trees,
+    fetched at build time for the batch-B trees (see above).
+  - PolyPlus (Vision Plus) SVG icons are text and stay in the tree
+    (102 files); only its raster/audio/scene/font/jar binaries are
+    bundled or fetched as listed above.
+  - The EOS natives have no Gradle download task upstream; they are
+    checked into src/main/resources/natives/ and packaged into the jar
+    from there (excluded only from sourcesJar). Without the fetch step
+    the build still succeeds but the jar has no EOS libraries, so
+    party voice / host-world P2P would not work at runtime.
+  - To build Vision Plus locally, run the same fetch commands as the
+    workflow's 'Fetch Vision Plus upstream binaries' step first, or
+    copy the 17 files from an upstream PolyPlus checkout.
+  - Batch-B trees (PolyTime, ColorSaturation, DamageTint,
+    SmartSearch, PolyCompose) are text-only in staging/src/; their
+    12 build-needed binaries are fetched at build time as listed
+    above and their 5 .github README GIFs are excluded permanently.
+    The bundle and its 10 parts are unchanged by batch B.
+  - To build a batch-B mod locally, run the same fetch commands as
+    the workflow's 'Fetch batch-B upstream binaries' step first, or
+    copy the listed files from an upstream checkout.
