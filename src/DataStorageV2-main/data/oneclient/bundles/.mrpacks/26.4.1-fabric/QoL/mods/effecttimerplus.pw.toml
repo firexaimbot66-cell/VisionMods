@@ -1,0 +1,17 @@
+id = "JIUF2Wb5"
+enabled = true
+hidden = false
+name = "Effect Timer Plus"
+filename = "effecttimerplus-fabric-3.106.0+26.4.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/JIUF2Wb5/versions/Y95hLYru/effecttimerplus-fabric-3.106.0%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "e08bfdbfccc07373c4302a2e56cb42d3f475452b429f41d3b050f4603268d30003889b1b2b8fb70b4685251d4b8b5cba9c544d7b613118b40f0edfa78292e028"
+
+[update]
+[update.modrinth]
+mod-id = "JIUF2Wb5"
+version = "Y95hLYru"

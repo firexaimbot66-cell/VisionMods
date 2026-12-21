@@ -1,0 +1,22 @@
+name = "Vision Client 26.3 Fabric [SkyBlock]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = false
+category = "SkyBlock"
+id = "skyblock-26.3-fabric"
+update-url = "oneclient/generated/skyblock-26.3-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c431724766aba45b18032fb1ca92742f965a9046f274499683c990ef6d1b3fea"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
+
+[options]
+acceptable-game-versions = []

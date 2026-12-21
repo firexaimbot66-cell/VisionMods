@@ -1,0 +1,38 @@
+{
+  "name": "datastoragev2",
+  "version": "1.0.0",
+  "description": "Data storage & packwiz bundle generation for OneClient",
+  "scripts": {
+    "dev": "bash scripts/dev-server.sh",
+    "check": "node scripts/check.js && node scripts/check-featured-servers.js",
+    "check:servers": "node scripts/check-featured-servers.js",
+    "check:compat": "node scripts/compat-check.js",
+    "check:mod-order": "node scripts/check-mod-order.js",
+    "check:changelog": "node scripts/check-changelog.js",
+    "generate:modrinth": "bash scripts/generate-modrinth-packs.sh",
+    "generate:curseforge": "bash scripts/generate-curseforge-packs.sh",
+    "generate:multimc": "node scripts/generate-multimc-instance.js",
+    "generate:mods": "node scripts/generate-mods-json.js",
+    "publish:modrinth": "node scripts/publish-modrinth.js",
+    "publish:curseforge": "node scripts/publish-curseforge.js",
+    "update:changelog": "node scripts/update-changelog.js",
+    "release:changelog": "node scripts/release-changelog.js",
+    "test": "node --test scripts/lib/*.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=20.16.0",
+    "pnpm": ">=9.9.0",
+    "npm": "forbidden, use pnpm instead",
+    "yarn": "forbidden, use pnpm instead",
+    "bun": "forbidden, use pnpm instead"
+  },
+  "dependencies": {
+    "@iarna/toml": "^2.2.5",
+    "fflate": "^0.8.3",
+    "unzipper": "^0.12.5"
+  }
+}

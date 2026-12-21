@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "servers": [
+    {
+      "id": "mccomplex",
+      "name": "MC Complex",
+      "address": "one.mc-complex.com",
+      "outline_color": "rainbow"
+    },
+    {
+      "id": "talonmc",
+      "name": "TalonMC",
+      "address": "mc.talonmc.net",
+      "outline_color": "rainbow",
+      "minecraft_versions": [">=1.9"]
+    }
+  ]
+}

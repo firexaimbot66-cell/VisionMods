@@ -1,0 +1,17 @@
+id = "6ekmo61Y"
+enabled = true
+hidden = false
+name = "Hypixel AutoTip"
+filename = "hypixelautotip-1.5.1+26.3.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/6ekmo61Y/versions/aEhvz17T/hypixelautotip-1.5.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "f5e0eeeda9fb1fa0af1b561dc3b3442538f845c073173d045212b4b32a3fffdfd3537c62b209c8cea0f9f0ce08d2e24b1fc04934a4ad993227ceed586c75b098"
+
+[update]
+[update.modrinth]
+mod-id = "6ekmo61Y"
+version = "aEhvz17T"
