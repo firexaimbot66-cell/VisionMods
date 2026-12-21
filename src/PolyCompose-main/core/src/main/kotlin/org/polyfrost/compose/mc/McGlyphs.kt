@@ -1,0 +1,119 @@
+package org.polyfrost.compose.mc
+
+import org.polyfrost.compose.render.FontManager
+import org.polyfrost.compose.render.PolyBitmap
+import org.polyfrost.compose.render.PolyGlyphPage
+import kotlin.math.roundToInt
+
+/**
+ * A glyph of the game's active font, drawn from the [u0]..[v1] region of [bitmap] (null for blank glyphs) and tinted by the text color.
+ */
+public class McGlyph @JvmOverloads constructor(
+    public val bitmap: PolyBitmap?,
+    public val u0: Float, public val v0: Float, public val u1: Float, public val v1: Float,
+    public val top: Float, public val width: Float, public val height: Float,
+    public val advance: Float, public val offset: Float,
+    public val boldAdvance: Float = offset,
+    public val shadow: Float = offset,
+) {
+    private val pixelX = bitmap?.let { (u0 * it.width).roundToInt() } ?: 0
+    private val pixelY = bitmap?.let { (v0 * it.height).roundToInt() } ?: 0
+    internal val pixelWidth = bitmap?.let { (u1 * it.width).roundToInt() - pixelX } ?: 0
+    internal val pixelHeight = bitmap?.let { (v1 * it.height).roundToInt() - pixelY } ?: 0
+    internal val texelWidth = bitmap?.let { (u1 - u0) * it.width } ?: 0f
+    internal val texelHeight = bitmap?.let { (v1 - v0) * it.height } ?: 0f
+
+    internal val linearBitmap: PolyBitmap? by lazy {
+        val b = bitmap ?: return@lazy null
+        val w = pixelWidth
+        val h = pixelHeight
+        val pixels = ByteArray(w * h * 4)
+        for (row in 0 until h) {
+            val start = ((pixelY + row) * b.width + pixelX) * 4
+            b.pixels.copyInto(pixels, row * w * 4, start, start + w * 4)
+        }
+        for (i in pixels.indices step 4) {
+            val alpha = pixels[i + 3].toInt() and 0xFF
+            for (channel in 0..2) {
+                pixels[i + channel] = (((pixels[i + channel].toInt() and 0xFF) * alpha + 127) / 255).toByte()
+            }
+        }
+        PolyBitmap(w, h, pixels)
+    }
+}
+
+public object McGlyphs {
+    /**
+     * Glyphs of the game's active font for Minecraft text drawn by the tessellator; codepoints it returns null for fall back to the
+     * bundled faces. Call [FontManager.invalidateMetrics] once the glyphs it returns change.
+     */
+    @JvmStatic
+    @Volatile
+    public var source: ((codepoint: Int) -> McGlyph?)? = null
+
+    /** Picks a random stand-in of the same width for a codepoint in §k text; without it §k text is drawn as is. */
+    @JvmStatic
+    @Volatile
+    public var obfuscate: ((codepoint: Int) -> Int)? = null
+
+    /** Width of [text], honoring § formatting codes, as the tessellator draws it. */
+    @JvmStatic
+    public fun width(text: String, scale: Float): Float = width(text, scale, false)
+
+    @JvmStatic
+    public fun width(text: String, scale: Float, literal: Boolean): Float {
+        val source = source
+        val cache = if (source != null) cacheFor(source) else null
+        var w = 0f
+        var bold = false
+        var i = 0
+        while (i < text.length) {
+            val cp = text.codePointAt(i)
+            i += Character.charCount(cp)
+            if (!literal && cp == 0xA7 && i < text.length) {
+                val code = text[i++].lowercaseChar()
+                if (code == 'l') bold = true else if (code == 'r' || code in '0'..'9' || code in 'a'..'f') bold = false
+                continue
+            }
+            val g = if (cache != null && cp < CACHE) cached(cache, cp) else source?.invoke(cp)
+            w += if (g == null) bundledAdvance(cp, bold) else if (bold) g.advance + g.boldAdvance else g.advance
+        }
+        return w * scale
+    }
+
+    private const val CACHE = 0x800
+
+    private val MISSING = Any()
+
+    private class GlyphCache(val source: (Int) -> McGlyph?, val revision: Int) {
+        val glyphs = arrayOfNulls<Any>(CACHE)
+    }
+
+    @Volatile
+    private var glyphCache: GlyphCache? = null
+
+    private fun cacheFor(source: (Int) -> McGlyph?): GlyphCache {
+        val revision = FontManager.revision
+        val c = glyphCache
+        if (c != null && c.source === source && c.revision == revision) return c
+        return GlyphCache(source, revision).also { glyphCache = it }
+    }
+
+    private fun cached(cache: GlyphCache, cp: Int): McGlyph? {
+        val hit = cache.glyphs[cp]
+        if (hit != null) return if (hit === MISSING) null else hit as McGlyph
+        val g = cache.source(cp)
+        cache.glyphs[cp] = g ?: MISSING
+        return g
+    }
+
+    internal fun available(): Boolean = source != null || PolyGlyphPage.rasterizer?.face("minecraft") != null
+
+    private fun bundledAdvance(cp: Int, bold: Boolean): Float {
+        val r = PolyGlyphPage.rasterizer ?: return 0f
+        val main = r.face(if (bold) "minecraft-bold" else "minecraft")
+        if (main != null && main.glyph(cp) != 0) return main.advance(main.glyph(cp)) * 10f
+        val uni = r.face("unifont") ?: return 0f
+        return uni.advance(uni.glyph(cp)) * 8f
+    }
+}
