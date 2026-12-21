@@ -1,0 +1,14 @@
+node_modules/
+
+# GitHub Pages build output (assembled in CI, deployed via GitHub Actions)
+_site/
+
+# Mod jar cache for the compatibility checker
+scripts/.cache/
+
+data/oneclient/mods.json
+data/oneclient/bundles/modrinth-versions.json
+
+scripts/packwiz
+scripts/packwiz-upstream
+scripts/packwiz*-linux.zip

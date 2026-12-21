@@ -1,0 +1,18 @@
+classTweaker v2 official
+
+#? if >=1.21.6 && <26.2 {
+#accessible	class	net/minecraft/client/gui/render/GuiRenderer$Draw
+#accessible	field	net/minecraft/client/gui/render/GuiRenderer$Draw	indexCount	I
+#accessible	class	net/minecraft/client/gui/render/GuiRenderer$MeshToDraw
+#accessible	field	net/minecraft/client/renderer/GameRenderer	fogRenderer	Lnet/minecraft/client/renderer/fog/FogRenderer;
+#accessible	field	net/minecraft/client/renderer/GameRenderer	guiRenderer	Lnet/minecraft/client/gui/render/GuiRenderer;
+#?} elif >=26.2 {
+accessible	class	net/minecraft/client/gui/render/GuiRenderer$Draw
+accessible	field	net/minecraft/client/renderer/GameRenderer	fogRenderer	Lnet/minecraft/client/renderer/fog/FogRenderer;
+accessible	field	net/minecraft/client/renderer/GameRenderer	guiRenderer	Lnet/minecraft/client/gui/render/GuiRenderer;
+#?}
+
+#? if = 1.8.9 {
+#inject-interface	net/minecraft/client/Options	org/polyfrost/chatting/compat/OptionsCompat
+#accessible	field	net/minecraft/client/render/texture/TextureManager	textures	Ljava/util/Map;
+#?}

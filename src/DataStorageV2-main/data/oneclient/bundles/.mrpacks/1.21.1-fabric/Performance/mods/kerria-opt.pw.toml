@@ -1,0 +1,17 @@
+id = "f0ruQTF7"
+enabled = true
+hidden = false
+name = "Kerria"
+filename = "Kerria-1.4.0+1.21.1-fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/f0ruQTF7/versions/Ei11EbRi/Kerria-1.4.0%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "391d46d1f8a91bb6d4815ed60e8af2227a8f839fa7e0347f2f2a65d29946a3b79c6b8044ccd6996adaea40dcb9bd5cc318cc2f3ba9a90d2d7eb6b7b29102219c"
+
+[update]
+[update.modrinth]
+mod-id = "f0ruQTF7"
+version = "Ei11EbRi"

@@ -1,0 +1,17 @@
+id = "8pJYUDNi"
+enabled = true
+hidden = false
+name = "Vision Chat"
+filename = "chatting-3.2.8+1.21.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/8pJYUDNi/versions/nwHSnowX/chatting-3.2.8%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "bbd3a857f3c10d78b8bf2e8184f5002b182d133e0dcabb313f6502f17b0c386470cf60af566ca42a09a4872463fa7f5d773ecc57e89c73b702c2dc7e6d5c74af"
+
+[update]
+[update.modrinth]
+mod-id = "8pJYUDNi"
+version = "nwHSnowX"

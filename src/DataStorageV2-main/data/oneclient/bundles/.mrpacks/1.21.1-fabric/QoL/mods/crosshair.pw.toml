@@ -1,0 +1,17 @@
+id = "obfJASPU"
+enabled = true
+hidden = false
+name = "Vision Crosshair"
+filename = "polycrosshair-2.1.0+1.21.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/obfJASPU/versions/oh0z8kWs/polycrosshair-2.1.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "771553c85a37fcb04e5c44f11269823aca895c0d32c575ca5340994170d84487a148941933f6417c55f1359ecb9fcc46b8cc4a7aa7d497658e0eff04325424f3"
+
+[update]
+[update.modrinth]
+mod-id = "obfJASPU"
+version = "oh0z8kWs"

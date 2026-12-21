@@ -1,0 +1,135 @@
+name: "Run MC Locally"
+on:
+  workflow_call:
+  workflow_dispatch:
+
+jobs:
+  Packs:
+    name: Generate merged modpacks
+    runs-on: ubuntu-latest
+    outputs:
+      runs: ${{ steps.collect.outputs.runs }}
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@v4
+
+      - name: Cache packwiz downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/packwiz
+          key: packwiz-cache-${{ hashFiles('data/**/*.pw.toml') }}
+          restore-keys: packwiz-cache-
+
+      - name: Cache upstream packwiz
+        uses: actions/cache@v4
+        with:
+          path: scripts/packwiz-upstream
+          key: packwiz-upstream-${{ hashFiles('scripts/setup-packwiz.sh', 'scripts/generate-modrinth-packs.sh') }}
+
+      - name: Generate merged modpacks
+        env:
+          PACKWIZ_TOKEN: ${{ secrets.PACKWIZ_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          chmod +x ./scripts/*.sh
+          ./scripts/generate-modrinth-packs.sh
+
+      - name: Collect packs
+        id: collect
+        run: |
+          # 26.2 added the Vulkan backend, so those packs run once on each backend
+          runs="$(cd data/oneclient/bundles/generated && ls *.mrpack | sed 's/\.mrpack$//' | jq -R -s -c '
+            [split("\n")[:-1][] as $pack
+              | ($pack | capture("-(?<v>[0-9]+(\\.[0-9]+)+)-").v | split(".") | map(tonumber)) as $mc
+              | (if $mc >= [26, 2] then ("vulkan", "opengl") else "" end) as $backend
+              | {pack: $pack, backend: $backend}]')"
+          echo "runs=$runs" >> "$GITHUB_OUTPUT"
+          echo "$runs"
+
+      - name: Upload packs
+        uses: actions/upload-artifact@v4
+        with:
+          name: mrpacks
+          path: data/oneclient/bundles/generated/*.mrpack
+
+  RunMcLocally:
+    name: ${{ matrix.pack }}${{ matrix.backend && format(' ({0})', matrix.backend) }}
+    needs: Packs
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.Packs.outputs.runs) }}
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@v4
+
+      - name: Download packs
+        uses: actions/download-artifact@v4
+        with:
+          name: mrpacks
+          path: mrpacks
+
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Use Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: |
+            21
+            25
+
+      - name: Install portablemc
+        run: pipx install portablemc==4.4.1
+
+      - name: Restore Ubuntu apt sources
+        run: |
+          if ! grep -qs '^URIs:' /etc/apt/sources.list.d/ubuntu.sources; then
+            . /etc/os-release
+            sudo tee /etc/apt/sources.list.d/ubuntu.sources > /dev/null <<EOF
+          Types: deb
+          URIs: http://archive.ubuntu.com/ubuntu
+          Suites: $VERSION_CODENAME $VERSION_CODENAME-updates $VERSION_CODENAME-backports
+          Components: main restricted universe multiverse
+          Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg
+
+          Types: deb
+          URIs: http://security.ubuntu.com/ubuntu
+          Suites: $VERSION_CODENAME-security
+          Components: main restricted universe multiverse
+          Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg
+          EOF
+          fi
+
+      - name: Install headless OpenGL
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xvfb libgl1-mesa-dri libegl1 libegl-mesa0 mesa-vulkan-drivers
+
+      - name: Cache Minecraft install
+        uses: actions/cache@v4
+        with:
+          path: ~/.mc-ci-shared
+          key: mc-ci-${{ matrix.pack }}-${{ github.run_id }}
+          restore-keys: |
+            mc-ci-${{ matrix.pack }}-
+
+      - name: Run MC locally
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          MC_BACKEND: ${{ matrix.backend }}
+        run: bash scripts/run-mc-locally.sh "mrpacks/${{ matrix.pack }}.mrpack"
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ matrix.pack }}${{ matrix.backend && format('-{0}', matrix.backend) }}
+          path: |
+            ${{ runner.temp }}/run-mc-locally/*/client*.log
+            ${{ runner.temp }}/run-mc-locally/*/server.log
+            ${{ runner.temp }}/run-mc-locally/*/crash-reports*/
+          if-no-files-found: warn

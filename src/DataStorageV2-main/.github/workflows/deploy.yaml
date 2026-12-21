@@ -1,0 +1,144 @@
+name: "Deploy"
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - data/**
+      - scripts/**
+  # The Update Bundles workflow pushes with GITHUB_TOKEN, which cannot trigger
+  # the push event above (GitHub's recursive-workflow guard). Chain off its
+  # completion so bundle updates actually get published.
+  workflow_run:
+    workflows: ["Update Bundles"]
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  RunMcLocally:
+    name: Run MC locally
+    uses: ./.github/workflows/run-mc-locally.yaml
+    secrets: inherit
+    # Update Bundles only ever commits sources that passed its compatibility gate,
+    # and fails *after* pushing when some updates had to be held back, so run
+    # regardless of its conclusion (a run that pushed nothing just redeploys main).
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion != 'cancelled'
+
+  build:
+    name: Generate bundles and build site
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      R2_BUCKET: ${{ secrets.DATA_R2_BUCKET }}
+    needs: RunMcLocally
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: "pnpm"
+
+      - name: Install node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Check bundles
+        run: pnpm check
+
+      - name: Cache packwiz downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/packwiz
+          key: packwiz-cache-${{ hashFiles('data/**/*.pw.toml') }}
+          restore-keys: packwiz-cache-
+
+      - name: Cache upstream packwiz
+        uses: actions/cache@v4
+        with:
+          path: scripts/packwiz-upstream
+          key: packwiz-upstream-${{ hashFiles('scripts/setup-packwiz.sh', 'scripts/generate-modrinth-packs.sh') }}
+
+      - name: Generate bundles
+        env:
+          PACKWIZ_TOKEN: ${{ secrets.PACKWIZ_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          chmod +x ./scripts/*.sh
+          ./scripts/generate-bundles.sh
+          ./scripts/generate-modrinth-packs.sh
+
+      - name: Generate nightly bundles
+        env:
+          PACKWIZ_TOKEN: ${{ secrets.PACKWIZ_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./scripts/generate-nightly.sh
+
+      # The mod index reads each jar's mod id; jars the compatibility check
+      # already downloaded are read from disk instead of over the network.
+      - name: Restore mod jars
+        uses: actions/cache/restore@v4
+        with:
+          path: scripts/.cache/jars
+          key: mod-jars-${{ hashFiles('data/oneclient/bundles/.mrpacks/**/*.pw.toml') }}
+          restore-keys: |
+            mod-jars-
+
+      - name: Generate mod index
+        run: node ./scripts/generate-mods-json.js
+
+      - name: Publish to Modrinth
+        id: publish
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          MODRINTH_MODPACK_PROJECT_ID: ${{ secrets.MODRINTH_MODPACK_PROJECT_ID }}
+          MODRINTH_SKYBLOCK_PROJECT_ID: ${{ secrets.MODRINTH_SKYBLOCK_PROJECT_ID }}
+        run: node ./scripts/publish-modrinth.js
+
+      - name: Release modpack changelog
+        continue-on-error: true
+        if: steps.publish.outputs.version != '' && github.ref == 'refs/heads/main'
+        env:
+          VERSION: ${{ steps.publish.outputs.version }}
+        run: |
+          node ./scripts/release-changelog.js "$VERSION"
+          git config --global user.name "Changelog Updater[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/oneclient/MODPACK_CHANGELOG.md
+          git commit -m "chore(changelog): release $VERSION" || echo "No changes to commit"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && break
+            echo "Push failed (attempt $i), retrying..."
+            sleep 5
+          done
+
+      - name: Build site
+        run: ./scripts/build-site.sh
+
+      - name: Generate Prism Launcher instance
+        continue-on-error: true
+        run: node ./scripts/generate-multimc-instance.js _site/oneclient/bundles/generated/oneclient-1.8.9-ornithe-multimc.zip
+
+      - name: Deploy to R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.DATA_R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.DATA_R2_SECRET_ACCESS_KEY }}
+        run: ./scripts/deploy-r2.sh
