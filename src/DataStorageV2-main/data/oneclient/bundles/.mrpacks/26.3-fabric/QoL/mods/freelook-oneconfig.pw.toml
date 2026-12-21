@@ -1,0 +1,17 @@
+id = "S1v2ASLQ"
+enabled = true
+hidden = false
+name = "Freelook"
+filename = "freelook-fabric-3.0.0+26.3.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/NCazDuxQ/freelook-fabric-3.0.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "247a36c3d352b3c04e940d5bcfe0c1743675a61118870c031a03cb0db4eee5aa948592cb0c44053b130d19266cbb983c98fe3ad2d4227ae344c9688125be20ec"
+
+[update]
+[update.modrinth]
+mod-id = "S1v2ASLQ"
+version = "NCazDuxQ"

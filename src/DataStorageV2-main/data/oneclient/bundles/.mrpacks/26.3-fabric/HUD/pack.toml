@@ -1,0 +1,19 @@
+name = "Vision Client 26.3 Fabric [HUD]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "HUD"
+id = "hud-26.3-fabric"
+update-url = "oneclient/generated/hud-26.3-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3d1188f028fdb4f1fabb3dc713baa3ad7c7644df4fc1805e69cb8179c8345e83"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

@@ -1,0 +1,205 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "6100cb6412945578141f6b05eca0de0e426d4a8fc206402f316c6a70464d52cc"
+
+[[files]]
+file = "mods/animations.pw.toml"
+hash = "4f81f97fe5b6caea39176048ce2af4fb1a4c6cb5502d5398779a2ff5e5e520ee"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "73ec1684242aa7a039b0b799f1ded293792a665d586dc103cd69c15434d003b3"
+metafile = true
+
+[[files]]
+file = "mods/behindyou.pw.toml"
+hash = "a37b9415e9b5465df77ca457fbb270291551c321fe127b8ad5841ab23e94d79e"
+metafile = true
+
+[[files]]
+file = "mods/better-narrator-error.pw.toml"
+hash = "b5c22867044a5d220ff0bb1108eeeebcdefc5e30dde6425812ce9f00d45b34c0"
+metafile = true
+
+[[files]]
+file = "mods/better-stats.pw.toml"
+hash = "a34e417ef5ae6cbaa1129cf7a6556e57ce9121897f952e8e37911fb40be1d3d0"
+metafile = true
+
+[[files]]
+file = "mods/bettercommandblockui.pw.toml"
+hash = "b4a5dd41a49643fab35001e9e0a2f7d0bbfb2243ca94995353603420808a1110"
+metafile = true
+
+[[files]]
+file = "mods/bettergamma.pw.toml"
+hash = "7de015a8725852ae646840b179dbcbea967d9a366944aa992dd58ce8c0e8589f"
+metafile = true
+
+[[files]]
+file = "mods/betternightvision.pw.toml"
+hash = "5e25db99982aa66ff7e8dc24b488c13982475e3d6e658242a521bb2235842207"
+metafile = true
+
+[[files]]
+file = "mods/bobby.pw.toml"
+hash = "4b60a7c0ec4ec0cccf43d3cd5f76834dd9135aa873dbfcb258ba5d7e722e9705"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "920088a1959395ce47bca3c2c354900ccee1d1ea4d9cab825fe62f5e4c67c659"
+metafile = true
+
+[[files]]
+file = "mods/complete-shield-fixes.pw.toml"
+hash = "1e39f2005365052d49415bfe9763c2e828fcbe8a142d64544baaf726adf7f83d"
+metafile = true
+
+[[files]]
+file = "mods/controlify.pw.toml"
+hash = "922f4e5e59fe256b8646a04b7fd7322844d6967259104aad5834eb3c4dd2d835"
+metafile = true
+
+[[files]]
+file = "mods/crashpatch.pw.toml"
+hash = "865e3894837bb577e70f8f872f0bcd1ba0036e4d90c997d1f82e488bc0f9ad4b"
+metafile = true
+
+[[files]]
+file = "mods/custom-block-highlight.pw.toml"
+hash = "3771be0cd378e0edf7f8d9e4a45ccf1c8a229f0dce3ed19389c62a223c129890"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "73490c8e753782b87d4957b324de06c6e72013abf9db9bc29adbe8fb4abf09d9"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
+metafile = true
+
+[[files]]
+file = "mods/hitbox.pw.toml"
+hash = "b24e9b29e1e879024b3f2611da909a6511b0a8dc82f1ddf397028a0325bb6386"
+metafile = true
+
+[[files]]
+file = "mods/hypixelautotip.pw.toml"
+hash = "b5a01011d6ec7d7968543cf1938c9d7695d554f1c443357d9f7119e4e7bd6170"
+metafile = true
+
+[[files]]
+file = "mods/irenehotwire.pw.toml"
+hash = "a69d4168fb6795098c7078ef2a080885a7e414b9c8ab49a5d1eab7262a50587d"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "bd2e697c65513f0faadd99e8fe5df4d5ea88d976b9bdf3677834ee4f603f7c96"
+metafile = true
+
+[[files]]
+file = "mods/libjf.pw.toml"
+hash = "cc32859257441e28f5e028ef3ccafb406525c38a781b868ffa70b743c45d9b59"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "55ef6f5dff160c36ca94fe04036204a7155efad97e56e4222c7392799475f356"
+metafile = true
+
+[[files]]
+file = "mods/notenoughcrashes.pw.toml"
+hash = "cfc1704942c130e94ffc70e3d2f5d0c39671e37fba16749ed6195a249ff5a600"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "3e379734a3815ccb92f9300344e21b7ccbf5d20e559526f7ba5c7d3e8aadc0f9"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "ace27ae7e4223adbb0a858f158dcd65d77333e0259e728d53f48381d93f5665c"
+metafile = true
+
+[[files]]
+file = "mods/polyplus.pw.toml"
+hash = "0a2ef343935208ba40c72cfc99fc14159048e67dbe67711eb0095cf576c38a37"
+metafile = true
+
+[[files]]
+file = "mods/polysprint.pw.toml"
+hash = "889e712a33699993c134000c087413827d18f8c6684cdc6f657255c8e14346df"
+metafile = true
+
+[[files]]
+file = "mods/remember-my-txt.pw.toml"
+hash = "7bb276584ddffa80ecff51755e8ac1b0cb4163d24ea7dfdf712d00af122818c7"
+metafile = true
+
+[[files]]
+file = "mods/resourcify.pw.toml"
+hash = "ec02dca2fdf054e6b4f08d9db01ff6d71d4dbed22048a62cacef3e6517983d7b"
+metafile = true
+
+[[files]]
+file = "mods/respackopts.pw.toml"
+hash = "fcb20f579bb7a2ca26dffd202988c1f879e9fc294cb7423e02da7469d4eba262"
+metafile = true
+
+[[files]]
+file = "mods/rsls.pw.toml"
+hash = "64800e8d1b0273f2f2279363d1a2c5b04e33a69208f8d570c60977ee0c61531a"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "1ba637899b473951253f28bc2a89b1d881f4ef44d9b843ed04283c7212fc6c98"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "af0825b9ad735abec3d1ba73357fb0042e48b916e05de80ab4277315fa5163d2"
+metafile = true
+
+[[files]]
+file = "mods/smartsearch.pw.toml"
+hash = "85b4fae74d6fead2a6e2ce88d67e11b2ed003be19393313704f4a8d18b30839b"
+metafile = true
+
+[[files]]
+file = "mods/soundtweaks.pw.toml"
+hash = "0fbfd84db397cc711e0d10c1d118152af4e453ee12b03a17705254d06e213700"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "186d6268e2b2ab161cb18e4f14bd514e5b604f713a4dcf65c13b51629a112c0c"
+metafile = true
+
+[[files]]
+file = "mods/tcdcommons.pw.toml"
+hash = "694881f8a2600fb68a944d13a68b5c2e0f66ee9d1ccdffc3bb8fdebe3ac000f2"
+metafile = true
+
+[[files]]
+file = "mods/walksylib.pw.toml"
+hash = "3e9c9d74b92b150ea248669b3154c65e8fed56a10e5729f4f7a304a374423e7b"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "4bf4a371640410b726476726dc602b7c6f5978dc4b973b5bdd0f31d6e98c9d54"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "a9a78c0b2990f6abb69d0f24af665ff5f24985d7b29cf65320f2e2cd1a22eda1"
+metafile = true

@@ -1,0 +1,17 @@
+id = "8LNT47ZH"
+enabled = true
+hidden = false
+name = "ChatTweaks"
+filename = "chattweaks-1.2.5+26.3.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/8LNT47ZH/versions/vi3qz5HH/chattweaks-1.2.5%2B26.3.jar"
+hash-format = "sha512"
+hash = "1bdba22906a9044e499c62fbc57c6698e5e0a7f1ab73ec025370928881d7b3e2916df8314395bb3613096c9efef869485d88f6b6af9144bb651b6937d312c3b7"
+
+[update]
+[update.modrinth]
+mod-id = "8LNT47ZH"
+version = "vi3qz5HH"

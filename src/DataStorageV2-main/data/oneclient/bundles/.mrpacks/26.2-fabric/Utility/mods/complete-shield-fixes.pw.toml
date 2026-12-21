@@ -1,0 +1,17 @@
+id = "HfLFMeJe"
+enabled = true
+hidden = false
+name = "Shield Fixes"
+filename = "ShieldFixes-2.1.0+26.2.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/HfLFMeJe/versions/iSy9AEAS/ShieldFixes-2.1.0%2B26.2.jar"
+hash-format = "sha512"
+hash = "d34c6af78726afb890cb5135a51ff361c5cb8646db9a64967a7b6f49b15a8e561fb26dd83170e57f21c1e4a62cb28597272e37e117147a50cde16de49864fab5"
+
+[update]
+[update.modrinth]
+mod-id = "HfLFMeJe"
+version = "iSy9AEAS"

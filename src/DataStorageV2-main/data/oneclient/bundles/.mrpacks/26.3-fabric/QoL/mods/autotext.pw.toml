@@ -1,0 +1,25 @@
+id = "polyfrost-autotext"
+enabled = true
+hidden = false
+name = "AutoText"
+filename = "autotext-0.1.2+26.3.jar"
+side = "client"
+type = "advanced"
+
+[overrides]
+icon = "https://raw.githubusercontent.com/Polyfrost/AutoText/main/src/main/resources/icon.png"
+name = "Auto Text"
+authors = ["Polyfrost", "anolithme"]
+description = "Send a saved chat message or command with one key press."
+
+[download]
+url = "https://github.com/Polyfrost/AutoText/releases/download/0.1.2/autotext-0.1.2%2B26.3.jar"
+hash-format = "sha256"
+hash = "0e9d38147ec2d592275650cd6335db74cf2e294dc325a1d38d0d40c36ba955e2"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^autotext-.+\\+26\\.3\\.jar$"
+slug = "Polyfrost/AutoText"
+tag = "0.1.2"

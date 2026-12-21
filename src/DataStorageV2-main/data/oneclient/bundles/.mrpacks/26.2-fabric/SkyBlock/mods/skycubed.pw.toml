@@ -1,0 +1,17 @@
+id = "znwUKvZc"
+enabled = false
+hidden = false
+name = "SkyCubed"
+filename = "SkyCubed-1.10.1.1-26.2.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/znwUKvZc/versions/ShOCzqw9/SkyCubed-1.10.1.1-26.2.jar"
+hash-format = "sha512"
+hash = "ca7118f9afd77b3780dc9b9be7286dbfd9e568fcbe7e1644216ea68744f327030da56bb4fee6faecbaed6535634fffe4b971a069840f9e0af7965bb305b27ef2"
+
+[update]
+[update.modrinth]
+mod-id = "znwUKvZc"
+version = "ShOCzqw9"

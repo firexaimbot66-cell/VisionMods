@@ -1,0 +1,17 @@
+id = "2Uev7LdA"
+enabled = true
+hidden = false
+name = "LambdaBetterGrass"
+filename = "lambdabettergrass-2.9.1+26.3.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/2Uev7LdA/versions/mPuFFZGd/lambdabettergrass-2.9.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "d6bc66589e00afa2a9952a97e208b5916a2fd22c488493776780cafe9e3d3dfffd0abbd7138778a92f39c73d6979c9091e600aa2ff6099ece97a11e389f8f9af"
+
+[update]
+[update.modrinth]
+mod-id = "2Uev7LdA"
+version = "mPuFFZGd"

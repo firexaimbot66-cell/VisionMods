@@ -1,0 +1,17 @@
+id = "Z3mvPSZb"
+enabled = true
+hidden = false
+name = "night's Hypixel SkyBlock Enchanted Books"
+filename = "SkyBlock Enchanted Books.zip"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z3mvPSZb/versions/Nw4iWfgi/SkyBlock%20Enchanted%20Books.zip"
+hash-format = "sha512"
+hash = "dc415ac5a5b984bd3d92ba095a051c0acbafc23e304e1026a4e92b217c9f2dc8c2af8125a431ed1d5fdf1741c39a1a44340c30b549fde4f8efa78bd1cde7500f"
+
+[update]
+[update.modrinth]
+mod-id = "Z3mvPSZb"
+version = "Nw4iWfgi"

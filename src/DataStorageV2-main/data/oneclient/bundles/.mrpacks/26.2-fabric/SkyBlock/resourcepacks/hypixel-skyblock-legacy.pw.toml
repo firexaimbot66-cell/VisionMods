@@ -1,0 +1,17 @@
+id = "eiWiefXD"
+enabled = false
+hidden = false
+name = "Hypixel SkyBlock Legacy"
+filename = "SkyBlock Legacy.zip"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/eiWiefXD/versions/62hIAVwR/SkyBlock%20Legacy.zip"
+hash-format = "sha512"
+hash = "d2aa7e44dec95afc36df50ca8b21223d64b39a5702d56c98387629ad053350d3e045d2cd09dc2151d1c71da7ef613da09444e07fe96232d90162bd3e6add0d8f"
+
+[update]
+[update.modrinth]
+mod-id = "eiWiefXD"
+version = "62hIAVwR"

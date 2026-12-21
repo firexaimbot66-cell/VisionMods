@@ -1,0 +1,16 @@
+id = "Iw9mZi4a"
+enabled = true
+hidden = false
+name = "Poly+ (PolyPlus)"
+filename = "polyplus-2.7.9+26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Iw9mZi4a/versions/QZvIJ53W/polyplus-2.7.9%2B26.2.jar"
+hash-format = "sha512"
+hash = "fb7abbd5225f4edb253ba422304e00b15c122591b8ad12aadadd4928899d909b060718eea57fae2a467689808958235288bd38e20defd1e5dd645e9f83d681a1"
+
+[update]
+[update.modrinth]
+mod-id = "Iw9mZi4a"
+version = "QZvIJ53W"

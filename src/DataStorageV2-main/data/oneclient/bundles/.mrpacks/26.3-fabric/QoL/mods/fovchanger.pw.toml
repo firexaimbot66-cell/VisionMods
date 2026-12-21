@@ -1,0 +1,17 @@
+id = "JyeqOA7R"
+enabled = true
+hidden = false
+name = "FOVChanger"
+filename = "fovchanger-1.0.6+26.3.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/JyeqOA7R/versions/i7I8CBy1/fovchanger-1.0.6%2B26.3.jar"
+hash-format = "sha512"
+hash = "da3d9e9d403b5b3072b8dc5ba52c88de5fecab371eeb35059ff71a85c1e473bd7d47f4cc86d12af6c20f7a04d12a479802eb71c8a5c60cc290372bcc24abfa59"
+
+[update]
+[update.modrinth]
+mod-id = "JyeqOA7R"
+version = "i7I8CBy1"

@@ -1,0 +1,17 @@
+id = "DOUdJVEm"
+enabled = false
+hidden = false
+name = "Controlify (Controller support)"
+filename = "controlify-4.1.0+mc26.2-universal.jar"
+side = "both"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/DOUdJVEm/versions/MqkosCpQ/controlify-4.1.0%2Bmc26.2-universal.jar"
+hash-format = "sha512"
+hash = "c9e0a3239977fc7ddd7cae9b1fab95186c56e984db4c75117a5b35e75a6dbda3e4e5ed83f4788c168a5e8945464d959ac6053a7b73610da3cdd95e5809a0527f"
+
+[update]
+[update.modrinth]
+mod-id = "DOUdJVEm"
+version = "MqkosCpQ"

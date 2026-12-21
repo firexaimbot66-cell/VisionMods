@@ -1,0 +1,22 @@
+name = "Vision Client 26.3 Fabric [Performance]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "Performance"
+id = "performance-26.3-fabric"
+update-url = "oneclient/generated/performance-26.3-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "653efcf07a9acfa0df1bf68823b15414be2719d895c0898b8b147dcc8316d5a3"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
+
+[options]
+acceptable-game-versions = []

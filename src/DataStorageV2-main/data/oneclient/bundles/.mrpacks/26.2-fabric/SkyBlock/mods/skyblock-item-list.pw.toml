@@ -1,0 +1,17 @@
+id = "OaKmV2nB"
+enabled = true
+hidden = false
+name = "SkyBlock Item List"
+filename = "skyblock-item-list-0.0.26+26.2.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/OaKmV2nB/versions/fwytiB2n/skyblock-item-list-0.0.26%2B26.2.jar"
+hash-format = "sha512"
+hash = "b29a3323f31288cd36088961986bdbc481d8eb313e4e6262f51adfea1c4e60f915595b48d999942595aa3bb1700efa61377cd37d7df5b6b60d3b0856e12c502e"
+
+[update]
+[update.modrinth]
+mod-id = "OaKmV2nB"
+version = "fwytiB2n"

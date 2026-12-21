@@ -1,0 +1,17 @@
+id = "9eGKb6K1"
+enabled = true
+hidden = false
+name = "Simple Voice Chat"
+filename = "voicechat-fabric-2.6.28+26.2.jar"
+side = "both"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/N9zgYMIP/voicechat-fabric-2.6.28%2B26.2.jar"
+hash-format = "sha512"
+hash = "1e29a2374ff2d74d63521d00836f743413049969e6a002592f82bb1d4f88cb6938bd4b5bdca4e7cff028a86e22aaf28ffea6eb52bfee8556c721d41b7b922fd3"
+
+[update]
+[update.modrinth]
+mod-id = "9eGKb6K1"
+version = "N9zgYMIP"

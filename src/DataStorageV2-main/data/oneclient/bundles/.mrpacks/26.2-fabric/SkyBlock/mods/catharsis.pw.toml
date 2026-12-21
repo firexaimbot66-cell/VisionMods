@@ -1,0 +1,17 @@
+id = "fc4wBpRx"
+enabled = true
+hidden = false
+name = "Catharsis"
+filename = "Catharsis-1.0.0-beta.23-26.2.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/fc4wBpRx/versions/9tkI9gF4/Catharsis-1.0.0-beta.23-26.2.jar"
+hash-format = "sha512"
+hash = "c8be6e8426ed6b87354710212c831308c23ddea26b37f0405c642323919f2ddec699ce22cb8a1221e3a791601423352054a5cbd7b68a20e19fa93d70e9345f6d"
+
+[update]
+[update.modrinth]
+mod-id = "fc4wBpRx"
+version = "9tkI9gF4"
