@@ -1,0 +1,17 @@
+id = "r8Cr8YRg"
+enabled = true
+hidden = false
+name = "PolyWeather"
+filename = "polyweather-1.3.5+1.21.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/AIWFVmtR/polyweather-1.3.5%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "b962ee68c4c17d8ddc4a2e66247b6002f3cff96ff6ef44abe4b4b53cba0829afcdd597b283826cfe484ec2766f0ed3747bafd85691179a74b45c80c613a8ce8e"
+
+[update]
+[update.modrinth]
+mod-id = "r8Cr8YRg"
+version = "AIWFVmtR"

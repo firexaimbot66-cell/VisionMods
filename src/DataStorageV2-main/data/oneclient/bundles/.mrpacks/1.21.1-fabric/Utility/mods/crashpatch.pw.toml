@@ -1,0 +1,17 @@
+id = "nZ3E8WQz"
+enabled = true
+hidden = false
+name = "CrashPatch"
+filename = "CrashPatch-2.3.3+1.21.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/nZ3E8WQz/versions/TRuourah/CrashPatch-2.3.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "0c93deab0d5572c70d6c8ff63aacaf373d6d3a1b0c1b87137dcba881b0f7f2d1465ab0ab8f89fa3964ff9d819e085fc148b890b87d1c7ad6ba48630074211abe"
+
+[update]
+[update.modrinth]
+mod-id = "nZ3E8WQz"
+version = "TRuourah"

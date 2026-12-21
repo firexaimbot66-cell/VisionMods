@@ -1,0 +1,17 @@
+id = "4Hfmgaef"
+enabled = true
+hidden = false
+name = "OverflowAnimations"
+filename = "overflowanimations-5.1.15+1.21.11-fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/4Hfmgaef/versions/qm7bJhpc/overflowanimations-5.1.15%2B1.21.11-fabric.jar"
+hash-format = "sha512"
+hash = "5345341680c5b49c14b77621296d5e7137ff8e7f1ab6ccf9edaa490979365f07d050bf294395be4f7bb89c7c8fe6063231fca4a86f86c8784942d5f43b78dd1c"
+
+[update]
+[update.modrinth]
+mod-id = "4Hfmgaef"
+version = "qm7bJhpc"

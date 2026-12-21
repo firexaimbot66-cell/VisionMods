@@ -1,0 +1,22 @@
+name = "Vision Client 1.21.11 Fabric [QoL]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "QoL"
+id = "qol-1.21.11-fabric"
+update-url = "oneclient/generated/qol-1.21.11-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "14c9e8a8d39679285fe15d34a31903e8790271f24bc468b0cb327df046ec2091"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.11"
+
+[options]
+acceptable-game-versions = []

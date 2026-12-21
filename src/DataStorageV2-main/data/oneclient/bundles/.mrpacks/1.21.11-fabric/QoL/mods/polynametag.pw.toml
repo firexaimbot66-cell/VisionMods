@@ -1,0 +1,17 @@
+id = "HK3p7LMj"
+enabled = true
+hidden = false
+name = "Vision Nametag"
+filename = "polynametag-1.5.0+1.21.11.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/HK3p7LMj/versions/O567W6Ed/polynametag-1.5.0%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "afc13216eb99c70578b675f904c221ce7ebf5e35845a26e18f4a9883b069f2bf11c6e3b7ad554beb7544050e02dc21075edadc86081c2d8c9e02178fe3217194"
+
+[update]
+[update.modrinth]
+mod-id = "HK3p7LMj"
+version = "O567W6Ed"

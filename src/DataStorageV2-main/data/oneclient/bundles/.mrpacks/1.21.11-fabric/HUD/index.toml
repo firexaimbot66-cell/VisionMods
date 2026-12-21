@@ -1,0 +1,85 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "fe9788a2876c6a92ad2a06ed0f08bd0c6d340d6f44ba196e02bea6c82fd4b8fb"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "04bdc9f74ada160d0cb9b66c96dadda8ced48f2f009a6a6844939f8b0afafa8e"
+metafile = true
+
+[[files]]
+file = "mods/better-mount-hud.pw.toml"
+hash = "c1c814f665089ade85c178113547ea2476e98579541e7d43a92ee3862d40d0a1"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "1b5594a566d821fcd91e10e22f171e5223b8983862b4a9d4ec3f9f1d8611bfee"
+metafile = true
+
+[[files]]
+file = "mods/detail-armor-bar-reconstructed.pw.toml"
+hash = "1be90d03f7be4ce032750e7399b12d646d403bd91d0ef190bc29307eb7b5c90c"
+metafile = true
+
+[[files]]
+file = "mods/evergreenhud.pw.toml"
+hash = "cee0eb413b5cbf4545748488fdec826e12e1a5090fb428964bc8ef42210b25aa"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "d26d459963a26db60cc3c66480c11a3366cdb1bbbdfa7cbb81e754bc8d5ff79a"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "76fa4a33fe1d25db1cfbe2f81a3aae2168500f0b62c2e2b9bb300772d260c24b"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "8bc084d28ddba8e106e8f4f03c8266d64513c95b8563049bb97d9c211c126f1a"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "141cc062490e6c998ad122d2b02a757dc716c87c00d3db67c2ca86177652f008"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "804f8de32f514ff8c01e027d2570afad94c2c15484d6f5d259bfaa1f2a3be083"
+metafile = true
+
+[[files]]
+file = "mods/polyplus.pw.toml"
+hash = "5d96f4bd4d21a1d10cb6abe7084672400b16087fb33245d9bf09c9d716799f07"
+metafile = true
+
+[[files]]
+file = "mods/ukulib.pw.toml"
+hash = "b60f186692a5a707fa3568fe4611e324ce4f4efc541f48118553dc19330fa159"
+metafile = true
+
+[[files]]
+file = "mods/ukus-armor-hud.pw.toml"
+hash = "379aa84a24a0fcea7527f92d02106445b767c51f3eb4e9463f45828f6e91fdac"
+metafile = true
+
+[[files]]
+file = "mods/vanillahud.pw.toml"
+hash = "0a7718cebde0655b00ad90bc8a0139c36c4ac002454b731d63340e1db78ef79e"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "9e9d710fb408814b4b2d0b8abffa355470865cfdffe05d7c2590081bc5fa451b"
+metafile = true

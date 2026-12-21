@@ -1,0 +1,17 @@
+id = "slipstream"
+enabled = true
+hidden = false
+name = "Slipstream"
+filename = "slipstream-1.21.11-fabric-0.3.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/XDGYMuZ6/versions/WoMjieYP/slipstream-1.21.11-fabric-0.3.1.jar"
+hash-format = "sha512"
+hash = "080c57ef2fbd13ef3944776672904d3370d29f26730c464e74e9e3886b4d06c5bd02386daa346d27ea2464252910b3215ef39279663963959f916f0671e89d9f"
+
+[update]
+[update.modrinth]
+mod-id = "XDGYMuZ6"
+version = "WoMjieYP"
