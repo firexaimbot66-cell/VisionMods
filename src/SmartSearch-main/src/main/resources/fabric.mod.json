@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "smartsearch",
+  "version": "${version}",
+  "name": "Vision Smart Search",
+  "description": "Semantic search for Vision Config settings. Powered by SmartSearch by Polyfrost.",
+  "license": "GPL-3.0",
+  "contact": {
+    "homepage": "https://dash.firexcloud.fun",
+    "sources": "https://github.com/Polyfrost/SmartSearch",
+    "issues": "https://github.com/Polyfrost/SmartSearch/issues"
+  },
+  "environment": "client",
+  "depends": {
+    "java": ">=21",
+    "oneconfigv1": ">=${oneconfig_version}"
+  },
+  "authors": [
+    "Polyfrost",
+    "DeDiamondPro"
+  ],
+  "entrypoints": {
+    "client": [
+      "org.polyfrost.smartsearch.entry.FabricEntryPoint"
+    ]
+  }
+}
