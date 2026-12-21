@@ -1,0 +1,175 @@
+@file:OptIn(ExperimentalDesignUiApi::class)
+
+package org.polyfrost.polyplus.client.gui
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import org.polyfrost.design.ui.ExperimentalDesignUiApi
+import org.polyfrost.design.ui.components.ControlSize
+import org.polyfrost.design.ui.components.ControlStyle
+import org.polyfrost.design.ui.components.DialogButtonLayout
+import org.polyfrost.design.ui.components.DialogTitle
+import org.polyfrost.design.ui.components.ModalDialog
+import org.polyfrost.design.ui.components.Text
+import org.polyfrost.design.ui.components.TextButton
+import org.polyfrost.design.ui.components.TextField
+import org.polyfrost.design.ui.theme.PolyTheme
+import org.polyfrost.polyplus.client.gui.events.CouponCode
+import org.polyfrost.polyplus.client.network.http.PlayersApi
+import org.polyfrost.polyplus.client.network.http.SocialApi
+import org.polyfrost.polyplus.client.network.http.responses.ReferralInfo
+import org.polyfrost.polyplus.client.social.FriendsRepository
+import org.polyfrost.polyplus.client.social.SocialErrors
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.time.OffsetDateTime
+
+@Composable
+internal fun AddFriendDialog(onDismiss: () -> Unit) {
+    var username by remember { mutableStateOf("") }
+    var error by remember { mutableStateOf<String?>(null) }
+    var sending by remember { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+
+    fun submit() {
+        val name = username.trim()
+        if (name.isEmpty() || sending) return
+        sending = true
+        error = null
+        scope.launch {
+            val id = withContext(Dispatchers.IO) { PlayersApi.lookupByUsername(name) }
+                .getOrElse {
+                    error = "Couldn't look up that player"
+                    sending = false
+                    return@launch
+                }
+            if (id == null) {
+                error = "No player found with that username"
+                sending = false
+                return@launch
+            }
+            withContext(Dispatchers.IO) { SocialApi.sendRequest(id) }
+                .onSuccess {
+                    FriendsRepository.refreshAll()
+                    SocialNotices.emit("Friend request sent to $name")
+                    sending = false
+                    onDismiss()
+                }
+                .onFailure {
+                    SocialErrors.emit("Couldn't send friend request", it)
+                    sending = false
+                }
+        }
+    }
+
+    ModalDialog(
+        onDismiss = onDismiss,
+        width = 400.dp,
+        title = { DialogTitle("Add friend") },
+        buttonLayout = DialogButtonLayout.Fill,
+        buttons = {
+            TextButton(text = "Cancel", icon = SOCIAL_ASSETS + "x-close.svg", onClick = onDismiss, modifier = Modifier.weight(1f), size = ControlSize.Large)
+            TextButton(
+                text = if (sending) "Sending…" else "Send request",
+                icon = SOCIAL_ASSETS + "user-plus-01.svg",
+                onClick = { submit() },
+                modifier = Modifier.weight(1f),
+                style = ControlStyle.Primary,
+                enabled = username.isNotBlank() && !sending,
+                size = ControlSize.Large,
+            )
+        },
+    ) {
+        Text("Enter a username to send a friend request", color = SocialTextSecondary, style = PolyTheme.current.typography.label.copy(fontWeight = FontWeight.Normal))
+        TextField(
+            value = username,
+            onValueChange = { username = it; error = null },
+            size = ControlSize.Large,
+            placeholder = "Username",
+            leadingIcon = SOCIAL_ASSETS + "search-lg.svg",
+            maxLength = 16,
+            fontSize = 14.sp,
+            onSubmit = { submit() },
+        )
+        error?.let { Text(it, color = SocialDangerText, style = PolyTheme.current.typography.small) }
+        ReferralSection(onDismiss)
+    }
+}
+
+@Composable
+private fun ReferralSection(onDismiss: () -> Unit) {
+    var info by remember { mutableStateOf<ReferralInfo?>(null) }
+    var code by remember { mutableStateOf("") }
+    var redeeming by remember { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    LaunchedEffect(Unit) {
+        info = withContext(Dispatchers.IO) { SocialApi.referral() }.getOrNull()
+    }
+    val referral = info ?: return
+
+    fun redeem() {
+        val entered = code.trim()
+        if (entered.isEmpty() || redeeming) return
+        redeeming = true
+        scope.launch {
+            withContext(Dispatchers.IO) { SocialApi.redeemReferral(entered) }
+                .onSuccess {
+                    FriendsRepository.refreshAll()
+                    SocialNotices.emit("Referral code used")
+                    onDismiss()
+                }
+                .onFailure { SocialErrors.emit("Couldn't use that referral code", it) }
+            redeeming = false
+        }
+    }
+
+    val label = PolyTheme.current.typography.label.copy(fontWeight = FontWeight.Normal)
+    Text("Your referral code", color = SocialTextSecondary, style = label)
+    CouponCode(referral.code)
+    Text(
+        "Give this to a friend who just got Vision Client. They can enter it here for a few days after they first join.",
+        color = SocialTextSecondary,
+        style = PolyTheme.current.typography.small,
+    )
+    if (referral.canRedeem()) {
+        Text("Got a friend's referral code?", color = SocialTextSecondary, style = label)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+            TextField(
+                value = code,
+                onValueChange = { code = it },
+                modifier = Modifier.weight(1f),
+                size = ControlSize.Large,
+                placeholder = "Referral code",
+                maxLength = 32,
+                fontSize = 14.sp,
+                onSubmit = { redeem() },
+            )
+            TextButton(
+                text = if (redeeming) "Using…" else "Use",
+                onClick = { redeem() },
+                style = ControlStyle.Primary,
+                enabled = code.isNotBlank() && !redeeming,
+                size = ControlSize.Large,
+            )
+        }
+    }
+}
+
+private fun ReferralInfo.canRedeem(): Boolean {
+    if (referredBy != null) return false
+    val until = redeemableUntil?.let { runCatching { OffsetDateTime.parse(it) }.getOrNull() } ?: return false
+    return OffsetDateTime.now().isBefore(until)
+}
