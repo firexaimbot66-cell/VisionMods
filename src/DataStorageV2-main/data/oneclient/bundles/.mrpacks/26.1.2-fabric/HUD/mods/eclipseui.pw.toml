@@ -1,0 +1,17 @@
+id = "99cGtHRy"
+enabled = true
+hidden = true
+name = "EclipseUI"
+filename = "EclipseUI-fabric-1.0.6-fabric-26.1.2.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/99cGtHRy/versions/WjVZoZ9s/EclipseUI-fabric-1.0.6-fabric-26.1.2.jar"
+hash-format = "sha512"
+hash = "13f0a4b86565b55357e039381fbb69a6fa74e6f3313b59abcb729c15c0e55451b8f2f2666d8e8a039c26d4cdbe9ecd049aa7af284c142141218fefe9662b4e1a"
+
+[update]
+[update.modrinth]
+mod-id = "99cGtHRy"
+version = "WjVZoZ9s"

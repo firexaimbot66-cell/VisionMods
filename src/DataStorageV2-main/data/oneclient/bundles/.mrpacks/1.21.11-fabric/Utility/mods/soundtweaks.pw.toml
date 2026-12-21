@@ -1,0 +1,17 @@
+id = "7hJZhArg"
+enabled = true
+hidden = false
+name = "SoundTweaks"
+filename = "soundtweaks-1.0.2+1.21.11.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/7hJZhArg/versions/ZFHBJeyI/soundtweaks-1.0.2%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "edff5f8c8fea408b5715fc20effb6a75fbfd1d167edfef9e5defa8c68eb027d8b389255d5d9f348ece8919bc1ed4555ae16f0b12901bb43fbb10bcedbbd5a7f1"
+
+[update]
+[update.modrinth]
+mod-id = "7hJZhArg"
+version = "ZFHBJeyI"

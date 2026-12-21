@@ -1,0 +1,23 @@
+id = "CaQ3SZNi"
+enabled = true
+hidden = false
+name = "Better Night Vision"
+filename = "betternightvision-1.0.5+1.8.9-fabric.jar"
+side = "client"
+type = "advanced"
+
+[overrides]
+name = "Better Night Vision"
+description = "Allows slight customization of the night vision effect, such as disabling it entirely and changing the warning flashing to be a smooth fade out."
+authors = ["Microcontrollers"]
+icon = "https://cdn.modrinth.com/data/CaQ3SZNi/9c1c8a46235aae5ca352a2ec9d945e762dfbb9bc_96.webp"
+
+[download]
+url = "https://cdn.modrinth.com/data/CaQ3SZNi/versions/o6Zw4Wkl/betternightvision-1.0.5%2B1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "d220d91588e23d47e25c26140d0ae884755d3496ea3cfec32e9c561af67b081715dab45a98d15cb2d126565d06c8ad76aae9b42b62c0945b9315c20dce1cad29"
+
+[update]
+[update.modrinth]
+mod-id = "CaQ3SZNi"
+version = "o6Zw4Wkl"

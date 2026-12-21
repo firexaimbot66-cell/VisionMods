@@ -1,0 +1,23 @@
+id = "uvlgIwBD"
+enabled = true
+hidden = false
+name = "Smooth Skies"
+filename = "smoothskies-2.12.2+1.8.9-fabric.jar"
+side = "client"
+type = "advanced"
+
+[overrides]
+name = "Smooth Skies"
+description = "Smooths out the skybox colors on far render distances and fixes some other skybox visual issues."
+authors = ["Microcontrollers"]
+icon = "https://cdn.modrinth.com/data/uvlgIwBD/ef58264c2e41ce607da6de486a86570eda9c74ab.png"
+
+[download]
+url = "https://cdn.modrinth.com/data/uvlgIwBD/versions/3WSoosE4/smoothskies-2.12.2%2B1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "1683685994e12ffa0b62959795c507a5d097f65d6cbede7e57ff38db8680cceaecc36c32cf9dcdeb192c71670f641a605c30dd981b635016bb07f7d50c40b5a5"
+
+[update]
+[update.modrinth]
+mod-id = "uvlgIwBD"
+version = "3WSoosE4"

@@ -1,0 +1,16 @@
+id = "eyD1lgpB"
+enabled = true
+hidden = false
+name = "HyLobby"
+filename = "HyLobby-1.0.7-1.8.9_ornithe.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eyD1lgpB/versions/5vPyGMWA/HyLobby-1.0.7-1.8.9_ornithe.jar"
+hash-format = "sha512"
+hash = "72c1affadd5d962ba207952d71db91d440e994706136f7a4fe44c086d82863785662f272e1ade9e4ff1d9801408928990319ac40b3b1c50a122400505d633ef9"
+
+[update]
+[update.modrinth]
+mod-id = "eyD1lgpB"
+version = "5vPyGMWA"

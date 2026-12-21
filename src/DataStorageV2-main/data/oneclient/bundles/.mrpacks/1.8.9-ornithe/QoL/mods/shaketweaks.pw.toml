@@ -1,0 +1,23 @@
+id = "plzVz20Z"
+enabled = true
+hidden = false
+name = "Shake Tweaks"
+filename = "shaketweaks-1.2.3+1.8.9-fabric.jar"
+side = "client"
+type = "advanced"
+
+[overrides]
+name = "Shake Tweaks"
+description = "Small tweaks to the shake effect of the screen and hand!"
+authors = ["Microcontrollers"]
+icon = "https://cdn.modrinth.com/data/plzVz20Z/eb805bf9cd46ebf3a7c860120e50c923240a3530.png"
+
+[download]
+url = "https://cdn.modrinth.com/data/plzVz20Z/versions/8FWaMoL7/shaketweaks-1.2.3%2B1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "c5da892f1d0c5ffaf59e9a5029e9822ba439a5aecda4036484ce9894ce88ca1433232bf4f1e7b5d7731fc7c3c49bf76705e1e7d3b4970112aca4cff6a87eb85c"
+
+[update]
+[update.modrinth]
+mod-id = "plzVz20Z"
+version = "8FWaMoL7"

@@ -1,0 +1,17 @@
+id = "aMcWnMHI"
+enabled = true
+hidden = false
+name = "Chat Block"
+filename = "ChatBlock-1.8.2-26.1+_fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/aMcWnMHI/versions/zBqmQUJ1/ChatBlock-1.8.2-26.1%2B_fabric.jar"
+hash-format = "sha512"
+hash = "edabce13acb8d2406e8e5de1d89e9a328b08712a7375e75d68ffd593cc7359aebc6747769320426a75cc1adef435ec1753e72663e2b70ca39d46255596a0b9f4"
+
+[update]
+[update.modrinth]
+mod-id = "aMcWnMHI"
+version = "zBqmQUJ1"

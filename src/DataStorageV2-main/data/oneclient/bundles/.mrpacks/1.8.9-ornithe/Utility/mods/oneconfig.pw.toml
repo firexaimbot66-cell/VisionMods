@@ -1,0 +1,17 @@
+id = "AibBIVmj"
+enabled = true
+hidden = true
+name = "Vision Config"
+filename = "OneConfig-1.8.9-ornithe-1.12.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/AibBIVmj/versions/pAOVQ9ZH/OneConfig-1.8.9-ornithe-1.12.1.jar"
+hash-format = "sha512"
+hash = "89637a1a17bbb03dbb4d8d0b115dfd59f5769ecb09ac355222f6755d8b1ffeaaac474864aae29d4ff1de32a5fcb34d26a01089db79d60ded533545d3e434a512"
+
+[update]
+[update.modrinth]
+mod-id = "AibBIVmj"
+version = "pAOVQ9ZH"

@@ -1,0 +1,23 @@
+id = "ranjG9Zq"
+enabled = true
+hidden = false
+name = "Mount Opacity"
+filename = "mountopacity-1.2.3-hotfix.1+1.8.9-fabric.jar"
+side = "client"
+type = "advanced"
+
+[overrides]
+icon = "https://cdn.modrinth.com/data/ranjG9Zq/eeece904b3a6bf203bd95f2ce8f699092c52d4d9_96.webp"
+name = "Mount Opacity"
+authors = ["Microcontrollers"]
+description = "Allows setting custom opacity (transparency) for entities that you are riding, making it easier to see what's in front or below you!"
+
+[download]
+url = "https://cdn.modrinth.com/data/ranjG9Zq/versions/gmHZZe0a/mountopacity-1.2.3-hotfix.1%2B1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "4da479b0f5f7f6e0c3d06dc22051372a7aa6151e855f44f50146067196036f19790add2001252d99c2910bebac0c44cc45c68673322592bd180dc7bba08cc993"
+
+[update]
+[update.modrinth]
+mod-id = "ranjG9Zq"
+version = "gmHZZe0a"

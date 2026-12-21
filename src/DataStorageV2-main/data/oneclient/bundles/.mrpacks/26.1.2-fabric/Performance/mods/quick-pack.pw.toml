@@ -1,0 +1,17 @@
+id = "pSISfJ4O"
+enabled = true
+hidden = false
+name = "quick pack"
+filename = "quick-pack-fabric-1.5.2+26.1.2.jar"
+side = "both"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/pSISfJ4O/versions/aFIiraDQ/quick-pack-fabric-1.5.2%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "33b3fd58dbb490ee2216763bca9f7489ceb456f528b47e8afd6101e9dc4a8614004c3a9fa6d9d0b543a846bafb06825e9d7d651d8d04220e4fea9309bc7d6514"
+
+[update]
+[update.modrinth]
+mod-id = "pSISfJ4O"
+version = "aFIiraDQ"

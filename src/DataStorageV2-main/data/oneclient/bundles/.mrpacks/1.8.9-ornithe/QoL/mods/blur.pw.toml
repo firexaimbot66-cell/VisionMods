@@ -1,0 +1,23 @@
+id = "Blur"
+enabled = true
+hidden = false
+name = "Blur"
+filename = "LegacyGuiBlur-6.3.8+mc1.8.9-fabric.jar"
+side = "client"
+type = "normal"
+
+[overrides]
+icon = "https://raw.githubusercontent.com/Polyfrost/Blur/ornithe-1.8.9/src/main/resources/assets/blur/icon.png"
+name = "Legacy GUI Blur"
+authors = ["Motschen", "amiralimollaei", "tterrag1098", "Pyrofab"]
+description = "Configurable blur, gradients, and fade animations behind Minecraft GUIs."
+
+[download]
+url = "https://cdn.modrinth.com/data/DAQQfcTq/versions/azzR8CPB/LegacyGuiBlur-6.3.8%2Bmc1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "6c3677a2c6563fc4a963de89225fd9ff2093431423cbb524ce5b95c97cd99db92f59a0896f812fa34d1896581c2a0f083c853c03e1d1e57a174d131fc7556498"
+
+[update]
+[update.modrinth]
+mod-id = "DAQQfcTq"
+version = "azzR8CPB"

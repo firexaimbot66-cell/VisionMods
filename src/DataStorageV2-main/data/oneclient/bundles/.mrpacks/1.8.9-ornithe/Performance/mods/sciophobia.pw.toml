@@ -1,0 +1,23 @@
+id = "UlfKEvQE"
+enabled = true
+hidden = false
+name = "Sciophobia"
+filename = "sciophobia-1.2.6+1.8.9-fabric.jar"
+side = "client"
+type = "advanced"
+
+[overrides]
+name = "Sciophobia"
+description = "Customize Minecraft's text shadow rendering globally"
+authors = ["Microcontrollers"]
+icon = "https://cdn.modrinth.com/data/UlfKEvQE/49028eeb8085be1b8c8774dcef3025082c8d693f_96.webp"
+
+[download]
+url = "https://cdn.modrinth.com/data/UlfKEvQE/versions/MhGkEwKe/sciophobia-1.2.6%2B1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "57730f95280e671abfb4ca7696589cb79aaede6e2ed5ac3bd9c129a5bd78b7eb5f4a8ced2aaeae305ed0b2b8dacad6f702a7589860992e42b63e1710693a2ef7"
+
+[update]
+[update.modrinth]
+mod-id = "UlfKEvQE"
+version = "MhGkEwKe"

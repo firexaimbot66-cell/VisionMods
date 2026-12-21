@@ -1,0 +1,16 @@
+id = "TdlcEuAc"
+enabled = true
+hidden = false
+name = "HyBridge"
+filename = "HyBridge-1.0.3-1.8.9_ornithe.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TdlcEuAc/versions/o8fJ9H0o/HyBridge-1.0.3-1.8.9_ornithe.jar"
+hash-format = "sha512"
+hash = "9ba01b9ee2d7a86268eacc550c68bb366d5f508a2831a746fe66a829247a996a18a2fea63e56cf8679108a59b6baa4c43b2f0852689316f8f4a3e76d988fb17f"
+
+[update]
+[update.modrinth]
+mod-id = "TdlcEuAc"
+version = "o8fJ9H0o"

@@ -1,0 +1,17 @@
+id = "e0M1UDsY"
+enabled = true
+hidden = true
+name = "Collective"
+filename = "collective-26.1.2-9.6.jar"
+side = "both"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/NMEsycd2/collective-26.1.2-9.6.jar"
+hash-format = "sha512"
+hash = "fd4654c6fdb164dbafc6bbd31751cdb36d2280214dcbfd97ced9bb8e081cfdf00d2062646fa67c471a5145e324e19730a0a72c8fe984ee408064dc44bfe2ca8c"
+
+[update]
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "NMEsycd2"

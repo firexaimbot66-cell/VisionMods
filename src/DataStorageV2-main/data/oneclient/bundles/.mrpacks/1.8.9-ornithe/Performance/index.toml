@@ -1,0 +1,105 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
+
+[[files]]
+file = "mods/argentum-extras.pw.toml"
+hash = "968af4bc864407eb58740393fa80754db2c29b9ec188af891750664e12f8bffa"
+metafile = true
+
+[[files]]
+file = "mods/argentum.pw.toml"
+hash = "f4d05138fb7c36f89847435fdf6ca29dd6d41872e01e6debc9325c84c61aef7b"
+metafile = true
+
+[[files]]
+file = "mods/asynclogger.pw.toml"
+hash = "f15582dd1529b7f8f429d05b9027770087f27736c3345a5aac5cdde6ede3ea2f"
+metafile = true
+
+[[files]]
+file = "mods/cera.pw.toml"
+hash = "0de46d73e8b0cbcd38829128df35987d60397f41db59fba6fdcd12eec974b0a1"
+metafile = true
+
+[[files]]
+file = "mods/exploint.pw.toml"
+hash = "4b081beeab5951a9995915b92cf705d22fb6cbc0c0675ef344a0490f8ecd68c8"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "54f7c8060d0a79b235623c558c8bc07c480ab8e2995cc866768e117705da8192"
+metafile = true
+
+[[files]]
+file = "mods/gla.pw.toml"
+hash = "1661c522c008c8556bffebfe8c368375326882d255fc880384d6a14fef844a96"
+metafile = true
+
+[[files]]
+file = "mods/legacydynamicfps.pw.toml"
+hash = "23fafd6bf2eb43ba2bd03782d0b905ef33853de62818294fe8963aaaaaba5000"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "0b9507ff310a09f12f964751f73098fe4e9af4b7d387353aef0fb803363b27b7"
+metafile = true
+
+[[files]]
+file = "mods/osl.pw.toml"
+hash = "9c01549b68bf96e100f44d07022afe70f8a0e09ac67430d0695c188a0ac49ef9"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "b0d9841a71eee2434f08baebdeca879791191f0574657a8e1921f0a00bae2d7f"
+metafile = true
+
+[[files]]
+file = "mods/polydium.pw.toml"
+hash = "71ee7d61d47a75c52701f1bd1980d5f2509e0ddc4f315a1a2e562a62057c913b"
+metafile = true
+
+[[files]]
+file = "mods/polyplus.pw.toml"
+hash = "d4d5410da6a65617a121444fbae87d31bce8ed5195103255aec98a2f6a87c6be"
+metafile = true
+
+[[files]]
+file = "mods/pylon.pw.toml"
+hash = "d9663faeba424a226dbadfac6a412a6c356e7774ff3de1e8082d73d61c3877b9"
+metafile = true
+
+[[files]]
+file = "mods/sarcio.pw.toml"
+hash = "699316a321452a5cdff0a9887c1840dda4d067bc8194a4281379b68985f0c4d7"
+metafile = true
+
+[[files]]
+file = "mods/sciophobia.pw.toml"
+hash = "cdfbe19683ba01135fe3a95498ffad146f7ae9d36877734da44b1c663708a563"
+metafile = true
+
+[[files]]
+file = "mods/slipstream.pw.toml"
+hash = "4061c7796ee3798c761732b6b65387b2454f429fddc91d2e6a300fe7044e19a6"
+metafile = true
+
+[[files]]
+file = "mods/soundfix.pw.toml"
+hash = "79d55dce9bdb55738e514538ea666226b3f7c8456e539c2ddf35c6653d4c944d"
+metafile = true
+
+[[files]]
+file = "mods/starlight.pw.toml"
+hash = "00937d56c9a3f62915e2635951f678303a12e43cbac9b345f86b6a71adef5ea1"
+metafile = true
+
+[[files]]
+file = "mods/windows-priority-boost.pw.toml"
+hash = "42fa15b7821db00e22290f2d2b1944fed4ec5b8b1bae1dfb15cc60e896b1f9c7"
+metafile = true

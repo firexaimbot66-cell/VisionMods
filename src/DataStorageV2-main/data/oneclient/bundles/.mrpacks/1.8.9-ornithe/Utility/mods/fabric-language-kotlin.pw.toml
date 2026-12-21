@@ -1,0 +1,17 @@
+id = "Ha28R6CL"
+enabled = true
+hidden = true
+name = "Fabric Language Kotlin"
+filename = "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/FabricMC/fabric-language-kotlin/releases/download/1.14.4%2Bkotlin.2.5.0/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+hash-format = "sha256"
+hash = "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b"
+
+[update]
+[update.github]
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "FabricMC/fabric-language-kotlin"
+tag = "1.14.4+kotlin.2.5.0"

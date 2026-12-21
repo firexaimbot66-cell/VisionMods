@@ -1,0 +1,23 @@
+id = "8MEn1Qsz"
+enabled = true
+hidden = false
+name = "Scroll Tweaks"
+filename = "scrolltweaks-1.0.7+1.8.9-fabric.jar"
+side = "client"
+type = "advanced"
+
+[overrides]
+name = "Scroll Tweaks"
+description = "Customizable hotbar scrolling"
+authors = ["Microcontrollers"]
+icon = "https://cdn.modrinth.com/data/8MEn1Qsz/2f09ac8558458d122825a20edc33dcdc9d60abd0_96.webp"
+
+[download]
+url = "https://cdn.modrinth.com/data/8MEn1Qsz/versions/oLNeNkt9/scrolltweaks-1.0.7%2B1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "7344f5995654d3e9ad9c21936b33f8e04fc5d8913176876d058f460b76e4ae8e6a45c29535d802ec1a89f6d904f116f7e0b80213e2832b1785b693be22eac836"
+
+[update]
+[update.modrinth]
+mod-id = "8MEn1Qsz"
+version = "oLNeNkt9"

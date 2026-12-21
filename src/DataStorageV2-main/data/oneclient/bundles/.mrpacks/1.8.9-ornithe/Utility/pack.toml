@@ -1,0 +1,22 @@
+name = "Vision Client 1.8.9 Ornithe [Utility]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "Utility"
+id = "utility-1.8.9-ornithe"
+update-url = "oneclient/generated/utility-1.8.9-ornithe.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "47c7a53819b4d167b0ac2e5511fce1e11fc6fa10e06ad36ca2dc3bc70f795ee0"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.8.9"
+
+[options]
+acceptable-game-versions = []

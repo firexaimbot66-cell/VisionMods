@@ -1,0 +1,17 @@
+id = "KMtOZMrU"
+enabled = true
+hidden = false
+name = "Keyyyyyyyy"
+filename = "Keyyyyyyyy-3.2.0+fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/KMtOZMrU/versions/LrMQqTQI/Keyyyyyyyy-3.2.0%2Bfabric.jar"
+hash-format = "sha512"
+hash = "0559e5276a7cda8090704cadfdd1b41a5828779c2fd7249cf01e161ffc5d727f30de6595190dab11124090c45f8ded01282531f338bc575f2d9f11f3f994781a"
+
+[update]
+[update.modrinth]
+mod-id = "KMtOZMrU"
+version = "LrMQqTQI"

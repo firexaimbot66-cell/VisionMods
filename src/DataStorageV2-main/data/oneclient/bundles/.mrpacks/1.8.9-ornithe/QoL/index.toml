@@ -1,0 +1,290 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
+
+[[files]]
+file = "mods/autotext.pw.toml"
+hash = "4d6b3c4725ed574efd8ce005feaccd7d787c9c6e955101a657620a94dd2f7280"
+metafile = true
+
+[[files]]
+file = "mods/better-screens.pw.toml"
+hash = "febf5cd6b3bfdcab5a45ab78f282b0242b2ca969616c9f3ea3a72927d9ffe217"
+metafile = true
+
+[[files]]
+file = "mods/betterhurtcam.pw.toml"
+hash = "01cc80b6cee5b128983588546cbe2c741dc1592f3a88a4f2e89af9c8d77cd98f"
+metafile = true
+
+[[files]]
+file = "mods/blur.pw.toml"
+hash = "e3899c2ddcbfc0a840fc308b184fcf06cab9e177eb0b324ff5fa97cbca73503a"
+metafile = true
+
+[[files]]
+file = "mods/chatblock.pw.toml"
+hash = "1efdffcbe7fdc1823405f91ece6f1af733ba5fb679e4e6efcfab7ef4abdf40bf"
+metafile = true
+
+[[files]]
+file = "mods/chatting.pw.toml"
+hash = "f049653134e0c3c5d48d05b2d6f48a85970797d05948b2e31df169f5b0bf475c"
+metafile = true
+
+[[files]]
+file = "mods/chattweaks.pw.toml"
+hash = "b27d0bbdd67d71278cd40ddba41c86e6504c5c2c2a9d4603a5d939fba7e7adbb"
+metafile = true
+
+[[files]]
+file = "mods/colorsaturation.pw.toml"
+hash = "0b469839592abe83cc78c5398eb1683cda4fc08cb09a661867ea2b0c1364223f"
+metafile = true
+
+[[files]]
+file = "mods/confirm-disconnect.pw.toml"
+hash = "29c1397f26efc78d458b50f959376ee017e3962fb29ea2a1fdbae6fe43450257"
+metafile = true
+
+[[files]]
+file = "mods/confirmresetkeys.pw.toml"
+hash = "b36e8a172c56200a12b6592eacbe16621e70c288da5be54346a1ba3526f125fe"
+metafile = true
+
+[[files]]
+file = "mods/crosshair.pw.toml"
+hash = "795cf2daa5f40a500d906a7a53010495f170555dfc0f13b9b8df0a66b20becf7"
+metafile = true
+
+[[files]]
+file = "mods/damagetint.pw.toml"
+hash = "a3f53176bc6ca4e8f458d960ed0ee8b60e2c47924c70703fb60e11738a28e7d2"
+metafile = true
+
+[[files]]
+file = "mods/droppeditemtweaks.pw.toml"
+hash = "30a9af57017ed2d386595a695f19fd493c11e5c2cfe6b85deb3bc2d0df495cb6"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "54f7c8060d0a79b235623c558c8bc07c480ab8e2995cc866768e117705da8192"
+metafile = true
+
+[[files]]
+file = "mods/favorita.pw.toml"
+hash = "6d403b698c15208798821984e6e64a64ba0866dd7933a734f7ee393413297a9e"
+metafile = true
+
+[[files]]
+file = "mods/forgecompat.pw.toml"
+hash = "f2a7525af0118a6091db60b69ef42bf80f5323a9452e1b745902da2d68b495e6"
+metafile = true
+
+[[files]]
+file = "mods/fovchanger.pw.toml"
+hash = "4df74a217572aa927acad7cf694511430e6bfb6413e7c210a98f9eb00640a8f2"
+metafile = true
+
+[[files]]
+file = "mods/freelook-oneconfig.pw.toml"
+hash = "ad8268798542e01a280429b89f3fd4d54146bcc82d63f69b3abfe1810fa985ae"
+metafile = true
+
+[[files]]
+file = "mods/glintcolorizer.pw.toml"
+hash = "e7e3790c05d15e3214fe0f1fe3d19435288355c53b448dcfb857a3e4b809c258"
+metafile = true
+
+[[files]]
+file = "mods/hybedwars.pw.toml"
+hash = "05f440836717244a434cc1f2a3a937455e42f321b8d24a824b0e2486b3af27a5"
+metafile = true
+
+[[files]]
+file = "mods/hybridge.pw.toml"
+hash = "28a7227fe2f17a99ac0f2b75cff9a337be11a3339b95271598eee1ea7449c191"
+metafile = true
+
+[[files]]
+file = "mods/hychatter.pw.toml"
+hash = "2645aa9805f6c0a4ef369e1833584a1f2f56e0f2f1806a3c3b6442e12090a778"
+metafile = true
+
+[[files]]
+file = "mods/hyinfo.pw.toml"
+hash = "abd02b368c873678ff1e29d5db95fe603b440df52732c83047c867c345c03429"
+metafile = true
+
+[[files]]
+file = "mods/hylobby.pw.toml"
+hash = "fb9088073bd04d142580a81f761cf3a2fa2bdec7d55d767a55edb69c35f976fa"
+metafile = true
+
+[[files]]
+file = "mods/keyyyyyyyy.pw.toml"
+hash = "d0fe3b85e33edd67889b04e6f0aac340adf7e302fb708e369829179acb16b9ca"
+metafile = true
+
+[[files]]
+file = "mods/legacyskinlayers.pw.toml"
+hash = "12e66cdb658ba2f4d52a8a6a746906b4fa73a966820f1fbea6a697a20223b09a"
+metafile = true
+
+[[files]]
+file = "mods/legacywaveycapes.pw.toml"
+hash = "846b685ceb0355fa67ffe87b63b1f7d48dd962d2b51f9d214daacaa704b68fc8"
+metafile = true
+
+[[files]]
+file = "mods/mountopacity.pw.toml"
+hash = "0bfb503fa8daf0267fb3dab5cd78014579640e550303785ac182226450fd961e"
+metafile = true
+
+[[files]]
+file = "mods/noteable.pw.toml"
+hash = "d9cb44e8313d7721eaad055fc3f7cebe8a703f55214d55973cebb2d357f379cb"
+metafile = true
+
+[[files]]
+file = "mods/numerical-enchantments.pw.toml"
+hash = "3349026b0abe9490daf991310a3390e0c7cc274068d8ac21f48e4b88c9f8afbf"
+metafile = true
+
+[[files]]
+file = "mods/o-itemphysiclite.pw.toml"
+hash = "879e42d842d1ae7bb59db07fb89c26b97a2a309dea92dcac642a73bfccd6bec9"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "0b9507ff310a09f12f964751f73098fe4e9af4b7d387353aef0fb803363b27b7"
+metafile = true
+
+[[files]]
+file = "mods/oofmod.pw.toml"
+hash = "8a8ed1e0aeae842497a5d7e7ba5d0569596bcbe2c4828ca9778681f2972f21c4"
+metafile = true
+
+[[files]]
+file = "mods/osl.pw.toml"
+hash = "9c01549b68bf96e100f44d07022afe70f8a0e09ac67430d0695c188a0ac49ef9"
+metafile = true
+
+[[files]]
+file = "mods/overflowparticles.pw.toml"
+hash = "bfa619220289c8b54644bf26637f522a3104e05b74033b5fbcdd9562375336e9"
+metafile = true
+
+[[files]]
+file = "mods/overlaytweaks.pw.toml"
+hash = "fb967a42dbfb69ea2f6bbca5e8916afc5540c290388a1421ca10e65a0d5532c3"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "69b5df2b5119ba234aaabf6980336060ad7da4b9b0202050e0a49562468e7ae4"
+metafile = true
+
+[[files]]
+file = "mods/polyblur.pw.toml"
+hash = "7b6ddda5ce9a0026ea00724ee1d32696b9390080586b34381f24e59bef871b59"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "b0d9841a71eee2434f08baebdeca879791191f0574657a8e1921f0a00bae2d7f"
+metafile = true
+
+[[files]]
+file = "mods/polynametag.pw.toml"
+hash = "fd1b83b6ea02a33b764fa9d7f840eccc59ddb409bbf847b5611e7d9c4ac00410"
+metafile = true
+
+[[files]]
+file = "mods/polyplus.pw.toml"
+hash = "d4d5410da6a65617a121444fbae87d31bce8ed5195103255aec98a2f6a87c6be"
+metafile = true
+
+[[files]]
+file = "mods/polytime.pw.toml"
+hash = "c4fa5668c9cddb7c7b1fba31980e4956c159a1b48e997d29b436466ddbde8055"
+metafile = true
+
+[[files]]
+file = "mods/polyweather.pw.toml"
+hash = "f3829117a47c8ea9fe88d4dafbe832be0e1069e392ab12050f1aa8e0822cf463"
+metafile = true
+
+[[files]]
+file = "mods/polyzoom.pw.toml"
+hash = "f720fca9d8917ba1d9c20550e1a83252e8c68c3d457970f3ca31b707dcdcfd0d"
+metafile = true
+
+[[files]]
+file = "mods/pylon.pw.toml"
+hash = "d9663faeba424a226dbadfac6a412a6c356e7774ff3de1e8082d73d61c3877b9"
+metafile = true
+
+[[files]]
+file = "mods/redaction.pw.toml"
+hash = "91e46a06b850decc6709a07e4d72fa8fb0e633050e187b514b8798b9ba4f5c11"
+metafile = true
+
+[[files]]
+file = "mods/rendertweaks.pw.toml"
+hash = "3ac8eeb544f9ef175d654a7f7706139c8ab70c1ed551a35793e83caa8a625afc"
+metafile = true
+
+[[files]]
+file = "mods/screencapper.pw.toml"
+hash = "2bedfe096483f31f95ece9bb8b6e37f84fea8444ec175ba07ef1f2aa8c925e7c"
+metafile = true
+
+[[files]]
+file = "mods/scrolltweaks.pw.toml"
+hash = "dedf0513171fa42cf7d10fff1f696527e6aa266090e12959abfcc731697e1b45"
+metafile = true
+
+[[files]]
+file = "mods/shaketweaks.pw.toml"
+hash = "4b8c28bd3f464dc7a4b7907bf1a64c34dcf1800a5dd54f5ba5509c63e3c952d2"
+metafile = true
+
+[[files]]
+file = "mods/smooth-scrolling-refurbished.pw.toml"
+hash = "6356e7dcfe73d291fa0b92fb796664be1b61fb5a7d590fe296434030dfff6f9e"
+metafile = true
+
+[[files]]
+file = "mods/smooth-skies.pw.toml"
+hash = "de7067b8616b3f690e4332eef311692a9091369a83463b7d7b1fa59deac20164"
+metafile = true
+
+[[files]]
+file = "mods/tipper.pw.toml"
+hash = "65bf5c41502d104aa145a4be42f24e2fe1c80ab5854c635cc12d5f3ee4aba877"
+metafile = true
+
+[[files]]
+file = "mods/tntcountdown.pw.toml"
+hash = "a09cfcc47d5152243ad1107c72f64075d2d2a33345c77e955354e26f035b9842"
+metafile = true
+
+[[files]]
+file = "mods/tooltip-scroll.pw.toml"
+hash = "a56f5b0abba3de40f0571c527092debf135bb95c441a9e61edd1aecddaaf5156"
+metafile = true
+
+[[files]]
+file = "mods/vignette-tweaks.pw.toml"
+hash = "34c90dd516a50301e1a22ca702106cd743a9b0165537abdfdf0cec53e3f7074a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/newdefault.pw.toml"
+hash = "68c6171a0131b0a52d39b08480e8bf8aca0a44f28cd2c27262f04f7e387866f3"
+metafile = true

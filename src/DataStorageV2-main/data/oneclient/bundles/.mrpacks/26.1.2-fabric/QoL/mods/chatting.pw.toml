@@ -1,0 +1,17 @@
+id = "8pJYUDNi"
+enabled = true
+hidden = false
+name = "Vision Chat"
+filename = "chatting-3.2.8+26.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/8pJYUDNi/versions/joa3qrJm/chatting-3.2.8%2B26.1.jar"
+hash-format = "sha512"
+hash = "4de7b3586c4666856fa2dfcf968b77a4705d5badfc36ea83acda0cecf031628fdc31cdf3220b0c830d6d85c9cb0ecf614e957f04e21a215a24a5a32e9297a2a6"
+
+[update]
+[update.modrinth]
+mod-id = "8pJYUDNi"
+version = "joa3qrJm"
