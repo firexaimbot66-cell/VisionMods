@@ -624,7 +624,7 @@ object PolyPlusConfig : Config("${PolyPlusConstants.ID}.json", "Vision Plus (Vis
     @JvmStatic
     @Switch(
         title = "Accept Terms of Service & Privacy Policy",
-        description = "Required for crash reports and Polyfrost's online features, like cosmetics and the client indicator. Minecraft multiplayer still works without it.",
+        description = "Required for crash reports and Vision Client's online features, like cosmetics and the client indicator. Minecraft multiplayer still works without it.",
         category = "Privacy",
     )
     var acceptedLegalTerms = true

@@ -376,10 +376,10 @@ object DandelionCompat {
         val property = Properties.dummy(id = id)
         property.title = option.name()
         property.description =
-            Component.literal("Option currently not supported by OneConfig")
+            Component.literal("Option currently not supported by Vision Config")
                 .append("\nType: ").append(controller.javaClass.simpleName ?: "Unknown")
                 .append("\nIf you need to access this option, please open the mod config manually via Mod Menu.")
-                .append("\nThe Polyfrost team will be working on adding support for this option soon!")
+                .append("\nSupport for this option is coming soon!")
         property.visualizer = Visualizer.InfoVisualizer::class.java
         property.category = category
         property.subcategory = subcategory

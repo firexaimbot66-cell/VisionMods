@@ -21,7 +21,7 @@ public class PageGroup internal constructor(public val id: String, public val ti
 
         @JvmField
         public val ONECONFIG: PageGroup =
-            PageGroup("oneconfig:oneconfig", PageText.translatable("oneconfig.pagegroup.oneconfig", "OneConfig"), 300)
+            PageGroup("oneconfig:oneconfig", PageText.translatable("oneconfig.pagegroup.oneconfig", "Vision Config"), 300)
 
         @JvmStatic
         public fun create(id: String, title: PageText, order: Int): PageGroup {

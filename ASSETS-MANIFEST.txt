@@ -7,10 +7,10 @@ base64 bundle and are restored in CI before building:
   cat vision-mods-assets.zip.b64.part* | base64 -d > /tmp/vision-mods-assets.zip
   unzip -o /tmp/vision-mods-assets.zip
 
-vision-mods-assets.zip size:   15279537 bytes
-vision-mods-assets.zip sha256: 5bee3ed545029004f1ecb892aac9f03e57c910b3cc0b9411bb328c5043cf9b6a
+vision-mods-assets.zip size:   15261769 bytes
+vision-mods-assets.zip sha256: b295a988b199f47c3c9fa79ecc34f5dbc7894c0767f559a42e76b22997207a4f
 Base64 parts: 10 (vision-mods-assets.zip.b64.part0, vision-mods-assets.zip.b64.part1, vision-mods-assets.zip.b64.part2, vision-mods-assets.zip.b64.part3, vision-mods-assets.zip.b64.part4, vision-mods-assets.zip.b64.part5, vision-mods-assets.zip.b64.part6, vision-mods-assets.zip.b64.part7, vision-mods-assets.zip.b64.part8, vision-mods-assets.zip.b64.part9)
-Bundled binary files: 133 (15525566 bytes uncompressed)
+Bundled binary files: 133 (15504925 bytes uncompressed)
 
 Bundled paths (repo-relative, restored by unzipping at repo root):
      48749  src/Chatting-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
@@ -50,7 +50,7 @@ Bundled paths (repo-relative, restored by unzipping at repo root):
      34420  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/open.ogg  sha256:6c3598cb352e5cfcfd5b029de303980a2e1ea6a11b3b60888dfb689b99250e1d
       5240  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/slider.ogg  sha256:a067f59c7dba9159a9a566e619c649d54211d8f5cf50b3b084b56654c7e6fbe3
        662  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/textures/gui/sprites/pause_menu.png  sha256:598aea02e76cb5cee8c3f65b02bba3f2ad73c0a00c2aa429258cec88d2c18243
-    451592  src/OneConfig-1/minecraft/src/main/resources/oneconfig-icon.png  sha256:593a29ac108df01a8542a00631744ca27b8a855b4e574195729d3e898a0781d4
+     295678  src/OneConfig-1/minecraft/src/main/resources/oneconfig-icon.png  sha256:0e9bd2a549464b2765e52a68871b51e6f0f29747ba0988e568bfdc5fb5133f3f
        978  src/OneConfig-1/modules/internal/src/main/resources/assets/oneconfig/brand/polyfrost.png  sha256:e834ad22386c2a07d68d61a2692e6c04ec0f5cc473fc9ddbb16c6e94c9d856c6
        374  src/OneConfig-1/modules/internal/src/main/resources/assets/oneconfig/images/head.png  sha256:3cc7b66ed3bb11ce5cc1f8f58f791db5d0db5c16ea235797e714647b72dc3ed1
      48462  src/PolyCrosshair-main/gradle/wrapper/gradle-wrapper.jar  sha256:497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7
@@ -128,7 +128,7 @@ Bundled paths (repo-relative, restored by unzipping at repo root):
        119  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/wardrobe.png  sha256:fa9c5c364a0fdd7f6cfce518a5d7fc62bafb34b2de0c4c4ca4a20d8dc873cc5e
        271  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge.png  sha256:cc8d2a4c0af8344a5ee7c3ff4e6d71a863c4d35345ffda2c37633248c225bdbc
        216  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge_outline.png  sha256:96ad29a0fa37201399c02578e47c24f384239da3408c9d64172084490faa1051
-    160405  src/PolyPlus-main/src/main/resources/icon.png  sha256:7c9a81cae2018d740883c3bf23d3ecb5fff2a250b4176577a30bf619e51ee715
+     295678  src/PolyPlus-main/src/main/resources/icon.png  sha256:0e9bd2a549464b2765e52a68871b51e6f0f29747ba0988e568bfdc5fb5133f3f
       3565  src/PolyPlus-main/src/test/resources/cosmetics/pop.ogg  sha256:df5a5205f7e05292136679722269ec42539d4a8b6bb35751e6346fba618ac34a
       2526  src/PolyPlus-main/src/test/resources/soundboard/low-rate.mp3  sha256:f3dc733569b23d2e58dbf90046ae30f97e21dcc96f012b3936685afa2b932c6f
      21389  src/PolyPlus-main/src/test/resources/soundboard/tone.flac  sha256:4b650cf21b471dde9d2108e15fd0ccd9b1e9fee69f7baf2ea1a43594df87c665

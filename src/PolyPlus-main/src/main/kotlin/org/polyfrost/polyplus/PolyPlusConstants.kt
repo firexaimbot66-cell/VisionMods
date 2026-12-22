@@ -6,7 +6,8 @@ import java.util.Properties
 
 object PolyPlusConstants {
     const val ID = "polyplus"
-    const val NAME = "PolyPlus"
+    const val NAME = "PolyPlus" // internal id: cache folder, user-agent and logger name; do not rename
+    const val DISPLAY_NAME = "Vision Plus"
 
     val IS_DEV_ENV: Boolean = FabricLoader.getInstance().isDevelopmentEnvironment
 
