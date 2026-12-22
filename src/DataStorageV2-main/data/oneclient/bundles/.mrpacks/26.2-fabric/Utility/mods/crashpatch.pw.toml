@@ -6,6 +6,12 @@ filename = "CrashPatch-2.3.3+26.2.jar"
 side = "client"
 type = "advanced"
 
+[overrides]
+name = "Vision Crash Patch"
+description = "Stop crashes from closing your game. Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+icon = "https://raw.githubusercontent.com/firexaimbot66-cell/VisionMods/main/src/CrashPatch-main/src/main/resources/icon.png"
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/CrashPatch-2.3.3%2B26.2.jar"
 hash-format = "sha512"

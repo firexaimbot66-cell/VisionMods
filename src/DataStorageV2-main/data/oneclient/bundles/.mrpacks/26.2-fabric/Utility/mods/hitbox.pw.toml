@@ -6,6 +6,11 @@ filename = "polyhitbox-1.5.0+26.2.jar"
 side = "client"
 type = "advanced"
 
+[overrides]
+name = "Vision Hitbox"
+description = "Custom hitboxes with per-hover and per-damaged colors. Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polyhitbox-1.5.0%2B26.2.jar"
 hash-format = "sha512"

@@ -6,6 +6,11 @@ filename = "vanillahud-3.5.25+26.2.jar"
 side = "client"
 type = "advanced"
 
+[overrides]
+name = "Vision Vanilla HUD"
+description = "Customize vanilla HUD elements. Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/vanillahud-3.5.25%2B26.2.jar"
 hash-format = "sha512"

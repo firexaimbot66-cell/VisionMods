@@ -6,6 +6,11 @@ filename = "polycompose-26.2-fabric-3.2.2.jar"
 side = "client"
 type = "advanced"
 
+[overrides]
+name = "Vision Compose"
+description = "Library mod for building Minecraft screens and HUDs. Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polycompose-26.2-fabric-3.2.2.jar"
 hash-format = "sha512"

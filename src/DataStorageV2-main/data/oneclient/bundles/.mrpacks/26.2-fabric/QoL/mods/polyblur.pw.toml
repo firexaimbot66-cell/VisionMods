@@ -5,6 +5,12 @@ name = "Vision Blur"
 filename = "polyblur-2.2.12+26.2.jar"
 side = "client"
 
+[overrides]
+name = "Vision Blur"
+description = "Apply motion blur in-game in way, way too many options. Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+icon = "https://raw.githubusercontent.com/firexaimbot66-cell/VisionMods/main/src/PolyBlur-main/src/main/resources/icon.png"
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polyblur-2.2.12%2B26.2.jar"
 hash-format = "sha512"

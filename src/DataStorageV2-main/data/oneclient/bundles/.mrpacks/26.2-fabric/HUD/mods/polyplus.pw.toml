@@ -5,6 +5,12 @@ name = "Vision Plus"
 filename = "polyplus-2.7.9+26.2.jar"
 side = "client"
 
+[overrides]
+name = "Vision Plus"
+description = "World hosting, friends and cosmetics for Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+icon = "https://raw.githubusercontent.com/firexaimbot66-cell/VisionMods/main/src/PolyPlus-main/src/main/resources/icon.png"
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polyplus-2.7.9%2B26.2.jar"
 hash-format = "sha512"

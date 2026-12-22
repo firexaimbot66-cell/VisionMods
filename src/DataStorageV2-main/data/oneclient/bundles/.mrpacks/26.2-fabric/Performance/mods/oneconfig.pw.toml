@@ -1,10 +1,15 @@
 id = "AibBIVmj"
 enabled = true
-hidden = true
+hidden = false
 name = "Vision Config"
 filename = "26.2-fabric-1.12.1.jar"
 side = "client"
 type = "advanced"
+
+[overrides]
+name = "Vision Config"
+description = "Access all your mod settings in one place. Vision Client config system, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
 
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/26.2-fabric-1.12.1.jar"

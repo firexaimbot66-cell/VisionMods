@@ -1,15 +1,15 @@
 id = "polyfrost-autotext"
 enabled = true
 hidden = false
-name = "AutoText"
+name = "Vision Auto Text"
 filename = "autotext-0.1.2+26.2.jar"
 side = "client"
 type = "advanced"
 
 [overrides]
 icon = "https://raw.githubusercontent.com/Polyfrost/AutoText/main/src/main/resources/icon.png"
-name = "Auto Text"
-authors = ["Polyfrost", "anolithme"]
+name = "Vision Auto Text"
+authors = ["Vision Client", "Polyfrost", "anolithme"]
 description = "Send a saved chat message or command with one key press."
 
 [download]

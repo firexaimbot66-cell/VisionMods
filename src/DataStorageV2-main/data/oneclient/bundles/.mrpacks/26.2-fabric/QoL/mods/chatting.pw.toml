@@ -6,6 +6,11 @@ filename = "chatting-3.2.9+26.2.jar"
 side = "client"
 type = "advanced"
 
+[overrides]
+name = "Vision Chat"
+description = "Advanced chat utilities and improvements. Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/chatting-3.2.9%2B26.2.jar"
 hash-format = "sha512"

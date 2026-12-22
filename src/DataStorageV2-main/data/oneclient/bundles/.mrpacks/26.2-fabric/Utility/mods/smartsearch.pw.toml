@@ -6,6 +6,11 @@ filename = "smartsearch-1.2.2.jar"
 side = "client"
 type = "advanced"
 
+[overrides]
+name = "Vision Smart Search"
+description = "Smart search for Vision Client, by Polyfrost."
+authors = ["Vision Client", "Polyfrost"]
+
 [download]
 url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/smartsearch-1.2.2.jar"
 hash-format = "sha512"

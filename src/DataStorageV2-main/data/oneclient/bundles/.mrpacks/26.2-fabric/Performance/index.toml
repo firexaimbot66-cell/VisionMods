@@ -143,7 +143,7 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "568a65dee994f0d86107abdb40d4c76bad0c351ec46d976a3c43c79f4f788710"
+hash = "f7028e75ee2be672986ad95057dea1df7f372657bdaf84dbc4bf74e56f9fd5fc"
 metafile = true
 
 [[files]]
@@ -153,7 +153,7 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "29df1cbe846ce48bfd010cbbeff543382613a5491477b132f50f1b7a88a58da7"
+hash = "4bd53ed66d898fae0fb3ab69c0a2b78e31931dc8717ad62f0d9deca2b6eaffe2"
 metafile = true
 
 [[files]]
@@ -163,7 +163,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "69ec5d93f61b6d8cc640d57a6b2e6b2e5cc5bbf7e9d951f5eae778ea90638356"
+hash = "33bf15f6162031cb172f3dc07879b3a1f5a7d9853f2ec5abe1c9cc3e10ed1628"
 metafile = true
 
 [[files]]
