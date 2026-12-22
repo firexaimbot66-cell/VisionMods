@@ -9,8 +9,11 @@ import org.apache.logging.log4j.LogManager
 import org.polyfrost.polyplus.PolyPlusConstants
 import org.polyfrost.polyplus.client.cosmetics.assets.RemoteTextures
 import org.polyfrost.polyplus.client.utils.ClientPlatform
+import java.io.ByteArrayInputStream
 import java.io.File
+import java.util.Base64
 import java.util.UUID
+import javax.imageio.ImageIO
 
 /**
  * Vision Client's own free cosmetics, equipped in the launcher Wardrobe.
@@ -107,8 +110,8 @@ internal object VisionCosmetics {
         if (RemoteTextures.isRegistered(textureId)) return textureId
         val chunks = VisionCapeTextures.pngBase64[cape.id] ?: return null
         return runCatching {
-            val png = java.util.Base64.getDecoder().decode(chunks.joinToString(""))
-            val image = javax.imageio.ImageIO.read(java.io.ByteArrayInputStream(png))
+            val png = Base64.getDecoder().decode(chunks.joinToString(""))
+            val image = ImageIO.read(ByteArrayInputStream(png))
                 ?: error("Could not decode bundled cape texture ${cape.id}")
             val rgba = ByteArray(image.width * image.height * 4)
             var i = 0
