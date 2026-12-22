@@ -9,6 +9,7 @@ import org.polyfrost.polyplus.client.cosmetics.CapeResolver
 object CapeOrder {
     private val DEFAULT_ORDER = listOf(
         CapeProvider.POLYPLUS,
+        CapeProvider.VISION,
         CapeProvider.OPTIFINE,
         CapeProvider.MINECRAFT_CAPES,
         CapeProvider.COSMETICA,
@@ -74,6 +75,10 @@ object CapeOrder {
         val saved = PolyPlusCosmeticsConfig.capeOrder.split(',').mapNotNull { CapeProvider.of(it.trim()) }
         val merged = LinkedHashSet<CapeProvider>()
         merged += CapeProvider.POLYPLUS
+        // Vision Client capes are equipped in the launcher; until the user
+        // orders them explicitly they sit right under Vision Plus instead of
+        // falling behind providers saved before this one existed.
+        if (CapeProvider.VISION !in saved) merged += CapeProvider.VISION
         merged += saved
         merged += DEFAULT_ORDER
         merged += CapeProvider.entries

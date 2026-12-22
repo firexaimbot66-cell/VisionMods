@@ -2,6 +2,7 @@ package org.polyfrost.polyplus.client.cosmetics.capes
 
 enum class CapeProvider(val id: String, val displayName: String) {
     POLYPLUS("polyplus", "Vision Plus"),
+    VISION("vision", "Vision Client"),
     MOJANG("mojang", "Minecraft"),
     OPTIFINE("optifine", "OptiFine"),
     MINECRAFT_CAPES("minecraftcapes", "MinecraftCapes"),

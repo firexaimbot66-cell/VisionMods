@@ -22,6 +22,7 @@ import net.minecraft.client.Minecraft
 import org.apache.logging.log4j.LogManager
 import org.polyfrost.polyplus.PolyPlusConstants
 import org.polyfrost.polyplus.client.cosmetics.CapeResolver
+import org.polyfrost.polyplus.client.cosmetics.vision.VisionAura
 import org.polyfrost.polyplus.client.cosmetics.CosmeticAssetCache
 import org.polyfrost.polyplus.client.cosmetics.CosmeticCatalog
 import org.polyfrost.polyplus.client.cosmetics.CosmeticLoadProgress
@@ -245,6 +246,7 @@ object PolyPlusClient {
         step("wheel replay") { WheelOverlay.registerReplay() }
         step("ping replay") { PingReplay.register() }
         step("cape refresh") { CapeResolver.register() }
+        step("vision aura") { VisionAura.register() }
 
         //? if >= 1.21.1 || = 1.8.9
         step("pets") { PetManager.register() }

@@ -73,6 +73,7 @@ import org.polyfrost.polyplus.client.cosmetics.capes.CapeProvider
 import org.polyfrost.polyplus.client.cosmetics.capes.CapeSources
 import org.polyfrost.polyplus.client.cosmetics.capes.CapeTarget
 import org.polyfrost.polyplus.client.cosmetics.capes.CapeTier
+import org.polyfrost.polyplus.client.cosmetics.vision.VisionCosmetics
 import org.polyfrost.polyplus.client.gui.lobbyshell.CustomizeKit
 import org.polyfrost.polyplus.client.network.http.responses.CosmeticGroupKey
 import org.polyfrost.polyplus.client.network.http.responses.CosmeticType
@@ -105,6 +106,7 @@ internal fun capeEntries(
     for (provider in CapeOrder.available()) {
         val hasCape = when (provider) {
             CapeProvider.POLYPLUS -> polyPlusCape != null
+            CapeProvider.VISION -> VisionCosmetics.state()?.capeValue != null
             CapeProvider.MOJANG -> (mojangState as? MojangCapeState.Loaded)?.capes?.any { it.active } == true
             CapeProvider.COSMETICA -> !CosmeticaCapeSource.signedIn() || CosmeticaCapeSource.owned().any { it.equipped }
             CapeProvider.OTHER -> otherCape
@@ -130,11 +132,35 @@ internal fun capeEntries(
                     }
                 }
             }
+            CapeProvider.VISION -> addVisionCapes(matches)
             CapeProvider.COSMETICA -> if (CosmeticaCapeSource.signedIn()) addCosmeticaCapes(matches) else add(WardrobeEntry.ModCape(provider))
             CapeProvider.OTHER -> add(if (otherCape) WardrobeEntry.ModCape(provider) else WardrobeEntry.Note("other", OTHER_EMPTY))
             else -> add(WardrobeEntry.ModCape(provider))
         }
     }
+}
+
+private fun MutableList<WardrobeEntry>.addVisionCapes(matches: (String) -> Boolean) {
+    // Free Vision Client capes (launcher Wardrobe) plus uploaded capes.
+    // Equipping here writes back to the launcher files.
+    val owned = CapeSources.managed(CapeProvider.VISION)?.owned() ?: emptyList()
+    val capes = owned.filter { matches(it.name) }
+    if (capes.isEmpty()) {
+        add(WardrobeEntry.Note("vision", "No Vision Client capes match your search."))
+    } else {
+        capes.mapTo(this) { WardrobeEntry.SourceCape(it) }
+    }
+    val aura = VisionCosmetics.equippedAura()
+    add(
+        WardrobeEntry.Note(
+            "vision-aura",
+            if (aura != null) {
+                "${aura.name} is equipped from the launcher Wardrobe and renders around you in-game."
+            } else {
+                "Equip a free Vision aura in the launcher Wardrobe and it renders around you in-game."
+            },
+        ),
+    )
 }
 
 private fun MutableList<WardrobeEntry>.addCosmeticaCapes(matches: (String) -> Boolean) {
@@ -313,6 +339,7 @@ private fun sourceName(provider: CapeProvider): String =
 private fun whoSees(provider: CapeProvider): String = when (provider) {
     CapeProvider.MOJANG -> "Everyone sees this."
     CapeProvider.POLYPLUS -> "Players with Vision Plus see this."
+    CapeProvider.VISION -> "Only you see this for now."
     CapeProvider.OTHER -> "Players with that cape mod see this."
     CapeProvider.WYNNTILS -> "Players with Wynntils see this on Wynncraft."
     else -> "Players with ${provider.displayName} see this."

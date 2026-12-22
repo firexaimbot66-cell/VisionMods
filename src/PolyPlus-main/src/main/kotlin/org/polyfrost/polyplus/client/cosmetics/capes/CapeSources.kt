@@ -8,7 +8,7 @@ import org.polyfrost.polyplus.compat.capes.WynntilsCapeSource
 
 object CapeSources {
     private val sources: Array<CapeSource?> = arrayOfNulls<CapeSource>(CapeProvider.entries.size).also { table ->
-        listOf(PolyPlusCapeSource, MojangCapeSource, CeraCapeSource, MinecraftCapesSource, CosmeticaCapeSource, OtherCapeModsSource, WynntilsCapeSource)
+        listOf(PolyPlusCapeSource, VisionCapeSource, MojangCapeSource, CeraCapeSource, MinecraftCapesSource, CosmeticaCapeSource, OtherCapeModsSource, WynntilsCapeSource)
             .forEach { table[it.provider.ordinal] = it }
     }
 
