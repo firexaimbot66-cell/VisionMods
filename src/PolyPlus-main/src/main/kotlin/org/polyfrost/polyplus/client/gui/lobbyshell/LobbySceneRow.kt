@@ -149,7 +149,7 @@ private fun SceneCardHeader(
     val reason = entry?.let(::sceneProblem)
     val problem = reason?.takeUnless { header.open }
     val title = entry?.label ?: "Automatic"
-    val detail = problem ?: entry?.let(::sceneLine)?.ifBlank { null } ?: if (entry == null) "Best recent scene" else "Polyfrost"
+    val detail = problem ?: entry?.let(::sceneLine)?.ifBlank { null } ?: if (entry == null) "Best recent scene" else "Vision Client"
     val age = entry?.takeUnless { it.bundled }?.let { sceneAge(it.capturedAt) }
     val checked = header.checked
     val turn by animateFloatAsState(if (header.open) 0f else 180f, Motion.finiteSpec(tween(SCENE_FADE_MILLIS)))
@@ -286,7 +286,7 @@ private fun automaticFacts(): List<Pair<String, String>> {
     val showing = LobbyScene.currentId?.let { id -> (LobbySceneStore.captures + LobbySceneStore.bundledScenes).firstOrNull { it.id == id }?.label }
     return listOf(
         "Picks" to "Best recent scene",
-        "Choosing from" to if (usable == 0) "Polyfrost scenes" else plural(usable, "capture"),
+        "Choosing from" to if (usable == 0) "Vision Client scenes" else plural(usable, "capture"),
         "Showing now" to (showing ?: MISSING_FACT),
     )
 }

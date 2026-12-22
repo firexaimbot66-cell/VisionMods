@@ -25,7 +25,7 @@ object StartupOverlay {
     private const val WHITE = 0xFFFFFF
     private const val LOCKUP_MARK = 28f
     private const val LOCKUP_GAP = 10f
-    private const val WORD_ASPECT = 5.3307f
+    private const val WORD_ASPECT = 6.75f
     private const val WORD_HEIGHT = 27.72f
     private const val HERO_WIDTH_SHARE = 0.36f
     private const val HERO_HEIGHT_SHARE = 0.62f

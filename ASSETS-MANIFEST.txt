@@ -7,10 +7,10 @@ base64 bundle and are restored in CI before building:
   cat vision-mods-assets.zip.b64.part* | base64 -d > /tmp/vision-mods-assets.zip
   unzip -o /tmp/vision-mods-assets.zip
 
-vision-mods-assets.zip size:   15261769 bytes
-vision-mods-assets.zip sha256: b295a988b199f47c3c9fa79ecc34f5dbc7894c0767f559a42e76b22997207a4f
+vision-mods-assets.zip size:   15378464 bytes
+vision-mods-assets.zip sha256: 4f948311f253e730dfbd349d34137b27afb8585c96a52d98d0a59e83e542ad19
 Base64 parts: 10 (vision-mods-assets.zip.b64.part0, vision-mods-assets.zip.b64.part1, vision-mods-assets.zip.b64.part2, vision-mods-assets.zip.b64.part3, vision-mods-assets.zip.b64.part4, vision-mods-assets.zip.b64.part5, vision-mods-assets.zip.b64.part6, vision-mods-assets.zip.b64.part7, vision-mods-assets.zip.b64.part8, vision-mods-assets.zip.b64.part9)
-Bundled binary files: 133 (15504925 bytes uncompressed)
+Bundled binary files: 133 (15621796 bytes uncompressed)
 
 Bundled paths (repo-relative, restored by unzipping at repo root):
      48749  src/Chatting-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98
@@ -50,7 +50,7 @@ Bundled paths (repo-relative, restored by unzipping at repo root):
      34420  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/open.ogg  sha256:6c3598cb352e5cfcfd5b029de303980a2e1ea6a11b3b60888dfb689b99250e1d
       5240  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/sounds/ui/slider.ogg  sha256:a067f59c7dba9159a9a566e619c649d54211d8f5cf50b3b084b56654c7e6fbe3
        662  src/OneConfig-1/minecraft/src/main/resources/assets/oneconfig/textures/gui/sprites/pause_menu.png  sha256:598aea02e76cb5cee8c3f65b02bba3f2ad73c0a00c2aa429258cec88d2c18243
-     295678  src/OneConfig-1/minecraft/src/main/resources/oneconfig-icon.png  sha256:0e9bd2a549464b2765e52a68871b51e6f0f29747ba0988e568bfdc5fb5133f3f
+    295678  src/OneConfig-1/minecraft/src/main/resources/oneconfig-icon.png  sha256:0e9bd2a549464b2765e52a68871b51e6f0f29747ba0988e568bfdc5fb5133f3f
        978  src/OneConfig-1/modules/internal/src/main/resources/assets/oneconfig/brand/polyfrost.png  sha256:e834ad22386c2a07d68d61a2692e6c04ec0f5cc473fc9ddbb16c6e94c9d856c6
        374  src/OneConfig-1/modules/internal/src/main/resources/assets/oneconfig/images/head.png  sha256:3cc7b66ed3bb11ce5cc1f8f58f791db5d0db5c16ea235797e714647b72dc3ed1
      48462  src/PolyCrosshair-main/gradle/wrapper/gradle-wrapper.jar  sha256:497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7
@@ -92,8 +92,8 @@ Bundled paths (repo-relative, restored by unzipping at repo root):
      46831  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/mount-opacity.png  sha256:0ae14e1d327eae875249062d59865e1efe1193552a6108353e9641565dbb801f
      29105  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/overlay-fire.png  sha256:30188b0336fa186118800026a2ed4ae0b439664d6172d9714a9a748a3a9053b5
      22033  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/guides/overlay-shield.png  sha256:8fa2ff2b6c5c8a37469f268e1e631f8018eb7b2c8a4d81c45fa66b9c8dab177e
-    398535  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/hudfirst/hud-editor.png  sha256:22b9115ce8fb16a19911670395cb6eca41444bc51e336766b6ca60b68d878721
-    182541  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/hudfirst/mods-menu.png  sha256:2447b04dd794fb18481b08754dbc938d6df3b04fe3dcef9af22e6907941c58fd
+    473412  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/hudfirst/hud-editor.png  sha256:275c54472cd8ad43065f1b7d55c1accb8fe2e072a28f41886c8e0d2f0a3b4208
+    214320  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/hudfirst/mods-menu.png  sha256:accedc2b8bc2b61f033238a4322eabbbb0e13bc242c84418343b33df957b63b6
     381140  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/motion-test.png  sha256:92587bedaac19e7ed76debf06f72c91eabcc08a0b6602d7159df6b818cd9fc22
     267871  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/mountopacity/mount-full.png  sha256:28e31441de79fc9f2c86d3842b7205add09fb76f7482662c18b0fd0461d8422d
     278327  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/mountopacity/mount-scene.png  sha256:ff92fb36240cb292e4621b18ddc5341a0156ff0ef0a8f2881ff2e99de357afed
@@ -110,32 +110,31 @@ Bundled paths (repo-relative, restored by unzipping at repo root):
      19267  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-5.png  sha256:5913f9deac91f370d8a46ad6e39610d909185dee024f5f9c2607fcbfff04a9e3
      19170  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-6.png  sha256:73c4dce3891f5700e05619b8608c0d925d50982261fdf3abee7d3726cf2c0662
      19784  src/PolyPlus-main/src/main/resources/assets/polyplus/onboarding/waveycapes/wave-7.png  sha256:69291b6ddf2637b8182fa8b70f7fceed2212f96817e112d2719bc7e08c3289cb
-      5294  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_128.png  sha256:ccf870021cd50e2dba6d3c8a9607fcade20048ccaf64f730606857447d2afaae
-     11762  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_256.png  sha256:6f19dfcb9cfad3c6cee7b6b2757036933e664d728ccda7f0cac7fb54a624b222
-      2472  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_64.png  sha256:5a9a9f83913fd8eb0840c4a66b70781118f18d3b8b7ebe26a830e6e83695c4e6
+      4169  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_128.png  sha256:c8585eced9616fa5aa468ebe913671809f948dd2de9db55468d9676615e33dca
+      9992  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_256.png  sha256:952b6bbfcb1693d5c5aed9a4926ddc1f0b15d08804a350e2b681cbd5af88b637
+      1434  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/mark_64.png  sha256:9ab5aff760d8a37d1e2296a756cc2c6827f43b28bcb8fa82cdeaaddc26a24d8a
         70  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/pixel.png  sha256:d5a51b6aed15684ec8c123e30fe5703155359d6543b6d7b47cb5766ef44939de
-      8550  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_108.png  sha256:ba5a8a5f8ae05097057af66397a6330267b89e5e4d225ee5b5c951c6bd798930
-     17490  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_216.png  sha256:6e173868d9fa47de2e08555411f6d95e7ba5905ec843bcb24d6bb69b849c33a1
-      4644  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_54.png  sha256:84a527dcb5ffffb4aeb3c685a48bb4465eaba218b1ce74dd7385f6d8d297a01d
-      1556  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge.png  sha256:03ec302cff67ac6e4fe168a09c7a53a6f92e51760ce2a933359c3f8a432f95da
-      9505  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge_font.png  sha256:046da8619e434dfdc5e64e105c5e3693bc6a30431cacb32533c7dff5a68d36be
-      5622  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge_head.png  sha256:344c3a1da8e29e9a5cfce0ea27e485a24bee57f94bc90e6bbbbc83b7d4b9a6a1
+     13155  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_108.png  sha256:0594fefc8702fe9181741a04d2a176bf7fef085d896738e5842b0cb0552ca74b
+     25343  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_216.png  sha256:e7905d05c317fd7ec054942d1c1d65d65562df1f81b4340e1b8ee2e44a482187
+      7036  src/PolyPlus-main/src/main/resources/assets/polyplus/startup/word_54.png  sha256:434d462dc8ecf160c0bb2b9b644e2efa9db8c439f282042514f9723186d61e10
+       941  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge.png  sha256:e9280f9eeecc30789307f5567b225ca970666c0167ade0606f015d610850f88c
+      8877  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge_font.png  sha256:9389752d6e2c5574f28de31f09a50cda77327d09066c887dc4b767ad0fe80fff
+      5296  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/badge_head.png  sha256:4abfa8887f820b0837065eb96196822bee1c86ece4cf816e51c8840e47852f4e
    1882732  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/emoji/emoji_0.png  sha256:3f2309de60bff4ac24c9d37d708455e2cf87d6b2b9c69636d5346198eed1405c
        102  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/entity/herobrine_eyes.png  sha256:8a9e1491959cad1dd71bc6ea0fb9805f3dbb031025502e98cb4589e6d75ebd4f
        112  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/host-world.png  sha256:f641a2e2f5bb72afeec0cbacef532b011d6f0dc33f29b41d09f3d49191556314
        132  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/settings.png  sha256:639d85fee643821913f136018c3cf1e32bd146acd2d4207031ecd7732902f0bf
        110  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/social.png  sha256:e6327ca068bd0c4f28ccba8239afd1cc4a7843c846518144c1f198bdd9c86799
        119  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/gui/pause/wardrobe.png  sha256:fa9c5c364a0fdd7f6cfce518a5d7fc62bafb34b2de0c4c4ca4a20d8dc873cc5e
-       271  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge.png  sha256:cc8d2a4c0af8344a5ee7c3ff4e6d71a863c4d35345ffda2c37633248c225bdbc
-       216  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge_outline.png  sha256:96ad29a0fa37201399c02578e47c24f384239da3408c9d64172084490faa1051
-     295678  src/PolyPlus-main/src/main/resources/icon.png  sha256:0e9bd2a549464b2765e52a68871b51e6f0f29747ba0988e568bfdc5fb5133f3f
+       616  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge.png  sha256:8fb2b381f4591f6c3e4cb1b68a921696828d3f8b21573419215b457dc882538d
+       738  src/PolyPlus-main/src/main/resources/assets/polyplus/textures/nameplate/badge_outline.png  sha256:723f4a7acd49c7b2f124b5f67cc1179649e3b1fcdde360447201d4f6b51f012d
+    295678  src/PolyPlus-main/src/main/resources/icon.png  sha256:0e9bd2a549464b2765e52a68871b51e6f0f29747ba0988e568bfdc5fb5133f3f
       3565  src/PolyPlus-main/src/test/resources/cosmetics/pop.ogg  sha256:df5a5205f7e05292136679722269ec42539d4a8b6bb35751e6346fba618ac34a
       2526  src/PolyPlus-main/src/test/resources/soundboard/low-rate.mp3  sha256:f3dc733569b23d2e58dbf90046ae30f97e21dcc96f012b3936685afa2b932c6f
      21389  src/PolyPlus-main/src/test/resources/soundboard/tone.flac  sha256:4b650cf21b471dde9d2108e15fd0ccd9b1e9fee69f7baf2ea1a43594df87c665
       6830  src/PolyPlus-main/src/test/resources/soundboard/tone.mp3  sha256:e16f1954756b2ae07d0a551cd46a739b8b54a5d1efc750dde81a41d166f3a027
      23979  src/PolyPlus-main/src/test/resources/soundboard/tone24.flac  sha256:3f21af7350fd7d7bbcb58b46500810362c43432d38e8fc8c5bab771a4f0ca249
      11108  src/PolyPlus-main/src/test/resources/soundboard/tone8.flac  sha256:b20bb96052d9a91960410434b27474c827bb091bf1824f40af4a7cd555042634
-
      47505  src/BehindYouV3-main/gradle/wrapper/gradle-wrapper.jar  sha256:7a9ce74cff467ca1bf60a4fcd9f05185acceda4d0f382434d393e17864262c5d
      46337  src/BehindYouV3-main/src/main/resources/icon.png  sha256:838171c15f143a1a1affc86f1b696805133f88b087688414c058d979985b702d
      48749  src/CrashPatch-main/gradle/wrapper/gradle-wrapper.jar  sha256:3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98

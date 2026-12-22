@@ -261,7 +261,7 @@ object LobbySceneStore {
 
     fun worldName(entry: LobbySceneEntry): String = when {
         entry.worldName.isNotBlank() -> entry.worldName
-        entry.bundled -> "Polyfrost"
+        entry.bundled -> "Vision Client"
         !entry.renamed && entry.label.isNotBlank() -> entry.label
         else -> entry.world.substringAfter(':')
     }
