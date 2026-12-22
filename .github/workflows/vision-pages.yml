@@ -1,0 +1,109 @@
+# VisionMods: build the DataStorage site and deploy it to GitHub Pages.
+# FIRE: add this file as .github/workflows/vision-pages.yml in VisionMods,
+# then set Settings -> Pages -> Build and deployment -> Source:
+# "GitHub Actions" (currently Pages serves the repo root via Jekyll,
+# which is why /oneclient/bundles/stable/metadata.json 404s).
+# Then Actions -> Vision DataStorage Pages -> Run workflow.
+#
+# Result: https://firexaimbot66-cell.github.io/VisionMods/ serves the
+# DataStorage build output, i.e. the launcher paths work verbatim:
+#   /oneclient/bundles/stable/metadata.json   (+ stable/*.mrpack)
+#   /oneclient/bundles/nightly/metadata.json  (+ nightly/*.mrpack)
+#   /oneclient/versions/metadata.json, /oneclient/versions/art/...
+#   /oneclient/tos.json, bad-mods.json, improvements.json, ...
+# The oneclient/ segment is kept on purpose: launcher code formats
+# "{META_URL_BASE}/oneclient/..." everywhere, so no code change needed
+# beyond flipping META_URL_BASE to the Pages URL (no trailing slash).
+#
+# Notes:
+# - generate-bundles.sh exports all 30 packwiz packs to .mrpack using
+#   Polyfrost's packwiz fork (setup-packwiz.sh go-builds it; the
+#   runner has Go). It needs network for Modrinth metadata.
+# - Nightly = copy of stable with rewritten paths (NOT upstream
+#   generate-nightly.sh, which bumps mods to newest Modrinth builds
+#   and could pull untested jars). Nightly toggle then serves the
+#   same bundles instead of 404ing.
+# - build-site.sh copies data/ minus dotfiles (so .mrpacks sources
+#   are not published), copies metadata.json into stable/, and
+#   resolves ${sha1(...)} templates against the generated .mrpacks.
+#   It must run AFTER generate-bundles.sh or template.js fails.
+# - tos.json in the tree is still Polyfrost/Atmofrost legal text.
+#   Replace with FIRE's own terms before pointing real users here.
+name: Vision DataStorage Pages
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "src/DataStorageV2-main/**"
+      - ".github/workflows/vision-pages.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: src/DataStorageV2-main
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: src/DataStorageV2-main/package.json
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: src/DataStorageV2-main/pnpm-lock.yaml
+
+      - name: Install node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate stable bundles (.mrpack)
+        run: |
+          chmod +x ./scripts/*.sh
+          ./scripts/generate-bundles.sh
+          ls -lh data/oneclient/bundles/stable/
+
+      - name: Mirror stable as nightly
+        run: |
+          mkdir -p data/oneclient/bundles/nightly
+          cp data/oneclient/bundles/stable/*.mrpack data/oneclient/bundles/nightly/
+          sed 's#/oneclient/bundles/stable/#/oneclient/bundles/nightly/#g' \
+            data/oneclient/bundles/metadata.json \
+            > data/oneclient/bundles/nightly/metadata.json
+          ls data/oneclient/bundles/nightly/ | head
+
+      - name: Build site
+        run: |
+          ./scripts/build-site.sh "$GITHUB_WORKSPACE/_site"
+          test -f "$GITHUB_WORKSPACE/_site/oneclient/bundles/stable/metadata.json"
+          test -f "$GITHUB_WORKSPACE/_site/oneclient/bundles/nightly/metadata.json"
+          test -f "$GITHUB_WORKSPACE/_site/oneclient/tos.json"
+          grep -q '\${sha1' "$GITHUB_WORKSPACE/_site/oneclient/bundles/stable/metadata.json" \
+            && { echo "ERROR: unresolved sha1 template"; exit 1; } || true
+          ls "$GITHUB_WORKSPACE/_site/oneclient/bundles/stable/" | head -40
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
