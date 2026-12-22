@@ -1,11 +1,15 @@
 # Vision Client in-game mods — build Fabric 26.2 jars
 # FIRE: put this file at .github/workflows/vision-mods-build.yml in the
-# VisionMods repo (repo root must contain src/ with the 12 source trees,
+# VisionMods repo (repo root must contain src/ with the 18 source trees,
 # plus the vision-mods-assets.zip.b64.part* binary bundle at repo root).
 # Builds OneConfig (Vision Config) first, then the 4 satellite mods,
 # then the 5 batch-B mods (Vision Time, Vision Color Saturation,
 # Vision Damage Tint, Vision Smart Search, Vision Compose),
-# then PolyPlus (Vision Plus).
+# then PolyPlus (Vision Plus), then the 6 phase-2 mods (Vision Blur,
+# Vision Vanilla HUD, Vision Behind You, Vision Crash Patch,
+# Vision Hitbox, Vision Weather). Phase-2 binaries (gradle wrappers +
+# icons) are in the assets bundle, restored by the first step, so no
+# upstream fetch is needed for them.
 # Satellites compile against OneConfig from Polyfrost's maven (API only);
 # at runtime our Vision Config jar satisfies their oneconfigv1 dependency.
 name: Vision Mods Build (26.2)
@@ -18,7 +22,7 @@ on:
       - ".github/workflows/vision-mods-build.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -215,6 +219,54 @@ jobs:
           chmod +x gradlew
           ./gradlew :26.2-fabric:build --no-daemon -x test
 
+      # Phase-2 mods (round 5). All six are stonecutter trees with a
+      # plain 26.2 node (verified in settings.gradle.kts /
+      # stonecutter.properties.toml), so :26.2:build like the
+      # satellites. BehindYouV3's upstream default branch is 3.x;
+      # its tree here is src/BehindYouV3-main. Steps are conditional
+      # on the tree being present, like Vision Plus above.
+      - name: Build Vision Blur (PolyBlur) 26.2
+        if: hashFiles('src/PolyBlur-main/gradlew') != ''
+        working-directory: src/PolyBlur-main
+        run: |
+          chmod +x gradlew
+          ./gradlew :26.2:build --no-daemon -x test
+
+      - name: Build Vision Vanilla HUD (VanillaHUD) 26.2
+        if: hashFiles('src/VanillaHUD-main/gradlew') != ''
+        working-directory: src/VanillaHUD-main
+        run: |
+          chmod +x gradlew
+          ./gradlew :26.2:build --no-daemon -x test
+
+      - name: Build Vision Behind You (BehindYouV3) 26.2
+        if: hashFiles('src/BehindYouV3-main/gradlew') != ''
+        working-directory: src/BehindYouV3-main
+        run: |
+          chmod +x gradlew
+          ./gradlew :26.2:build --no-daemon -x test
+
+      - name: Build Vision Crash Patch (CrashPatch) 26.2
+        if: hashFiles('src/CrashPatch-main/gradlew') != ''
+        working-directory: src/CrashPatch-main
+        run: |
+          chmod +x gradlew
+          ./gradlew :26.2:build --no-daemon -x test
+
+      - name: Build Vision Hitbox (PolyHitbox) 26.2
+        if: hashFiles('src/PolyHitbox-main/gradlew') != ''
+        working-directory: src/PolyHitbox-main
+        run: |
+          chmod +x gradlew
+          ./gradlew :26.2:build --no-daemon -x test
+
+      - name: Build Vision Weather (PolyWeather) 26.2
+        if: hashFiles('src/PolyWeather-main/gradlew') != ''
+        working-directory: src/PolyWeather-main
+        run: |
+          chmod +x gradlew
+          ./gradlew :26.2:build --no-daemon -x test
+
       # Collect every mod jar, excluding sources/dev/shadow jars and
       # SmartSearch's Ornithe variant (fabric jar only for it).
       - name: Collect jars
@@ -238,7 +290,8 @@ jobs:
 # 2. Pointing the DataStorageV2 bundle entries (src/DataStorageV2-main
 #    .mrpacks mods/*.pw.toml for oneconfig/chatting/evergreenhud/
 #    polycrosshair/polynametag/polytime/colorsaturation/damagetint/
-#    smartsearch/polycompose/polyplus) at those Release URLs with new sha512
+#    smartsearch/polycompose/polyplus/polyblur/vanillahud/behindyouv3/
+#    crashpatch/polyhitbox/polyweather) at those Release URLs with new sha512
 #    hashes and filenames, dropping their [update.modrinth] sections.
 # 3. Hosting the built DataStorage site (scripts/build-site.sh output)
 #    on GitHub Pages and setting the launcher META_URL_BASE constant
@@ -246,3 +299,17 @@ jobs:
 #    so instances download Vision jars instead of Polyfrost's.
 # The installer workflow itself is unchanged; the launcher seeds
 # instances from the hosted bundles at runtime.
+
+      - name: Publish jars to Release (mods-26.2-v1)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          sha512sum *.jar > SHA512SUMS.txt
+          cat SHA512SUMS.txt
+          ls -lh
+          if gh release view mods-26.2-v1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload mods-26.2-v1 *.jar SHA512SUMS.txt --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create mods-26.2-v1 *.jar SHA512SUMS.txt --repo "$GITHUB_REPOSITORY" --title "Vision Mods 26.2 v1" --notes "Vision Client in-game mod jars (Minecraft 26.2 Fabric), built from src/ by vision-mods-build.yml. Display-rebranded forks; see README for attribution/licenses."
+          fi
