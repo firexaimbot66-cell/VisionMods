@@ -1,7 +1,7 @@
 id = "6zatK8W5"
 enabled = true
 hidden = false
-name = "DamageTint"
+name = "Vision Damage Tint"
 filename = "damagetint-3.8.0+26.3.jar"
 side = "client"
 type = "advanced"

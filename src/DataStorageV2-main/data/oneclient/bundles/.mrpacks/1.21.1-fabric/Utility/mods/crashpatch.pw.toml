@@ -1,7 +1,7 @@
 id = "nZ3E8WQz"
 enabled = true
 hidden = false
-name = "CrashPatch"
+name = "Vision Crash Patch"
 filename = "CrashPatch-2.3.3+1.21.1.jar"
 side = "client"
 type = "advanced"

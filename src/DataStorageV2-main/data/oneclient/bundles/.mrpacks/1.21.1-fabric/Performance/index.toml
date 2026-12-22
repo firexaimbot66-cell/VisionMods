@@ -156,7 +156,7 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "47afceb9d81ceb103e675b784d2a0a2fafdceb6f1d4b49a0915b782a28c16dd2"
+hash = "56f886b1f632f20ed9d83484bb09f644f025e08fb0a71042363dd37eb8c31a3a"
 metafile = true
 
 [[files]]
@@ -166,7 +166,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "58cb4bb8547338abffa800fecbd4c52cea9b5fe70b6b75cd7e4cb8cfc4f8faa8"
+hash = "ff675b65c8f317f085470b74384df64383036a3d7a9d79331577809894112c62"
 metafile = true
 
 [[files]]

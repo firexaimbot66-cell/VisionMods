@@ -1,7 +1,7 @@
 id = "N5EQhK31"
 enabled = true
 hidden = false
-name = "SmartSearch"
+name = "Vision Smart Search"
 filename = "smartsearch-1.2.2-ornithe.jar"
 side = "client"
 type = "advanced"

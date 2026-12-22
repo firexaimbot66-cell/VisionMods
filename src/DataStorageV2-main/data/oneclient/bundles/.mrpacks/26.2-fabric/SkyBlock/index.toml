@@ -46,12 +46,12 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "ace27ae7e4223adbb0a858f158dcd65d77333e0259e728d53f48381d93f5665c"
+hash = "f07550ad0bdd33b451209b1e8bf79d559e8542cf8793d9839e031711fd85330b"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "0a2ef343935208ba40c72cfc99fc14159048e67dbe67711eb0095cf576c38a37"
+hash = "d3ce9d43f5288045fe5d1641890d33e9718c2340c0dc1115bc02a0fad4f58cc4"
 metafile = true
 
 [[files]]

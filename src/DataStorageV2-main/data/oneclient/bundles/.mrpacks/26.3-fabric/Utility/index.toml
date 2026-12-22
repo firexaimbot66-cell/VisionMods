@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/behindyou.pw.toml"
-hash = "07efb7cf0bea6b2be960568ed80ca786713c9b8ea60594aa21a6e651e0a1f41d"
+hash = "b34b793b61de43aa7cb66c3c6bf426a0c58b85fe585ff6d1e194d81972a1783e"
 metafile = true
 
 [[files]]
@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/crashpatch.pw.toml"
-hash = "3cdf90497ef94b4f3d2ad346e4f5d2864b7c99f48ee2acc1a773329884ae8eb7"
+hash = "73016921f3ce9d581bc0b73d5a4e7a3bd690e04a96b1de3b43acf1f212adb49d"
 metafile = true
 
 [[files]]
@@ -76,7 +76,7 @@ metafile = true
 
 [[files]]
 file = "mods/hitbox.pw.toml"
-hash = "99cbeaf0e97afd4d6de11b094f401d42e4532320a4333d9d85e5d1b8ebe85139"
+hash = "03189add902ffe4ea0c197f060543f9d27610b18c9b8224d09568df3ed1b3d5b"
 metafile = true
 
 [[files]]
@@ -121,17 +121,17 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "772e398f895c16f5387f77d437514864c846eaa678442ca816869259d83b7bcb"
+hash = "f550e2bd0c26b609959114d4e0c5b8b0dbba439676187e8e9b285f8294c1df45"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "340032c8527e15ccd9f7e7877e2b9123d7b0f25998198f86d33366abcdaa58b0"
+hash = "b543f5bb45cfd1549167c7cb550883e1b59e0dfd6ce94e6e0848fb6ae964ee1c"
 metafile = true
 
 [[files]]
 file = "mods/polysprint.pw.toml"
-hash = "1b6888da416012d32cd42e420b50d8c008bb222469463cbee7f4c7107ea05a44"
+hash = "0052104d1eeaf7b4d97fba203faaf70f62d52c07032690a9f6e41c8290513ede"
 metafile = true
 
 [[files]]
@@ -166,7 +166,7 @@ metafile = true
 
 [[files]]
 file = "mods/smartsearch.pw.toml"
-hash = "85b4fae74d6fead2a6e2ce88d67e11b2ed003be19393313704f4a8d18b30839b"
+hash = "881a0fa9d401eb496c77bac2e6be6f60a06087bef20f244577eae484c4a45679"
 metafile = true
 
 [[files]]

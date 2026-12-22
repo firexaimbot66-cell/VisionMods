@@ -1,7 +1,7 @@
 id = "eHe8QhtD"
 enabled = true
 hidden = true
-name = "PolyCompose"
+name = "Vision Compose"
 filename = "polycompose-26.2-fabric-3.2.2.jar"
 side = "client"
 type = "advanced"

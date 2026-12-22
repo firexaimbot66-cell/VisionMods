@@ -61,7 +61,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorsaturation.pw.toml"
-hash = "1c44ff2749032d8532ce3bebaccd02d6535edb27b9f391cfc93127d0803e0199"
+hash = "76c3c202e6c7708df5b4157aa33c07897159ac5ccce836e60cfe803b327cd717"
 metafile = true
 
 [[files]]
@@ -91,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/damagetint.pw.toml"
-hash = "2c650864fe72a40326ca7407807af7f8ff01d6d9dc84114af5c5e4f47b3809bf"
+hash = "f1a3d060180605e4291d8ee5bf2e8e85033620daafd789d4b3fd6ed4433df2bb"
 metafile = true
 
 [[files]]
@@ -261,12 +261,12 @@ metafile = true
 
 [[files]]
 file = "mods/polyblur.pw.toml"
-hash = "3f4c5a1c6e9ca29a06fbda499c6e14ffab5eb2be7e9890367bd41507821c914e"
+hash = "97bcc45d51b8e91945810d4382227a695403829224eda1723eef96b30c151238"
 metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "804f8de32f514ff8c01e027d2570afad94c2c15484d6f5d259bfaa1f2a3be083"
+hash = "d232f7f8a7043bc9d8386166c4e2efe8b6c58a66a25c57d6ce0863599b515aa8"
 metafile = true
 
 [[files]]
@@ -276,12 +276,12 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "5d96f4bd4d21a1d10cb6abe7084672400b16087fb33245d9bf09c9d716799f07"
+hash = "4888a192f424de4d4826d2052a12894c6d35015e9686339e9b59bf83d7fa75f9"
 metafile = true
 
 [[files]]
 file = "mods/polytime.pw.toml"
-hash = "da18d58e8cd653f12f726b895e14eb9bb304452b93953eb121bc1ff319749a4a"
+hash = "52c9df80a002378cb8c0a05ba87997b32b38103c303cc7fa9f9c88b35b6ed90d"
 metafile = true
 
 [[files]]
@@ -291,7 +291,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyweather.pw.toml"
-hash = "7d13346094a0ba8a93a63ae3879e1d22ea45909aa1f5eb0313b38a3175b8690c"
+hash = "d2d8bad3c52340cca915d106b93734e65ce9951e4cd4802502cfd82ee258306d"
 metafile = true
 
 [[files]]

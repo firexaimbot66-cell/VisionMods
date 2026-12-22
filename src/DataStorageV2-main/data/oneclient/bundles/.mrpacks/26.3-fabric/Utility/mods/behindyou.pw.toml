@@ -1,7 +1,7 @@
 id = "sAFPANmp"
 enabled = true
 hidden = false
-name = "BehindYouV3"
+name = "Vision Behind You"
 filename = "behindyouv3-3.5.3+26.3.jar"
 side = "client"
 type = "advanced"

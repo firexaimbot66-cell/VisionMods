@@ -1,7 +1,7 @@
 id = "pWXJaKrX"
 enabled = true
 hidden = false
-name = "VanillaHUD"
+name = "Vision Vanilla HUD"
 filename = "vanillahud-3.5.25+26.4.jar"
 side = "client"
 type = "advanced"

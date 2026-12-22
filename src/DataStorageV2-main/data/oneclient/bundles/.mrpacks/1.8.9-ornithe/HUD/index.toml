@@ -26,12 +26,12 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "b0d9841a71eee2434f08baebdeca879791191f0574657a8e1921f0a00bae2d7f"
+hash = "b9ec23bd5e0bc05f5c1d9c2c7cac57c09a261cae12c8bc42eeb68a3bb5afe8ec"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "d4d5410da6a65617a121444fbae87d31bce8ed5195103255aec98a2f6a87c6be"
+hash = "79a310ad2b568e02d45a78b9b2c2f1d39d525eae1d3be88f7ecc74d52b4f9214"
 metafile = true
 
 [[files]]
@@ -41,5 +41,5 @@ metafile = true
 
 [[files]]
 file = "mods/vanillahud.pw.toml"
-hash = "3100dc99e564105037ec03ca658e7a96401829251b0f93b3732ecfb1ed353fd3"
+hash = "501b90b8b7ceebff543cb6eb25d5af3ba04b885c8d394ab322302f71a9cab1fe"
 metafile = true

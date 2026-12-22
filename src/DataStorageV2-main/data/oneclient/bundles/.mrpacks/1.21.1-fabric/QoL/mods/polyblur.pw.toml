@@ -1,7 +1,7 @@
 id = "xT45UG5o"
 enabled = true
 hidden = false
-name = "PolyBlur"
+name = "Vision Blur"
 filename = "polyblur-2.2.11+1.21.1.jar"
 side = "client"
 
