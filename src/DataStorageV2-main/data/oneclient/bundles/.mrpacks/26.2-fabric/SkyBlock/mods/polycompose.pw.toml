@@ -7,11 +7,6 @@ side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/eHe8QhtD/versions/9Y73ZzHw/polycompose-26.2-fabric-3.2.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polycompose-26.2-fabric-3.2.2.jar"
 hash-format = "sha512"
-hash = "ba328ddb4d1f1b0c52878e0da907065be35a0aa593be20f45a996d19f8b1d714b1ccc740e5550c4ccb0d5d6ee1a83f1b69af2a7563fec082a73d56391cef13d0"
-
-[update]
-[update.modrinth]
-mod-id = "eHe8QhtD"
-version = "9Y73ZzHw"
+hash = "c706003c61db868b5d1a13cabe8088695cdb7670eaffbae0b10a10965e22ce3301f476b6a4b1eee502418bf243ffb2750987861fb01d02bd8ca8a455245a92f3"

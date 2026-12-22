@@ -7,11 +7,6 @@ side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/1yIQcc2b/versions/C4R5ZX8V/evergreenhud-3.10.5%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/evergreenhud-3.10.5%2B26.2.jar"
 hash-format = "sha512"
-hash = "09fd0e7f2a54fd68243e50a21e9166a258897aee4bd3a662ab823044e8dc5922c6ce885c4aa50b9bae00625b677bd00578b867aed38c0ecc5e2eb15e13173834"
-
-[update]
-[update.modrinth]
-mod-id = "1yIQcc2b"
-version = "C4R5ZX8V"
+hash = "361bc20008fd7308b54fcf799f598d9da8be3ed2a8c6a9a888ff5f3be2751dbf128126e079cf5f2deb38657c65129f167a3e0fbc11f95a87baeeaba65d073d44"

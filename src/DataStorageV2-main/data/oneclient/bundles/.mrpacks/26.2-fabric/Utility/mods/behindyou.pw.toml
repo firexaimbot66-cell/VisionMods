@@ -2,16 +2,11 @@ id = "sAFPANmp"
 enabled = true
 hidden = false
 name = "Vision Behind You"
-filename = "behindyouv3-3.5.3+26.2.jar"
+filename = "behindyouv3-3.5.4+26.2.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/sAFPANmp/versions/LTKZ8ZUG/behindyouv3-3.5.3%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/behindyouv3-3.5.4%2B26.2.jar"
 hash-format = "sha512"
-hash = "1257d90a92b29e770889621c041fd030dde1e07b4d9093628f40f554d67f9026ce98f8ee74e866aae542377a06d0093a3094b53a621148a93764430babb05820"
-
-[update]
-[update.modrinth]
-mod-id = "sAFPANmp"
-version = "LTKZ8ZUG"
+hash = "4c51a2d84cacf26b208d0dc98d211dfeb6b13a6e046a8338ec14895ee66b7dc8b7eb45a0bf91da3b5da48bc6d4990247e0e79826dc4f473a67cb63f2df9185dd"

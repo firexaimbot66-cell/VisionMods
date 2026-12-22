@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/evergreenhud.pw.toml"
-hash = "b7a444285a698d872f529222812195477b1c0fd06741e0d11449e294f5821aec"
+hash = "8e605ac0e14c7be9b88265fad1ed4ce2b1dbb07000a18ee6a1ff4af899ab7afb"
 metafile = true
 
 [[files]]
@@ -56,17 +56,17 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "3e379734a3815ccb92f9300344e21b7ccbf5d20e559526f7ba5c7d3e8aadc0f9"
+hash = "568a65dee994f0d86107abdb40d4c76bad0c351ec46d976a3c43c79f4f788710"
 metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "f07550ad0bdd33b451209b1e8bf79d559e8542cf8793d9839e031711fd85330b"
+hash = "29df1cbe846ce48bfd010cbbeff543382613a5491477b132f50f1b7a88a58da7"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "d3ce9d43f5288045fe5d1641890d33e9718c2340c0dc1115bc02a0fad4f58cc4"
+hash = "69ec5d93f61b6d8cc640d57a6b2e6b2e5cc5bbf7e9d951f5eae778ea90638356"
 metafile = true
 
 [[files]]
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillahud.pw.toml"
-hash = "01ed7e496d04be04b772f1adbbd3439ecc1be2fbb7f1cd5481f4f59967248639"
+hash = "7233d90ec83f725527b0e2cb8e7e6b5d6d635e60d91c24ef0c3e7b194e04ab3c"
 metafile = true
 
 [[files]]

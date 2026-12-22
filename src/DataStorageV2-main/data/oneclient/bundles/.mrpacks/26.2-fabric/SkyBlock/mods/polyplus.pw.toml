@@ -1,16 +1,11 @@
 id = "Iw9mZi4a"
 enabled = true
 hidden = false
-name = "Vision Plus (by Polyfrost)"
+name = "Vision Plus"
 filename = "polyplus-2.7.9+26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Iw9mZi4a/versions/QZvIJ53W/polyplus-2.7.9%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polyplus-2.7.9%2B26.2.jar"
 hash-format = "sha512"
-hash = "fb7abbd5225f4edb253ba422304e00b15c122591b8ad12aadadd4928899d909b060718eea57fae2a467689808958235288bd38e20defd1e5dd645e9f83d681a1"
-
-[update]
-[update.modrinth]
-mod-id = "Iw9mZi4a"
-version = "QZvIJ53W"
+hash = "4597e98004ba3a9a97831b258e92b2a75a827ebc04195cd593191aa25a80c6bad0fa5a73048bcf0c58cf5ec02047b6cf4bec02d0801987f7e6ab01d45805b481"

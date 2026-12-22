@@ -7,11 +7,6 @@ side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/HK3p7LMj/versions/R2nbe8nC/polynametag-1.5.0%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polynametag-1.5.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "82d8044917a13680455ea7a20c40f25cca122ebb2bb56d8c09baa7c1a5159ed41a89af6f538ff7baefb483494e8688fb74dbfe9cde864041621d648c85585820"
-
-[update]
-[update.modrinth]
-mod-id = "HK3p7LMj"
-version = "R2nbe8nC"
+hash = "71c0a70c2af58165b522bd5f653dfc4d65a5443adc8c0836ec17fb63264fd0aa26674fa0b76a2bb6ab5052a194d3f0f3ca5e409b64ddfa0d8e96340ab28614ea"

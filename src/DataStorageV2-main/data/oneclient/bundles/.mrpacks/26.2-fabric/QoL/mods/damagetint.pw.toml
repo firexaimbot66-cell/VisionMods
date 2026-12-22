@@ -7,11 +7,6 @@ side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/6zatK8W5/versions/JxJGjTuD/damagetint-3.8.0%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/damagetint-3.8.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "6b0ebd8ad87e134c96cfd45250652806edced98bcc4e1f0e615d7d1defa5882bdce6264b0d68aefd02e3cf13c48d1c395ef2bdccc7be27a189b25a6eb16ac26f"
-
-[update]
-[update.modrinth]
-mod-id = "6zatK8W5"
-version = "JxJGjTuD"
+hash = "759a8475ba0e2eba572cf55c0a1fed3438fbb8c01f9576ad2483038d8d7701eb4b1510583c556fc178b1788cd11b55a1e2047bdca391977daaba06e801704ef8"

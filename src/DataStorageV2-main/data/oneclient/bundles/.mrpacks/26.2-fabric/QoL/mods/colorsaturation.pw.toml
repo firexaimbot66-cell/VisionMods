@@ -2,16 +2,11 @@ id = "fLNnSWgM"
 enabled = true
 hidden = false
 name = "Vision Color Saturation"
-filename = "colorsaturation-1.3.5+26.2.jar"
+filename = "colorsaturation-1.3.6+26.2.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/fLNnSWgM/versions/IDLI3FbY/colorsaturation-1.3.5%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/colorsaturation-1.3.6%2B26.2.jar"
 hash-format = "sha512"
-hash = "68d72ca2d167fe988f75e88e45f767dcab0f5e27281a63b3405a351ca4d28cfa24107fd208bf9566e8f47fe482909c656fbe27c518b06d4a2ccf88cb74e1a3ff"
-
-[update]
-[update.modrinth]
-mod-id = "fLNnSWgM"
-version = "IDLI3FbY"
+hash = "17009cf20e6fcd914b448ba34f8fa5a93e863305a3286fc26f8ec2dcc7c9e842e5aae2b7def1c539de4799fd2775b310980360cc21b83a2868aacc1e74a731b7"

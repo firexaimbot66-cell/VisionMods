@@ -2,16 +2,11 @@ id = "AibBIVmj"
 enabled = true
 hidden = true
 name = "Vision Config"
-filename = "OneConfig-26.2-fabric-1.12.1.jar"
+filename = "26.2-fabric-1.12.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/AibBIVmj/versions/g8yErvzM/OneConfig-26.2-fabric-1.12.1.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/26.2-fabric-1.12.1.jar"
 hash-format = "sha512"
-hash = "715f9c25ac31cb241bad8e8a2a4740744a1880745e536353da64c97c4fc346cd88988eb8c884af7c28450fb1880a033dafe2853d624dc385888a846b99d68ad3"
-
-[update]
-[update.modrinth]
-mod-id = "AibBIVmj"
-version = "g8yErvzM"
+hash = "77a3c97b5c6af11168315d937d59338d08262406afdd4dcb463c8a5500f779fa91f11e36ac76376395eb7d159fc0e8bdcc6bbefa83261ad644ce253895cc5776"

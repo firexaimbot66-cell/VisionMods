@@ -35,6 +35,10 @@ hash = "b297e84dbc4e06d970bef7f3630df8c72afe7b5db8748b8783564f3280932f90"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "2fcc27860c9ac5434aefd33a114294d727b4d033e232ef656b250872410f3684"
+metafile = true
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "635e25a6a28d40759ddf8bf399ac025026ecec8c4fdc6f4265e54b317c645c43"
 metafile = true
@@ -95,6 +99,10 @@ hash = "a0ec3983cc5a1afa51b99fe1aba59c6a2db34c487b39d94f4818a1ceab4d7aa8"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "c123ac019e24df0b92b7e373539267b5fb05f433293ac6b6507624b2961cb1fa"
+metafile = true
+[[files]]
 file = "mods/language-reload.pw.toml"
 hash = "1801fdf6e270aae9752fbce66fe5fb28a2620b5b66f04d32a7be808052e60595"
 metafile = true
@@ -125,13 +133,17 @@ hash = "55ef6f5dff160c36ca94fe04036204a7155efad97e56e4222c7392799475f356"
 metafile = true
 
 [[files]]
+file = "mods/moreculling.pw.toml"
+hash = "0854f40660f3c8a216be540c1e6bb78c5a2f3414b814d95e4aaabc86e562fd89"
+metafile = true
+[[files]]
 file = "mods/obe.pw.toml"
 hash = "fb5b57d063e0fe962b8e1df75bf63ddcf20d5e6cada89b15ec775d79066204da"
 metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "3e379734a3815ccb92f9300344e21b7ccbf5d20e559526f7ba5c7d3e8aadc0f9"
+hash = "568a65dee994f0d86107abdb40d4c76bad0c351ec46d976a3c43c79f4f788710"
 metafile = true
 
 [[files]]
@@ -141,7 +153,7 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "f07550ad0bdd33b451209b1e8bf79d559e8542cf8793d9839e031711fd85330b"
+hash = "29df1cbe846ce48bfd010cbbeff543382613a5491477b132f50f1b7a88a58da7"
 metafile = true
 
 [[files]]
@@ -151,7 +163,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "d3ce9d43f5288045fe5d1641890d33e9718c2340c0dc1115bc02a0fad4f58cc4"
+hash = "69ec5d93f61b6d8cc640d57a6b2e6b2e5cc5bbf7e9d951f5eae778ea90638356"
 metafile = true
 
 [[files]]

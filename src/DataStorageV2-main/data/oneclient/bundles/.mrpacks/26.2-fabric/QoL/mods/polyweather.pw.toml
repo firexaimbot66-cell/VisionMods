@@ -7,11 +7,6 @@ side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/d6lZlNb7/polyweather-1.3.5%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polyweather-1.3.5%2B26.2.jar"
 hash-format = "sha512"
-hash = "44de833631c6cc80b49eac56eabb0a161bdebe62b3f4574853bf96dfc282d0a89746eb3ad69185cc20b3927371c3b55dda54d26c23f50bce05323f647bffcb72"
-
-[update]
-[update.modrinth]
-mod-id = "r8Cr8YRg"
-version = "d6lZlNb7"
+hash = "0bf843f42a50a0b658bd0556cf717e22aa8d005382999f7a3e67e9a280cf5841d02479636b72b91fec8a4e58a68ad33d1e44f075f592be331b397b1a39b49139"

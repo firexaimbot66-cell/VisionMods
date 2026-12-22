@@ -7,11 +7,6 @@ side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/Mptc0jo6/versions/oKF8Q4k4/polyhitbox-1.5.0%2B26.2.jar"
+url = "https://github.com/firexaimbot66-cell/VisionMods/releases/download/mods-26.2-v1/polyhitbox-1.5.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "4e68a4c57a59095ca250e7a2b30093250829c7f1e524db183a14bea6efa91be6fd6c480a4c7d4c5b4ff1627efbf5551757e0f50e1b5f0f24d4249a2788fe839b"
-
-[update]
-[update.modrinth]
-mod-id = "Mptc0jo6"
-version = "oKF8Q4k4"
+hash = "974cb908457e21fd7ecde17f51c634a3b7e2f8e9cffa9eb292547dfde8c725a166d98fe6fb6e319ce6333323506dd72aa3031be07961fc1b2e6cc29e4c5005c7"
